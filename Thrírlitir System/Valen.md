@@ -32,9 +32,14 @@ escape_kms: 12.3002
 area_km2: 617178000
 volume_km3: 1441750000000
 circumference_km: 44033.2
+cover: "Valen_binary_moons.jpg"
 ---
 
 # Valen
+
+![[images/Valen_binary_moons.jpg]]
+
+*Partially terraformed Valen: a green coastal valley with domes beside a barren plateau, under two suns and a close pair of moons*
 
 ## Planetary properties
 
