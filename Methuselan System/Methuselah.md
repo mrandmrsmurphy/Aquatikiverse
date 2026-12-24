@@ -14,14 +14,14 @@ absolute_magnitude_v: 9.1
 apparent_magnitude_v: 14.1
 spectral_type: "K7V (late-stage *blue dwarf*, evolved from M6V)"
 constellation: "Chalices (fictional)"
-cover: "Gliese_581_Artist's_impression.jpg"
+cover: "Methuselah_red_dwarf.jpg"
 ---
 
 # Methuselah
 
-![[images/Gliese_581_Artist's_impression.jpg]]
+![[images/Methuselah_red_dwarf.jpg]]
 
-*Artist’s impression of a red-to-orange dwarf star similar to Methuselah*
+*The late-stage orange-red dwarf Methuselah seen from beyond Melchior and one of its moons*
 
 ## Stellar properties
 
