@@ -22,9 +22,14 @@ escape_kms: 61.6328
 area_km2: 63982500000
 volume_km3: 1521830000000000.0
 circumference_km: 448338
+cover: "Melchior_gas_giant.jpg"
 ---
 
 # Melchior
+
+![[images/Melchior_gas_giant.jpg]]
+
+*Melchior, the cold blue-banded gas giant, with its ocean moon Magnum and a tiny icy submoon in the foreground*
 
 ## Planetary properties
 
