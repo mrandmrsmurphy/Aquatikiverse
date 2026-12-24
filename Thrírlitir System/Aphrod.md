@@ -30,9 +30,14 @@ escape_kms: 13.6006
 area_km2: 674560000
 volume_km3: 1647420000000
 circumference_km: 46034.7
+cover: "Aphrod_veiled_ocean.jpg"
 ---
 
 # Aphrod
+
+![[images/Aphrod_veiled_ocean.jpg]]
+
+*Aphrod's veiled ammonia ocean under a warm, bright cloud deck, with iron-rich shore rock and microbial mats in the shallows*
 
 ## Planetary properties
 
