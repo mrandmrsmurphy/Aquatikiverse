@@ -24,9 +24,14 @@ escape_kms: 2.55626
 area_km2: 18703800
 volume_km3: 7606240000
 circumference_km: 7665.5
+cover: "Barzél_iron_dwarf.jpg"
 ---
 
 # Barzél
+
+![[images/Barzél_iron_dwarf.jpg]]
+
+*Airless iron-nickel dwarf planet Barzél at the terminator between its hot metal day side and frosted night side*
 
 ## Planetary properties
 
