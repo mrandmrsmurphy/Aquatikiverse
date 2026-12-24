@@ -132,3 +132,7 @@ Append-only. New entries go at the bottom. Never edit or delete a past entry —
 - Repo packaging: set the GitHub description and 11 topics on `mrandmrsmurphy/Aquatikiverse` via `gh repo edit`. The user chose CC BY-NC-SA 4.0 for all text and images (they made the images). Added root files `README.md` (front-door summary, structure, license), `LICENSE` (official CC BY-NC-SA 4.0 legal code, fetched from creativecommons.org), `CITATION.cff`, `CONTRIBUTING.md` (corrections welcome, premise changes not) and `.gitattributes`. Not committed by Claude; Obsidian Git handles that. GitHub will likely show the license as "Other" because it does not auto-detect CC licenses. No content pages changed; CLAUDE.md/AGENTS.md untouched.
 - Renamed `LICENSE` to `LICENSE.md` so it can be viewed and edited in Obsidian; updated links in README, CONTRIBUTING, site-map and the license memory. The earlier entry above still says `LICENSE` (log is append-only). GitHub still shows the license as "Other".
 - Added the old logo `images/Aquatiki.png` (teal tiki mask, 558×814) to the top of `README.md` at 160 px wide; deliberately not embedded on any other page. Updated the README row in the site-map.
+
+## 2026-12-24
+
+- Added `images/Magnum_ocean_surface.jpg` (user-generated dusk ocean-surface view showing Melchior with cool blue-white/slate-violet bands and Methuselah low on the horizon) and embedded it as the cover image on `Methuselan System/Magnum.md`.

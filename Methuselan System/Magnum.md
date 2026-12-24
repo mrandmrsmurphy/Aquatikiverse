@@ -22,11 +22,14 @@ area_km2: 1072410000
 volume_km3: 3302290000000
 circumference_km: 58043.8
 host: "[[Melchior]]"
+cover: "Magnum_ocean_surface.jpg"
 ---
 
 # Magnum
 
-*Ocean-covered super-Earth moon of Melchior*
+![[images/Magnum_ocean_surface.jpg]]
+
+*Ocean-covered super-Earth moon of Melchior, with Melchior and Methuselah low over the water*
 
 ## Moon properties
 
