@@ -136,3 +136,4 @@ Append-only. New entries go at the bottom. Never edit or delete a past entry —
 ## 2026-12-24
 
 - Added `images/Magnum_ocean_surface.jpg` (user-generated dusk ocean-surface view showing Melchior with cool blue-white/slate-violet bands and Methuselah low on the horizon) and embedded it as the cover image on `Methuselan System/Magnum.md`.
+- Added `images/Gigafusc_brown_dwarf.jpg` (user-generated view of the dark brown dwarf with dusty rings, polar auroral ovals, volcanic Scauron in the foreground and Stellula in the distance) and embedded it as the cover image on `Stellula System/Gigafusc.md`.

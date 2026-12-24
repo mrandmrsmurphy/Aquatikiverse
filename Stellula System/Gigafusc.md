@@ -27,9 +27,12 @@ eccentricity: 0
 period_days: 37.8
 inclination_deg: 0
 rotation_period_hours: 4
+cover: "Gigafusc_brown_dwarf.jpg"
 ---
 
 # Gigafusc
+
+![[images/Gigafusc_brown_dwarf.jpg]]
 
 *The dark brown dwarf Gigafusc with bright rings and auroral ovals*
 
