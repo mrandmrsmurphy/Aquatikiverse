@@ -27,9 +27,14 @@ escape_kms: 13.2046
 area_km2: 759180000
 volume_km3: 1966940000000
 circumference_km: 48836.8
+cover: "Stygium_so2_basins.jpg"
 ---
 
 # Stygium
+
+![[images/Stygium_so2_basins.jpg]]
+
+*Liquid sulfur dioxide basins on Stygium, rimmed by yellow orpiment and red-orange realgar mineral flats under a hazy sulfuric sky*
 
 ## Planetary properties
 
