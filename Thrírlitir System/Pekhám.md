@@ -25,9 +25,14 @@ escape_kms: 1.90359
 area_km2: 38925700
 volume_km3: 22836400000
 circumference_km: 11058.4
+cover: "Pekhám_carbon_dwarf.jpg"
 ---
 
 # Pekhám
+
+![[images/Pekhám_carbon_dwarf.jpg]]
+
+*Airless carbon dwarf planet Pekhám, with cracked charcoal crust, a sulfur vent and Thrírlitir C and B in the sky*
 
 ## Planetary properties
 

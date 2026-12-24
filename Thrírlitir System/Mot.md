@@ -27,12 +27,14 @@ escape_kms: 26.5138
 area_km2: 14544800000
 volume_km3: 164943000000000
 circumference_km: 213761
-cover: "Mot_night_view.png"
+cover: "Mot_ice_giant.jpg"
 ---
 
 # Mot
 
-![[images/Mot_night_view.png]]
+![[images/Mot_ice_giant.jpg]]
+
+*Frozen ice giant Mot seen from an icy moon, with the three stars of Thrírlitir in the distance*
 
 ## Planetary properties
 
