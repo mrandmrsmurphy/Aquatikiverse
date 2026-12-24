@@ -10,3 +10,5 @@ The public repo `mrandmrsmurphy/Aquatikiverse` is licensed CC BY-NC-SA 4.0 for a
 **Why:** The user wanted a proper repo; NC-SA keeps the fictional worlds from being sold by others while allowing student and community reuse.
 
 **How to apply:** If the license or author attribution ever changes, update `LICENSE.md`, the README license section and `CITATION.cff` together. Keep README current-state only (no dates). Claude does not commit or push ([[feedback-git-handled-by-obsidian]]). Related: [[project-what-this-vault-is]].
+
+The logo `images/Aquatiki.png` appears on `README.md` only; do not embed it on other pages.
