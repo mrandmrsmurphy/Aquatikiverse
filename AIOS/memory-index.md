@@ -16,6 +16,7 @@ Read this first, every session, before touching vault content. Each line points 
 - [Sol and Encyclopedia](memory/project_sol_and_encyclopedia.md) — Sol hub plus 14 sourced body articles done; Encyclopedia has Stars, Planets and orbits, Redox Chemistry (drafts); citations to verify.
 - [Stellula reconciliation](memory/project_stellula_reconciliation.md) — Analysis findings and user decisions (water-rich Tito, detuned quiet Harth, far-red biosphere, 700 K Gigafusc); pages not yet edited.
 - [Methuselan reconciliation](memory/project_methuselan_reconciliation.md) — Findings and decisions (star kept; rocky-seafloor Magnum, high-CO₂ climate, Q premise, young Piccolo); pages not yet edited.
+- [Design process](memory/feedback_design_process.md) — The user builds a new system in stages: notion, then build, then precise parameters, then tweak to emphasize one attribute; confirm each parameter before writing pages.
 - [Verify before asserting](memory/feedback_verify_before_asserting.md) — Check literature-dependent astrophysics claims against primary sources; retract plainly.
 - [Trigeminal reconciliation](memory/project_trigeminal_reconciliation.md) — Findings and decisions (separations kept, 4–5 d binaries, V 8.9, empty HZs); hub unwritten.
 - [Session state / next steps](memory/project_session_state.md) — READ ON RESUME: reconcile-first stage complete (2026-11-14); ordered next steps for Encyclopedia, archive, YAML, front-door pages, Sources removal.
