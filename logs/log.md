@@ -194,3 +194,4 @@ Append-only. New entries go at the bottom. Never edit or delete a past entry —
 - The user supplied a generated Formoquen study (1024×576). Copied it to `images/Formoquens_draft.jpg` for review. Not embedded pending approval.
 - The user approved the Formoquen study. Renamed it to `images/Formoquens.jpg` and embedded it as the `cover` and top embed on `Orpheus and Eurydice System/Formoquens.md`. The user also asked that future Formoquen renders have no head; saved in `AIOS/memory/feedback_formoquen_renders.md`.
 - Next: Pumper Beetles. Image generation failed, so the user was given a prompt. The page leaves locomotor anatomy unspecified, so the prompt keeps the bodies as eyeless sealed shells with sampling tendrils rather than Earth beetles. No draft image yet.
+- The user supplied a generated Pumper Beetles study (1024×576). Copied it to `images/Pumper_Beetles_draft.jpg` for review. Not embedded pending approval.
