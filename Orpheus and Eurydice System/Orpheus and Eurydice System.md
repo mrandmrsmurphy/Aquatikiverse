@@ -6,9 +6,14 @@ tags:
   - "systems/orpheus-and-eurydice"
 star: "[[Orpheus and Eurydice]]"
 system_mass_sun: 2.79
+cover: "Orpheus_and_Eurydice_system_diagram.svg"
 ---
 
 # Orpheus and Eurydice System
+
+![[images/Orpheus_and_Eurydice_system_diagram.svg]]
+
+*Architecture of the system: the inner planets around Orpheus on a linear scale, and the whole system on a log scale with Eurydice*
 
 *Post-supernova K0V + neutron star system with three exotic planets*
 

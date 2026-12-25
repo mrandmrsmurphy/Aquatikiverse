@@ -20,9 +20,14 @@ eurydice_spectral_type: "Not specified"
 components:
   - "orpheus"
   - "eurydice"
+cover: "Orpheus_and_Eurydice_system_diagram.svg"
 ---
 
 # Orpheus and Eurydice
+
+![[images/Orpheus_and_Eurydice_system_diagram.svg]]
+
+*Architecture of the system: the inner planets around Orpheus on a linear scale, and the whole system on a log scale with Eurydice*
 
 ## System properties
 
