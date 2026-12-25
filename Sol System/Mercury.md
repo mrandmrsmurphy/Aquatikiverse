@@ -26,9 +26,14 @@ area_km2: 74820800
 volume_km3: 60856600000
 circumference_km: 15331.6
 status: "complete"
+cover: "Mercury_terminator.jpg"
 ---
 
 # Mercury
+
+![[images/Mercury_terminator.jpg]]
+
+*Airless cratered Mercury near the terminator, under a harsh Sun*
 
 Mercury is the smallest planet and the closest to the Sun, with a year of only 88 days. It is a dense, airless, cratered world with extreme day–night temperature swings, and it turns exactly three times for every two orbits.
 
