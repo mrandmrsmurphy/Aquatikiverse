@@ -6,9 +6,14 @@ tags:
   - "systems/ɬiʔa"
 system: "[[Ɬiʔa System]]"
 planet: "[[Crying Eye]]"
+cover: "Life_on_Crying_Eye_biosphere.jpg"
 ---
 
 # Life on Crying Eye
+
+![[images/Life_on_Crying_Eye_biosphere.jpg]]
+
+*Cryoplate Wastes on Crying Eye: fractured ice, geyser plumes, and armored surface life under a small red dwarf*
 
 **Life on Crying Eye** is a native, independently evolved biosphere organized around high-pressure brine/mineral interfaces, natural fission provinces and biological fission systems called **Corions**. It inhabits deep reservoirs and phase boundaries beneath [[Crying Eye]]'s mostly frozen surface, with later descendants extending into shallow ice veins, vent systems and the Cryoplate Wastes.
 
