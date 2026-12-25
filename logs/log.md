@@ -179,3 +179,7 @@ Append-only. New entries go at the bottom. Never edit or delete a past entry —
 - The user supplied a generated Crying Eye scene (1024×576). Copied it to `images/Life_on_Crying_Eye_biosphere_draft.jpg` for review. Not embedded pending approval.
 - The user approved the Crying Eye scene. Renamed it to `images/Life_on_Crying_Eye_biosphere.jpg` and embedded it as the `cover` and top embed on `Ɬiʔa System/Life on Crying Eye.md`.
 - Next: Life on Chronmismer. Image generation failed, so the user was given a prompt for a present-day sanctuary oasis. Existing Chronmismer and Cenlotl images were not used as references. No draft image yet.
+- The user supplied a generated Chronmismer scene (1024×576). Copied it to `images/Life_on_Chronmismer_biosphere_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Chronmismer scene as good enough. Renamed it to `images/Life_on_Chronmismer_biosphere.jpg` and embedded it as the `cover` and top embed on `Boreads System/Life on Chronmismer.md`.
+- Next: Life on Oxhydra. Image generation failed, so the user was given a prompt for a hydration-front bloom. Pumper Beetles were left for the later species image. No draft image yet.
+- The user supplied a generated Oxhydra scene (1024×576). Copied it to `images/Life_on_Oxhydra_biosphere_draft.jpg` for review. Not embedded pending approval.

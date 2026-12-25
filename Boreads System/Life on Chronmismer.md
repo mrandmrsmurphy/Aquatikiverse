@@ -28,9 +28,14 @@ intelligent_species:
   - "Cenlotl"
 civilization_level: "Spacefaring"
 surface_coverage: "Historical estuaries and jungles; present cold margins, geothermal/subglacial refugia and managed sanctuaries"
+cover: "Life_on_Chronmismer_biosphere.jpg"
 ---
 
 # Life on Chronmismer
+
+![[images/Life_on_Chronmismer_biosphere.jpg]]
+
+*A remaining oasis on Chronmismer: giant blue-green fungal towers, shallow phototrophs, and a distant sanctuary under the two white dwarfs*
 
 ## Biosphere properties
 
