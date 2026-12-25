@@ -14,9 +14,14 @@ age_gyr: 2
 absolute_magnitude_v: 3.8
 spectral_type: "F8 V"
 constellation: "(local frame)"
+cover: "Thrírlitir_A_render_test.png"
 ---
 
 # Thrírlitir
+
+![[images/Thrírlitir_A_render_test.png]]
+
+*Thrírlitir A (F8 V, 6,250 K), limb-darkened blackbody disk render*
 
 **Thrírlitir** is a hierarchical triple star system composed of an F-type primary (Thrírlitir A) and a close G+M binary pair (Thrírlitir B and Thrírlitir C). Together, the three stars host a rich planetary system that includes the terraformed world [[Aialon]] around A, the circumbinary planets [[Valen]] and [[Aphrod]] around B+C, the distant frozen ice giant [[Mot]] orbiting the system barycenter, and the close-in dwarf planets [[Pekhám]] (around C) and [[Barzél]] (around B).
 
