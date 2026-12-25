@@ -60,5 +60,6 @@ Running table of the vault's pages and their status. "What changed and when" liv
 | [AIOS/scripts/2026-12-25_methuselan_diagram.py](<scripts/2026-12-25_methuselan_diagram.py>) | New (2026-12-25): generates `images/Methuselan_system_diagram.svg` (Melchior's orbit, HZ and frost line, moon system, epoch inset); approved and embedded on `Methuselan System.md`. | Active |
 | [AIOS/scripts/2026-12-25_altmania_diagram.py](<scripts/2026-12-25_altmania_diagram.py>) | New (2026-12-25): generates `images/Altmania_system_diagram.svg` (binary orbit and both three-planet systems with water-zone comparisons); approved and embedded on `Altmania System.md`. | Active |
 | [AIOS/scripts/2026-12-25_render_life_on_magnum.py](<scripts/2026-12-25_render_life_on_magnum.py>) | New (2026-12-25): procedural draft scene for `Life on Magnum.md` after image generation failed; writes `images/Life_on_Magnum_biosphere_draft.png`; not embedded. User-supplied scene approved, renamed to `images/Life_on_Magnum_biosphere.jpg`, and embedded on `Life on Magnum.md`. | Active |
+| Aphrod biosphere draft | New (2026-12-25): user-supplied scene saved as `images/Life_on_Aphrod_biosphere_draft.jpg`, awaiting review. | Draft |
 
 *Update the relevant row whenever a page's scope or status changes; add a row for every new major file or folder.*
