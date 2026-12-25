@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1280" width="1400" height="1280" version="1.1">
+<title>Stellula System: architecture</title>
+<desc>M9.5 dwarf Stellula with Tito (0.009184 AU), Harth (0.012034 AU, habitable-zone centre), Virans (0.0330 AU) and the brown dwarf Gigafusc (0.1000 AU). Frost line ~0.0325 AU and circumstellar stability screen ~0.041 AU. Inner panel linear 0-0.044 AU; whole system linear 0-0.11 AU. Planet sizes proportional to radius, not to distance scale. Orbits circular.</desc>
+<style>.t{font-family:Helvetica,Arial,sans-serif;fill:#fff}.title{font-size:34px;font-weight:bold}.sub{font-size:18px;fill:#bbb}.node{font-size:20px;font-weight:bold}.small{font-size:15px;fill:#ccc}.axis{font-size:15px;fill:#aaa}.orbit{fill:none;stroke:#777;stroke-width:1.5}</style>
+<rect width="1400" height="1280" fill="black"/>
+<text class="t title" x="40" y="58">Stellula System</text>
+<text class="t sub" x="40" y="88">M9.5 dwarf · 0.0800 M☉ · 0.1000 R☉ · ~2,000 K · ~0.000145 L☉ · ~2 Gyr · three planets and a brown dwarf</text>
+<text class="t node" x="40" y="136">Inner system</text>
+<text class="t sub" x="190" y="136">linear scale, AU from Stellula</text>
+<path d="M 986.7 245.0 A 910.0 910.0 0 0 1 986.7 555.0" fill="none" stroke="#7fb8ff" stroke-width="2" stroke-dasharray="8 6"/>
+<path d="M 1227.5 245.0 A 1148.0 1148.0 0 0 1 1227.5 555.0" fill="none" stroke="#ff8a6a" stroke-width="2" stroke-dasharray="4 5"/>
+<text class="t small" x="986.7" y="209.0" text-anchor="middle" style="fill:#9cc8ff">frost line ≈0.0325 AU</text>
+<text class="t small" x="1227.5" y="231.0" text-anchor="middle" style="fill:#ffb199">stability ≈0.041 AU</text>
+<circle cx="427.0" cy="400" r="16" fill="none" stroke="#7fd6a0" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="90" cy="400" r="22" fill="#ff8d15"/>
+<text class="t node" x="90" y="452" text-anchor="middle">Stellula</text>
+<text class="t small" x="90" y="474" text-anchor="middle">M9.5 V</text>
+<text class="t small" x="90" y="494" text-anchor="middle">0.0800 M☉</text>
+<text class="t small" x="90" y="514" text-anchor="middle">0.1000 R☉</text>
+<path class="orbit" d="M 295.2 245.0 A 257.2 257.2 0 0 1 295.2 555.0"/>
+<circle cx="347.2" cy="400" r="11.2" fill="#4a9fd4"/>
+<text class="t node" x="347.2" y="372" text-anchor="middle">Tito</text>
+<text class="t small" x="347.2" y="350" text-anchor="middle">0.009184 AU · 1.1366 d</text>
+<text class="t small" x="347.2" y="332" text-anchor="middle">1.719 F⊕</text>
+<text class="t small" x="347.2" y="314" text-anchor="middle">10.2 M⊕ · 2.8 R⊕</text>
+<text class="t small" x="347.2" y="296" text-anchor="middle">water-rich super-Earth</text>
+<path class="orbit" d="M 389.2 245.0 A 337.0 337.0 0 0 1 389.2 555.0"/>
+<circle cx="427.0" cy="400" r="5.0" fill="#3d9a6a"/>
+<line x1="435.0" y1="408" x2="489.0" y2="436" stroke="#555" stroke-width="1"/>
+<text class="t node" x="497.0" y="452" text-anchor="middle">Harth</text>
+<text class="t small" x="497.0" y="474" text-anchor="middle">0.012034 AU · 1.7048 d · HZ centre</text>
+<text class="t small" x="497.0" y="492" text-anchor="middle">1.0013 F⊕</text>
+<text class="t small" x="497.0" y="510" text-anchor="middle">1 M⊕ · 1 R⊕</text>
+<text class="t small" x="497.0" y="528" text-anchor="middle">habitable, tidally locked</text>
+<path class="orbit" d="M 1000.9 245.0 A 924.0 924.0 0 0 1 1000.9 555.0"/>
+<circle cx="1014.0" cy="400" r="15.4" fill="#6fbf4a"/>
+<text class="t node" x="1014.0" y="452" text-anchor="middle">Virans</text>
+<text class="t small" x="1014.0" y="474" text-anchor="middle">0.033 AU · 7.7414 d</text>
+<text class="t small" x="1014.0" y="492" text-anchor="middle">0.1331 F⊕</text>
+<text class="t small" x="1014.0" y="510" text-anchor="middle">13 M⊕ · 3.84 R⊕</text>
+<text class="t small" x="1014.0" y="528" text-anchor="middle">methane mini-Neptune</text>
+<line x1="90" y1="575" x2="1322.0" y2="575" stroke="#888" stroke-width="1.5"/>
+<line x1="90.0" y1="575" x2="90.0" y2="584" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="90.0" y="602" text-anchor="middle">0.000</text>
+<line x1="202.0" y1="575" x2="202.0" y2="580" stroke="#888" stroke-width="1.5"/>
+<line x1="314.0" y1="575" x2="314.0" y2="584" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="314.0" y="602" text-anchor="middle">0.008</text>
+<line x1="426.0" y1="575" x2="426.0" y2="580" stroke="#888" stroke-width="1.5"/>
+<line x1="538.0" y1="575" x2="538.0" y2="584" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="538.0" y="602" text-anchor="middle">0.016</text>
+<line x1="650.0" y1="575" x2="650.0" y2="580" stroke="#888" stroke-width="1.5"/>
+<line x1="762.0" y1="575" x2="762.0" y2="584" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="762.0" y="602" text-anchor="middle">0.024</text>
+<line x1="874.0" y1="575" x2="874.0" y2="580" stroke="#888" stroke-width="1.5"/>
+<line x1="986.0" y1="575" x2="986.0" y2="584" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="986.0" y="602" text-anchor="middle">0.032</text>
+<line x1="1098.0" y1="575" x2="1098.0" y2="580" stroke="#888" stroke-width="1.5"/>
+<line x1="1210.0" y1="575" x2="1210.0" y2="584" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="1210.0" y="602" text-anchor="middle">0.040</text>
+<line x1="1322.0" y1="575" x2="1322.0" y2="580" stroke="#888" stroke-width="1.5"/>
+<text class="t node" x="40" y="700">Whole system</text>
+<text class="t sub" x="200" y="700">linear scale, AU from Stellula</text>
+<rect x="90" y="848" width="483.8" height="44" fill="#26314a" fill-opacity="0.7"/>
+<line x1="473.5" y1="842" x2="473.5" y2="898" stroke="#7fb8ff" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="573.8" y1="842" x2="573.8" y2="898" stroke="#ff8a6a" stroke-width="2" stroke-dasharray="4 5"/>
+<text class="t small" x="331.9" y="792" text-anchor="middle" style="fill:#9aa">planets inside ≈0.041 AU</text>
+<circle cx="90" cy="870" r="14" fill="#ff8d15"/>
+<text class="t small" x="90" y="922" text-anchor="middle">Stellula</text>
+<circle cx="198.4" cy="870" r="5" fill="#4a9fd4"/>
+<circle cx="232.0" cy="870" r="5" fill="#3d9a6a"/>
+<text class="t small" x="215.2" y="834" text-anchor="middle">Tito · Harth</text>
+<text class="t axis" x="215.2" y="922" text-anchor="middle">0.009–0.012 AU</text>
+<circle cx="479.4" cy="870" r="6" fill="#6fbf4a"/>
+<text class="t small" x="479.4" y="834" text-anchor="middle">Virans</text>
+<text class="t axis" x="479.4" y="922" text-anchor="middle">0.033 AU</text>
+<circle cx="1270.0" cy="870" r="9" fill="#5a4030" stroke="#8a7060"/>
+<text class="t small" x="1270.0" y="834" text-anchor="middle">Gigafusc</text>
+<text class="t axis" x="1270.0" y="922" text-anchor="middle">0.100 AU</text>
+<line x1="90" y1="948" x2="1388.0" y2="948" stroke="#888" stroke-width="1.5"/>
+<line x1="90.0" y1="948" x2="90.0" y2="957" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="90.0" y="975" text-anchor="middle">0.00</text>
+<line x1="208.0" y1="948" x2="208.0" y2="957" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="208.0" y="975" text-anchor="middle">0.01</text>
+<line x1="326.0" y1="948" x2="326.0" y2="957" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="326.0" y="975" text-anchor="middle">0.02</text>
+<line x1="444.0" y1="948" x2="444.0" y2="957" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="444.0" y="975" text-anchor="middle">0.03</text>
+<line x1="562.0" y1="948" x2="562.0" y2="957" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="562.0" y="975" text-anchor="middle">0.04</text>
+<line x1="680.0" y1="948" x2="680.0" y2="957" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="680.0" y="975" text-anchor="middle">0.05</text>
+<line x1="798.0" y1="948" x2="798.0" y2="957" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="798.0" y="975" text-anchor="middle">0.06</text>
+<line x1="916.0" y1="948" x2="916.0" y2="957" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="916.0" y="975" text-anchor="middle">0.07</text>
+<line x1="1034.0" y1="948" x2="1034.0" y2="957" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="1034.0" y="975" text-anchor="middle">0.08</text>
+<line x1="1152.0" y1="948" x2="1152.0" y2="957" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="1152.0" y="975" text-anchor="middle">0.09</text>
+<line x1="1270.0" y1="948" x2="1270.0" y2="957" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="1270.0" y="975" text-anchor="middle">0.10</text>
+<line x1="1388.0" y1="948" x2="1388.0" y2="957" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="1388.0" y="975" text-anchor="middle">0.11</text>
+<text class="t node" x="40" y="1070">Relative size</text>
+<text class="t small" x="200" y="1070">to true radius scale; Gigafusc is slightly larger than Stellula</text>
+<circle cx="100" cy="1128" r="26.0" fill="#ff8d15"/>
+<text class="t small" x="100" y="1172" text-anchor="middle">Stellula · 0.100 R☉</text>
+<circle cx="280" cy="1128" r="29.4" fill="#5a4030" stroke="#8a7060" stroke-width="1"/>
+<text class="t small" x="280" y="1172" text-anchor="middle">Gigafusc · 1.1 R♃</text>
+<text class="t sub" x="40" y="1228">Planet and dwarf dots are proportional to radius, not to the distance scale or the star. Orbits circular and coplanar as adopted.</text>
+<text class="t sub" x="40" y="1252">The pages give no habitable-zone edges; Harth is the stated centre (~1 F⊕). Tito and Harth sit near a 3:2 mean-motion ratio.</text>
+</svg>
