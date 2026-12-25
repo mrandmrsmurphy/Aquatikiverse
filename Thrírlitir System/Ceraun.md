@@ -26,14 +26,14 @@ escape_kms: 38.9947
 area_km2: 77715700000
 volume_km3: 2037220000000000.0
 circumference_km: 494116
-cover: "A_digital_space_art_illustration_showcases_a_gas_g.png"
+cover: "Ceraun_dark_giant.jpg"
 ---
 
 # Ceraun
 
-![[images/A_digital_space_art_illustration_showcases_a_gas_g.png]]
+![[images/Ceraun_dark_giant.jpg]]
 
-*Rendered depiction of Ceraun orbiting its host F-type star, showing intense atmospheric glow and plasma tail.*
+*Dark, absorptive hot Jupiter Ceraun with bright cream limb clouds, red thermal rim glow and a faint helium escape tail near Thrírlitir A*
 
 ## Planetary properties
 
