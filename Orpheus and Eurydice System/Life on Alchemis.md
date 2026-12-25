@@ -30,11 +30,14 @@ intelligent_species:
   - "Formoquens"
 civilization_level: "Distributed post-ecological machine civilization"
 surface_coverage: "Solid catalytic crust, no surface water"
+cover: "Life_on_Alchemis_biosphere.jpg"
 ---
 
 # Life on Alchemis
 
-*Phosphorescent terrain and catalytic automata on Alchemis*
+![[images/Life_on_Alchemis_biosphere.jpg]]
+
+*Phosphorescent terrain and catalytic automata on Alchemis, at the slowly moving terminator*
 
 ## Biosphere properties
 

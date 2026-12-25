@@ -28,9 +28,14 @@ ecosystems:
   - "ephemeral brine films"
 biosphere_state: "Stable (episodic bloom–collapse cycles)"
 surface_coverage: "Oxidant crusts, fumarolic hydration fronts, evaporative brine fields"
+cover: "Life_on_Oxhydra_biosphere.jpg"
 ---
 
 # Life on Oxhydra
+
+![[images/Life_on_Oxhydra_biosphere.jpg]]
+
+*A hydration bloom on Oxhydra: pale oxidant crust, a wet brine pool, biofoam, and dark films beside steaming fumaroles*
 
 ## Biosphere properties
 

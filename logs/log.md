@@ -183,3 +183,8 @@ Append-only. New entries go at the bottom. Never edit or delete a past entry —
 - The user approved the Chronmismer scene as good enough. Renamed it to `images/Life_on_Chronmismer_biosphere.jpg` and embedded it as the `cover` and top embed on `Boreads System/Life on Chronmismer.md`.
 - Next: Life on Oxhydra. Image generation failed, so the user was given a prompt for a hydration-front bloom. Pumper Beetles were left for the later species image. No draft image yet.
 - The user supplied a generated Oxhydra scene (1024×576). Copied it to `images/Life_on_Oxhydra_biosphere_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Oxhydra scene. Renamed it to `images/Life_on_Oxhydra_biosphere.jpg` and embedded it as the `cover` and top embed on `BD−08°2823 System/Life on Oxhydra.md`.
+- Next: Life on Alchemis. Image generation failed, so the user was given a prompt for a terminator scene with catalytic terrain and crystalline automata. The existing Alchemis cover and a Formoquen portrait were left unused as references. No draft image yet.
+- The user supplied a generated Alchemis scene (1024×576). Copied it to `images/Life_on_Alchemis_biosphere_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Alchemis scene. Renamed it to `images/Life_on_Alchemis_biosphere.jpg` and embedded it as the `cover` and top embed on `Orpheus and Eurydice System/Life on Alchemis.md`.
+- Next: Life on Nibbles. Image generation failed, so the user was given a prompt for the sub-Jovian plains. Existing Nibbles and Pedonpod images were not used as references. No draft image yet.
