@@ -16,9 +16,14 @@ age_gyr: 4.6
 spectral_type: "G2 V (yellow dwarf)"
 rotation_period_days: 25.4
 status: "complete"
+cover: "Sun_transit_render.png"
 ---
 
 # Sun
+
+![[images/Sun_transit_render.png]]
+
+*Venus transiting the Sun, at the angular size seen from Earth*
 
 The Sun (Sol) is the star at the centre of the Solar System, an ordinary G2 main-sequence star that holds 99.86% of the system's mass and supplies almost all of its light and heat. It is the reference star for every stellar comparison in the vault.
 

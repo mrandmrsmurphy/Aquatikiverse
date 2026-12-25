@@ -9,9 +9,14 @@ tags:
   - "systems/sol"
 star: "[[Sun]]"
 status: "complete"
+cover: "Sol_system_diagram.svg"
 ---
 
 # Sol System
+
+![[images/Sol_system_diagram.svg]]
+
+*Semimajor-axis map of the Solar System: inner planets and Ceres, the eight planets, outer dwarf planets, and a radius inset*
 
 The Solar System is the real-world reference system of the vault: the Sun, eight planets, five recognised dwarf planets and a large population of small bodies. Its numbers are the baseline against which the fictional systems are compared.
 
