@@ -32,14 +32,14 @@ escape_kms: 11.1862
 area_km2: 510064000
 volume_km3: 1083210000000
 circumference_km: 40030.2
-cover: "Harth_render.png"
+cover: "Harth_terminator_belt.jpg"
 ---
 
 # Harth
 
-![[images/Harth_render.png]]
+![[images/Harth_terminator_belt.jpg]]
 
-*Tidally locked Harth, showing the dayside, terminator belt and nightside*
+*Tidally locked Harth bathed in deep red light from Stellula, with dark far-red flora along the terminator coasts*
 
 ## Planetary properties
 
