@@ -36,11 +36,14 @@ intelligent_species:
   - "None"
 civilization_level: "N/A"
 surface_coverage: "~85% ocean (NH₃–H₂O), 15% exposed rock"
+cover: "Life_on_Aphrod_biosphere.jpg"
 ---
 
 # Life on Aphrod
 
-*Diagram of Aphrod's vertical biosphere showing cloud floaters and surface iron-reducing mats*
+![[images/Life_on_Aphrod_biosphere.jpg]]
+
+*Iron and manganese mats on Aphrod’s ammonia–water shore, with disc grazers, a sky hunter, and a distant gas-bag behemoth under the cream cloud deck*
 
 ## Biosphere properties
 
