@@ -51,6 +51,6 @@ Running table of the vault's pages and their status. "What changed and when" liv
 | [CONTRIBUTING.md](<../CONTRIBUTING.md>) | New (2026-11-20): how outsiders can suggest corrections; premise changes are not accepted. | Active |
 | .gitattributes | New (2026-11-20): line-ending and binary rules for git. | Active |
 | [AIOS/scripts/2026-12-25_render_star_disk.py](<scripts/2026-12-25_render_star_disk.py>) | New (2026-12-25): standard-library star renderer (Thrírlitir A test); writes `images/Thrírlitir_A_render_test.png`, embedded on `Thrírlitir.md`. | Test |
-| [AIOS/scripts/2026-12-25_render_dysmorph.py](<scripts/2026-12-25_render_dysmorph.py>) | New (2026-12-25): standard-library planet renderer for Dysmorph; writes `images/Dysmorph_render_draft.png`, awaiting the user's review before embedding. | Draft |
+| [AIOS/scripts/2026-12-25_render_dysmorph.py](<scripts/2026-12-25_render_dysmorph.py>) | New (2026-12-25): standard-library planet renderer for Dysmorph; writes `images/Dysmorph_render.png`, approved and embedded on `Dysmorph.md`. | Active |
 
 *Update the relevant row whenever a page's scope or status changes; add a row for every new major file or folder.*

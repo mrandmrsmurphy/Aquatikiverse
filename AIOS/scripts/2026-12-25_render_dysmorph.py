@@ -17,7 +17,7 @@ Page-based choices
 Artistic (not calculated): cloud pattern, band count, glow colour and
 strength, basin positions, lightning, exposure, starfield.
 
-Output: images/Dysmorph_render_draft.png (vault root, two levels up).
+Output: images/Dysmorph_render.png (vault root, two levels up).
 """
 
 import math
@@ -33,7 +33,7 @@ T_STAR = 5250.0
 EXPOSURE = 1.05
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.normpath(os.path.join(HERE, "..", "..", "images", "Dysmorph_render_draft.png"))
+OUT = os.path.normpath(os.path.join(HERE, "..", "..", "images", "Dysmorph_render.png"))
 
 rng = random.Random(1225)
 

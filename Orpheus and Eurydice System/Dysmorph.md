@@ -32,9 +32,14 @@ escape_kms: 13.5822
 area_km2: 459960000
 volume_km3: 927586000000
 circumference_km: 38013.3
+cover: "Dysmorph_render.png"
 ---
 
 # Dysmorph
+
+![[images/Dysmorph_render.png]]
+
+*Dysmorph in a half-lit view from orbit, with fission basins glowing on the night side*
 
 ## Planetary properties
 
