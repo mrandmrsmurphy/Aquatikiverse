@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1100" width="1400" height="1100" version="1.1">
+<title>Trigemina: hierarchical sextuple star system</title>
+<desc>Hierarchy of three close F+K binaries, ((A1+A2)+(C1+C2))+(B1+B2), with orbit parameters, star disks to relative radius scale, and each binary's circumbinary habitable and stable zones on a linear 0-3 AU axis. Orbital separations in the hierarchy are not to scale.</desc>
+<style>.t{font-family:Helvetica,Arial,sans-serif;fill:#fff}.title{font-size:34px;font-weight:bold}.sub{font-size:18px;fill:#bbb}.orb{font-size:17px;fill:#ddd}.node{font-size:20px;font-weight:bold}.name{font-size:20px;font-weight:bold}.small{font-size:15px;fill:#ccc}.axis{font-size:15px;fill:#aaa}.line{stroke:#888;stroke-width:2;fill:none}</style>
+<rect width="1400" height="1100" fill="black"/>
+<text class="t title" x="40" y="58">Trigemina</text>
+<text class="t sub" x="40" y="88">Hierarchical sextuple: three close F+K binaries · 5.53 M☉ · 8.71 L☉ · ~2–3 Gyr · 200 pc</text>
+<line class="line" x1="775.0" y1="120" x2="775.0" y2="150"/>
+<line class="line" x1="420" y1="150" x2="1130" y2="150"/>
+<text class="t orb" x="787.0" y="138">(A+C)–B: a = 220 AU (154–286), e = 0.30, P ≈ 1,388 yr, i ≈ 10°</text>
+<line class="line" x1="420" y1="150" x2="420" y2="255"/>
+<line class="line" x1="230" y1="255" x2="610" y2="255"/>
+<text class="t orb" x="430" y="243">A–C: a = 10.2 AU (8.2–12.2), e = 0.20, P = 17.2 yr</text>
+<line class="line" x1="1130" y1="150" x2="1130" y2="360"/>
+<line class="line" x1="230" y1="255" x2="230" y2="360"/>
+<line class="line" x1="168" y1="360" x2="292" y2="360"/>
+<text class="t node" x="240" y="320">A</text>
+<text class="t small" x="240" y="346">0.060 AU · 4.0 d</text>
+<line class="line" x1="610" y1="255" x2="610" y2="360"/>
+<line class="line" x1="548" y1="360" x2="672" y2="360"/>
+<text class="t node" x="620" y="320">C</text>
+<text class="t small" x="620" y="346">0.065 AU · 4.5 d</text>
+<line class="line" x1="1068" y1="360" x2="1192" y2="360"/>
+<text class="t node" x="1140" y="320">B</text>
+<text class="t small" x="1140" y="346">0.072 AU · 5.0 d</text>
+<line class="line" x1="168" y1="360" x2="168" y2="412.6"/>
+<circle cx="168" cy="445" r="32.4" fill="#fff7fa"/>
+<text class="t name" x="168" y="501" text-anchor="middle">A1</text>
+<text class="t small" x="168" y="523" text-anchor="middle">F5 V</text>
+<text class="t small" x="168" y="543" text-anchor="middle">1.21 M☉</text>
+<text class="t small" x="168" y="563" text-anchor="middle">6,350 K</text>
+<text class="t small" x="168" y="583" text-anchor="middle">2.52 L☉</text>
+<line class="line" x1="292" y1="360" x2="292" y2="431.08"/>
+<circle cx="292" cy="445" r="13.9" fill="#ffd4a6"/>
+<text class="t name" x="292" y="501" text-anchor="middle">A2</text>
+<text class="t small" x="292" y="523" text-anchor="middle">K7 V</text>
+<text class="t small" x="292" y="543" text-anchor="middle">0.59 M☉</text>
+<text class="t small" x="292" y="563" text-anchor="middle">4,000 K</text>
+<text class="t small" x="292" y="583" text-anchor="middle">0.07 L☉</text>
+<line class="line" x1="548" y1="360" x2="548" y2="413.32"/>
+<circle cx="548" cy="445" r="31.7" fill="#fff8fc"/>
+<text class="t name" x="548" y="501" text-anchor="middle">C1</text>
+<text class="t small" x="548" y="523" text-anchor="middle">F4 V</text>
+<text class="t small" x="548" y="543" text-anchor="middle">1.19 M☉</text>
+<text class="t small" x="548" y="563" text-anchor="middle">6,400 K</text>
+<text class="t small" x="548" y="583" text-anchor="middle">2.31 L☉</text>
+<line class="line" x1="672" y1="360" x2="672" y2="431.56"/>
+<circle cx="672" cy="445" r="13.4" fill="#ffd2a1"/>
+<text class="t name" x="672" y="501" text-anchor="middle">C2</text>
+<text class="t small" x="672" y="523" text-anchor="middle">K7 V</text>
+<text class="t small" x="672" y="543" text-anchor="middle">0.58 M☉</text>
+<text class="t small" x="672" y="563" text-anchor="middle">3,900 K</text>
+<text class="t small" x="672" y="583" text-anchor="middle">0.07 L☉</text>
+<line class="line" x1="1068" y1="360" x2="1068" y2="410.2"/>
+<circle cx="1068" cy="445" r="34.8" fill="#fdf8ff"/>
+<text class="t name" x="1068" y="501" text-anchor="middle">B1</text>
+<text class="t small" x="1068" y="523" text-anchor="middle">F3 V</text>
+<text class="t small" x="1068" y="543" text-anchor="middle">1.31 M☉</text>
+<text class="t small" x="1068" y="563" text-anchor="middle">6,600 K</text>
+<text class="t small" x="1068" y="583" text-anchor="middle">3.62 L☉</text>
+<line class="line" x1="1192" y1="360" x2="1192" y2="430.6"/>
+<circle cx="1192" cy="445" r="14.4" fill="#ffdebc"/>
+<text class="t name" x="1192" y="501" text-anchor="middle">B2</text>
+<text class="t small" x="1192" y="523" text-anchor="middle">K5 V</text>
+<text class="t small" x="1192" y="543" text-anchor="middle">0.65 M☉</text>
+<text class="t small" x="1192" y="563" text-anchor="middle">4,500 K</text>
+<text class="t small" x="1192" y="583" text-anchor="middle">0.12 L☉</text>
+<text class="t sub" x="40" y="630">Separations not to scale. Star disks to relative radius scale (1 R☉ = 24 px); colours from each star's blackbody temperature.</text>
+<text class="t node" x="40" y="700">Circumbinary zones</text>
+<text class="t sub" x="270" y="700">linear scale, AU</text>
+<text class="t node" x="130" y="777" text-anchor="end">A</text>
+<rect x="160.0" y="755.0" width="57.4" height="30" fill="#7a2020"/>
+<rect x="217.4" y="755.0" width="784.3" height="30" fill="#26314a"/>
+<rect x="761.8" y="755.0" width="267.5" height="30" fill="#2f9e5a" fill-opacity="0.85"/>
+<rect x="1001.7" y="755.0" width="338.3" height="30" fill="#7a2020" fill-opacity="0.75"/>
+<line x1="1001.7" y1="749.0" x2="1001.7" y2="791.0" stroke="#ff6b6b" stroke-width="2.5"/>
+<text class="t axis" x="1007.7" y="747.0">stable to 2.14 AU</text>
+<line x1="793.3" y1="749.0" x2="793.3" y2="791.0" stroke="#fff" stroke-width="2"/>
+<text class="t axis" x="761.8" y="805.0">HZ 1.53–2.21 (centre 1.61)</text>
+<text class="t node" x="130" y="855" text-anchor="end">B</text>
+<rect x="160.0" y="833.0" width="68.8" height="30" fill="#7a2020"/>
+<rect x="228.8" y="833.0" width="1111.2" height="30" fill="#26314a"/>
+<rect x="883.7" y="833.0" width="322.5" height="30" fill="#2f9e5a" fill-opacity="0.85"/>
+<text class="t axis" x="1334.0" y="825.0" text-anchor="end">stable to 31.9 AU →</text>
+<line x1="919.1" y1="827.0" x2="919.1" y2="869.0" stroke="#fff" stroke-width="2"/>
+<text class="t axis" x="883.7" y="883.0">HZ 1.84–2.66 (centre 1.93)</text>
+<text class="t node" x="130" y="933" text-anchor="end">C</text>
+<rect x="160.0" y="911.0" width="61.8" height="30" fill="#7a2020"/>
+<rect x="221.8" y="911.0" width="768.2" height="30" fill="#26314a"/>
+<rect x="738.2" y="911.0" width="255.7" height="30" fill="#2f9e5a" fill-opacity="0.85"/>
+<rect x="989.9" y="911.0" width="350.1" height="30" fill="#7a2020" fill-opacity="0.75"/>
+<line x1="989.9" y1="905.0" x2="989.9" y2="947.0" stroke="#ff6b6b" stroke-width="2.5"/>
+<text class="t axis" x="995.9" y="903.0">stable to 2.11 AU</text>
+<line x1="765.7" y1="905.0" x2="765.7" y2="947.0" stroke="#fff" stroke-width="2"/>
+<text class="t axis" x="738.2" y="961.0">HZ 1.47–2.12 (centre 1.54)</text>
+<line x1="160" y1="994" x2="1340" y2="994" stroke="#888" stroke-width="1.5"/>
+<line x1="160.0" y1="994" x2="160.0" y2="1002" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="160.0" y="1020" text-anchor="middle">0</text>
+<line x1="356.7" y1="994" x2="356.7" y2="1002" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="356.7" y="1020" text-anchor="middle">0.5</text>
+<line x1="553.3" y1="994" x2="553.3" y2="1002" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="553.3" y="1020" text-anchor="middle">1</text>
+<line x1="750.0" y1="994" x2="750.0" y2="1002" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="750.0" y="1020" text-anchor="middle">1.5</text>
+<line x1="946.7" y1="994" x2="946.7" y2="1002" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="946.7" y="1020" text-anchor="middle">2</text>
+<line x1="1143.3" y1="994" x2="1143.3" y2="1002" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="1143.3" y="1020" text-anchor="middle">2.5</text>
+<line x1="1340.0" y1="994" x2="1340.0" y2="1002" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="1340.0" y="1020" text-anchor="middle">3</text>
+<rect x="40" y="1041" width="26" height="18" fill="#7a2020"/>
+<text class="t small" x="76" y="1056">unstable (inside P-type limit / beyond S-type limit)</text>
+<rect x="542.4" y="1041" width="26" height="18" fill="#26314a"/>
+<text class="t small" x="578.4" y="1056">dynamically stable</text>
+<rect x="766.0" y="1041" width="26" height="18" fill="#2f9e5a"/>
+<text class="t small" x="802.0" y="1056">conservative habitable zone</text>
+<line x1="1063.4" y1="1039" x2="1063.4" y2="1061" stroke="#fff" stroke-width="2"/>
+<text class="t small" x="1073.4" y="1056">HZ centre</text>
+</svg>

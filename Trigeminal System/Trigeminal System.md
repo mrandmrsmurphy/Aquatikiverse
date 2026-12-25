@@ -12,9 +12,14 @@ age_gyr_min: 2
 age_gyr_max: 3
 distance_ly: 640
 status: "complete"
+cover: "Trigemina_system_diagram.svg"
 ---
 
 # Trigeminal System
+
+![[images/Trigemina_system_diagram.svg]]
+
+*Architecture of the six stars: hierarchy and orbits of the three F+K binaries (separations not to scale, star sizes to scale), and each binary's habitable and stable zones*
 
 The Trigeminal System is the stellar system of [[Trigemina]]: six stars in three close F+K binaries (A, B and C) arranged in two nested orbits. It has no known planets; its three computed circumbinary habitable zones are candidate sites for future worlds.
 

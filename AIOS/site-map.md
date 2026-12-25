@@ -52,5 +52,8 @@ Running table of the vault's pages and their status. "What changed and when" liv
 | .gitattributes | New (2026-11-20): line-ending and binary rules for git. | Active |
 | [AIOS/scripts/2026-12-25_render_star_disk.py](<scripts/2026-12-25_render_star_disk.py>) | New (2026-12-25): standard-library star renderer (Thrírlitir A test); writes `images/Thrírlitir_A_render_test.png`, embedded on `Thrírlitir.md`. | Test |
 | [AIOS/scripts/2026-12-25_render_dysmorph.py](<scripts/2026-12-25_render_dysmorph.py>) | New (2026-12-25): standard-library planet renderer for Dysmorph; writes `images/Dysmorph_render.png`, approved and embedded on `Dysmorph.md`. | Active |
+| [AIOS/scripts/2026-12-25_render_trigemina.py](<scripts/2026-12-25_render_trigemina.py>) | New (2026-12-25): standard-library six-star renderer for Trigemina; writes `images/Trigemina_render_draft.png`; superseded by the diagram below. | Superseded |
+| [AIOS/scripts/2026-12-25_trigemina_diagram.py](<scripts/2026-12-25_trigemina_diagram.py>) | New (2026-12-25): generates `images/Trigemina_system_diagram.svg` (hierarchy, stars to radius scale, circumbinary zones); approved and embedded on `Trigemina.md` and `Trigeminal System.md`. | Active |
+| [AIOS/scripts/2026-12-25_orpheus_eurydice_diagram.py](<scripts/2026-12-25_orpheus_eurydice_diagram.py>) | New (2026-12-25): generates `images/Orpheus_and_Eurydice_system_diagram.svg` (inner-system orbits, HZ, frost line; log-scale strip to Eurydice); awaiting the user's review before embedding. | Draft |
 
 *Update the relevant row whenever a page's scope or status changes; add a row for every new major file or folder.*

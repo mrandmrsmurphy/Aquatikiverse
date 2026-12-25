@@ -18,9 +18,14 @@ absolute_magnitude_v: 4
 apparent_magnitude_v: 8.9
 constellation: "Jinina"
 status: "complete"
+cover: "Trigemina_system_diagram.svg"
 ---
 
 # Trigemina
+
+![[images/Trigemina_system_diagram.svg]]
+
+*Architecture of the six stars: hierarchy and orbits of the three F+K binaries (separations not to scale, star sizes to scale), and each binary's habitable and stable zones*
 
 *Hierarchical six-star system*
 
