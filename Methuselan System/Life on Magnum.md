@@ -32,9 +32,14 @@ intelligent_species:
   - "None known"
 civilization_level: "None"
 surface_coverage: "~90% global ocean, 10% scattered landmasses"
+cover: "Life_on_Magnum_biosphere.jpg"
 ---
 
 # Life on Magnum
+
+![[images/Life_on_Magnum_biosphere.jpg]]
+
+*The present ocean biosphere of Magnum: radially symmetric Radionauts, smaller planimals, and reef-like colonies under hazy orange light*
 
 ## Biosphere properties
 
