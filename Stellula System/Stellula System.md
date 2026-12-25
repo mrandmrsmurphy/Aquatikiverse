@@ -9,13 +9,14 @@ system_mass_sun: 0.0934
 age_gyr: 2
 inclination_deg: 1
 spectral_type: "M9.5"
+cover: "Stellula_system_diagram.svg"
 ---
 
 # Stellula System
 
-![Artistic rendering of Stellula and its inner planets](../images/Stellula_System_diagram.png)
+![[images/Stellula_system_diagram.svg]]
 
-*Stellula, its three planets, and the brown dwarf Gigafusc*
+*Architecture of the Stellula System: inner planets on a linear scale, the whole system out to Gigafusc, and the star and brown dwarf to relative radius scale*
 
 ## System properties
 

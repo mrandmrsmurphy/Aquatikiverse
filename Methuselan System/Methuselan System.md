@@ -13,9 +13,14 @@ dec_deg: -47.3717
 hill_radius_km: 4936730
 inclination_deg: 0.5
 moons_count: 3
+cover: "Methuselan_system_diagram.svg"
 ---
 
 # Methuselan System
+
+![[images/Methuselan_system_diagram.svg]]
+
+*Architecture of the Methuselan System: Melchior around Methuselah, the moon system around Melchior, and the habitable zone and frost line by stellar epoch*
 
 *Methuselah (center), a low-mass red-to-blue dwarf with a long-lived planetary system*
 

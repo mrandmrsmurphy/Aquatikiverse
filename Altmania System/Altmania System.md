@@ -13,9 +13,14 @@ age_gyr: 3
 semimajor_au: 15
 eccentricity: 0.04
 period_days: 18627.8
+cover: "Altmania_system_diagram.svg"
 ---
 
 # Altmania System
+
+![[images/Altmania_system_diagram.svg]]
+
+*Architecture of the Altmania binary: the two stars about the barycentre, and each star's three planets with the modeled water-zone comparison*
 
 *The Altmania Binary System: Altmania A and B.*
 

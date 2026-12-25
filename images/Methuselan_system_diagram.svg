@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1400" width="1400" height="1400" version="1.1">
+<title>Methuselan System: architecture</title>
+<desc>Blue-dwarf Methuselah with Melchior at 0.25 AU, current conservative HZ ~0.13-0.19 AU, optimistic HZ ~0.25-0.30 AU and frost line ~0.38 AU. Moon panel: Clavelin, Magnum and Jéréboam in a near 1:2:4 resonance inside Melchior's Hill sphere. Epoch inset shows HZ and frost-line migration. Sizes proportional to radius, not to distance scale.</desc>
+<style>.t{font-family:Helvetica,Arial,sans-serif;fill:#fff}.title{font-size:34px;font-weight:bold}.sub{font-size:18px;fill:#bbb}.node{font-size:20px;font-weight:bold}.small{font-size:15px;fill:#ccc}.axis{font-size:15px;fill:#aaa}.orbit{fill:none;stroke:#777;stroke-width:1.5}</style>
+<rect width="1400" height="1400" fill="black"/>
+<text class="t title" x="40" y="58">Methuselan System</text>
+<text class="t sub" x="40" y="88">Methuselah · 0.15 M☉ · 0.30 R☉ · ~4,000 K · ~0.02 L☉ · ~3 Tyr · one gas giant and its moons</text>
+<text class="t node" x="40" y="136">Around Methuselah</text>
+<text class="t sub" x="230" y="136">linear scale, AU · current Blue Dwarf epoch</text>
+<path d="M 641.2 215.0 A 570.0 570.0 0 0 1 641.2 505.0 L 452.0 505.0 A 390.0 390.0 0 0 0 452.0 215.0 Z" fill="#2f9e5a" fill-opacity="0.40"/>
+<path d="M 978.2 215.0 A 900.0 900.0 0 0 1 978.2 505.0 L 825.8 505.0 A 750.0 750.0 0 0 0 825.8 215.0 Z" fill="#2f9e5a" fill-opacity="0.18"/>
+<text class="t small" x="570.0" y="187.0" text-anchor="middle" style="fill:#7fd6a0">conservative HZ ~0.13–0.19 AU</text>
+<text class="t small" x="915.0" y="533.0" text-anchor="middle" style="fill:#9ad4b0">optimistic HZ ~0.25–0.30 AU</text>
+<path d="M 1220.7 215.0 A 1140.0 1140.0 0 0 1 1220.7 505.0" fill="none" stroke="#7fb8ff" stroke-width="2" stroke-dasharray="8 6"/>
+<text class="t small" x="1220.7" y="207.0" text-anchor="middle" style="fill:#9cc8ff">frost line ≈0.38 AU</text>
+<circle cx="90" cy="360" r="22" fill="#ffd4a6"/>
+<text class="t node" x="90" y="412" text-anchor="middle">Methuselah</text>
+<text class="t small" x="90" y="434" text-anchor="middle">K7 V-like</text>
+<text class="t small" x="90" y="454" text-anchor="middle">0.15 M☉ · 0.02 L☉</text>
+<text class="t small" x="90" y="474" text-anchor="middle">0.30 R☉ · ~4,000 K</text>
+<path class="orbit" d="M 825.8 215.0 A 750.0 750.0 0 0 1 825.8 505.0"/>
+<circle cx="840.0" cy="360" r="16" fill="#6a8ec8"/>
+<text class="t node" x="840.0" y="324" text-anchor="middle">Melchior</text>
+<text class="t small" x="840.0" y="304" text-anchor="middle">0.25 AU · ~118 d</text>
+<text class="t small" x="840.0" y="286" text-anchor="middle">0.32 F⊕</text>
+<text class="t small" x="840.0" y="268" text-anchor="middle">~1.07 M♃ · ~1.02 R♃</text>
+<line x1="90" y1="570" x2="1350.0" y2="570" stroke="#888" stroke-width="1.5"/>
+<line x1="90.0" y1="570" x2="90.0" y2="579" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="90.0" y="597" text-anchor="middle">0.00</text>
+<line x1="270.0" y1="570" x2="270.0" y2="579" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="270.0" y="597" text-anchor="middle">0.06</text>
+<line x1="450.0" y1="570" x2="450.0" y2="579" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="450.0" y="597" text-anchor="middle">0.12</text>
+<line x1="630.0" y1="570" x2="630.0" y2="579" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="630.0" y="597" text-anchor="middle">0.18</text>
+<line x1="810.0" y1="570" x2="810.0" y2="579" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="810.0" y="597" text-anchor="middle">0.24</text>
+<line x1="990.0" y1="570" x2="990.0" y2="579" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="990.0" y="597" text-anchor="middle">0.30</text>
+<line x1="1170.0" y1="570" x2="1170.0" y2="579" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="1170.0" y="597" text-anchor="middle">0.36</text>
+<line x1="1350.0" y1="570" x2="1350.0" y2="579" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="1350.0" y="597" text-anchor="middle">0.42</text>
+<text class="t node" x="40" y="700">Around Melchior</text>
+<text class="t sub" x="210" y="700">linear scale, Melchior radii (R_Melchior ≈ 71,500 km) · Hill radius ~68.7 R_M (~4.9 million km), off this axis</text>
+<circle cx="90" cy="900" r="20" fill="#6a8ec8"/>
+<text class="t node" x="90" y="950" text-anchor="middle">Melchior</text>
+<path class="orbit" d="M 424.7 755.0 A 364.8 364.8 0 0 1 424.7 1045.0"/>
+<circle cx="454.8" cy="900" r="4.0" fill="#c4b08a"/>
+<text class="t node" x="454.8" y="872" text-anchor="middle">Clavelin</text>
+<text class="t small" x="454.8" y="852" text-anchor="middle">7.6 R_M · ~2.5 d</text>
+<text class="t small" x="454.8" y="834" text-anchor="middle">~0.54 million km</text>
+<text class="t small" x="454.8" y="816" text-anchor="middle">0.41 R⊕ · rock–ice</text>
+<path class="orbit" d="M 647.5 755.0 A 576.0 576.0 0 0 1 647.5 1045.0"/>
+<circle cx="666.0" cy="900" r="8.7" fill="#3d9a6a"/>
+<text class="t node" x="666.0" y="936" text-anchor="middle">Magnum</text>
+<text class="t small" x="666.0" y="958" text-anchor="middle">12 R_M · ~5.0 d</text>
+<text class="t small" x="666.0" y="976" text-anchor="middle">~0.86 million km</text>
+<text class="t small" x="666.0" y="994" text-anchor="middle">1.45 R⊕ · habitable ocean moon</text>
+<path class="orbit" d="M 990.4 755.0 A 912.0 912.0 0 0 1 990.4 1045.0"/>
+<circle cx="1002.0" cy="900" r="4.0" fill="#8eb4c8"/>
+<text class="t node" x="1002.0" y="872" text-anchor="middle">Jéréboam</text>
+<text class="t small" x="1002.0" y="852" text-anchor="middle">19 R_M · ~10.0 d</text>
+<text class="t small" x="1002.0" y="834" text-anchor="middle">~1.36 million km</text>
+<text class="t small" x="1002.0" y="816" text-anchor="middle">0.52 R⊕ · ice-dominated</text>
+<text class="t small" x="1122.0" y="908" text-anchor="middle" style="fill:#9aa">near 1 : 2 : 4</text>
+<line x1="90" y1="1045" x2="1242.0" y2="1045" stroke="#888" stroke-width="1.5"/>
+<line x1="90.0" y1="1045" x2="90.0" y2="1054" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="90.0" y="1072" text-anchor="middle">0</text>
+<line x1="282.0" y1="1045" x2="282.0" y2="1054" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="282.0" y="1072" text-anchor="middle">4</text>
+<line x1="474.0" y1="1045" x2="474.0" y2="1054" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="474.0" y="1072" text-anchor="middle">8</text>
+<line x1="666.0" y1="1045" x2="666.0" y2="1054" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="666.0" y="1072" text-anchor="middle">12</text>
+<line x1="858.0" y1="1045" x2="858.0" y2="1054" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="858.0" y="1072" text-anchor="middle">16</text>
+<line x1="1050.0" y1="1045" x2="1050.0" y2="1054" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="1050.0" y="1072" text-anchor="middle">20</text>
+<line x1="1242.0" y1="1045" x2="1242.0" y2="1054" stroke="#888" stroke-width="1.5"/>
+<text class="t axis" x="1242.0" y="1072" text-anchor="middle">24</text>
+<text class="t node" x="40" y="1145">HZ and frost line by epoch</text>
+<text class="t sub" x="290" y="1145">as stated on Methuselah.md · AU</text>
+<text class="t small" x="144" y="1190" text-anchor="end">RD  0–1 Tyr</text>
+<rect x="248.1" y="1175" width="52.9" height="20" fill="#2f9e5a" fill-opacity="0.8"/>
+<line x1="424.3" y1="1173" x2="424.3" y2="1197" stroke="#7fb8ff" stroke-width="2"/>
+<circle cx="600.5" cy="1185" r="4" fill="#6a8ec8"/>
+<text class="t small" x="144" y="1226" text-anchor="end">GU  1–2.5 Tyr</text>
+<rect x="336.2" y="1211" width="70.5" height="20" fill="#2f9e5a" fill-opacity="0.8"/>
+<line x1="635.7" y1="1209" x2="635.7" y2="1233" stroke="#7fb8ff" stroke-width="2"/>
+<circle cx="600.5" cy="1221" r="4" fill="#6a8ec8"/>
+<text class="t small" x="144" y="1262" text-anchor="end">BD  now</text>
+<rect x="389.0" y="1247" width="105.7" height="20" fill="#2f9e5a" fill-opacity="0.8"/>
+<line x1="829.5" y1="1245" x2="829.5" y2="1269" stroke="#7fb8ff" stroke-width="2"/>
+<circle cx="600.5" cy="1257" r="4" fill="#6a8ec8"/>
+<line x1="160" y1="1285" x2="900" y2="1285" stroke="#888" stroke-width="1.5"/>
+<line x1="160.0" y1="1285" x2="160.0" y2="1293" stroke="#888"/>
+<text class="t axis" x="160.0" y="1311" text-anchor="middle">0.00</text>
+<line x1="265.7" y1="1285" x2="265.7" y2="1293" stroke="#888"/>
+<text class="t axis" x="265.7" y="1311" text-anchor="middle">0.06</text>
+<line x1="371.4" y1="1285" x2="371.4" y2="1293" stroke="#888"/>
+<text class="t axis" x="371.4" y="1311" text-anchor="middle">0.12</text>
+<line x1="477.1" y1="1285" x2="477.1" y2="1293" stroke="#888"/>
+<text class="t axis" x="477.1" y="1311" text-anchor="middle">0.18</text>
+<line x1="582.9" y1="1285" x2="582.9" y2="1293" stroke="#888"/>
+<text class="t axis" x="582.9" y="1311" text-anchor="middle">0.24</text>
+<line x1="688.6" y1="1285" x2="688.6" y2="1293" stroke="#888"/>
+<text class="t axis" x="688.6" y="1311" text-anchor="middle">0.30</text>
+<line x1="794.3" y1="1285" x2="794.3" y2="1293" stroke="#888"/>
+<text class="t axis" x="794.3" y="1311" text-anchor="middle">0.36</text>
+<line x1="900.0" y1="1285" x2="900.0" y2="1293" stroke="#888"/>
+<text class="t axis" x="900.0" y="1311" text-anchor="middle">0.42</text>
+<rect x="960" y="1173" width="18" height="14" fill="#2f9e5a"/>
+<text class="t small" x="988" y="1185">conservative HZ</text>
+<line x1="969" y1="1197" x2="969" y2="1215" stroke="#7fb8ff" stroke-width="2"/>
+<text class="t small" x="988" y="1211">frost line</text>
+<circle cx="969" cy="1235" r="4" fill="#6a8ec8"/>
+<text class="t small" x="988" y="1240">Melchior at 0.25 AU</text>
+<text class="t sub" x="40" y="1348">Dots proportional to radius, not to the distance scale. Magnum's habitability is greenhouse-enabled; at 0.25 AU it sits outside the conservative HZ.</text>
+<text class="t sub" x="40" y="1372">Piccolo, Magnum's young subsatellite, is omitted. Melchior's Hill radius is ~0.033 AU, well outside the moon orbits shown.</text>
+</svg>
