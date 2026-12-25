@@ -7,9 +7,14 @@ tags:
   - "systems/bd-08-2823"
 system: "[[BD−08°2823 System]]"
 planet: "[[Oxhydra]]"
+cover: "Pumper_Beetles.jpg"
 ---
 
 # Pumper Beetles
+
+![[images/Pumper_Beetles.jpg]]
+
+*A kin cluster of shell-bodied Pumper Beetles in a siloxyl fracture, with sampling tendrils, a brine film, and a microbial garden beside an engineered tunnel*
 
 ## Biological properties
 
