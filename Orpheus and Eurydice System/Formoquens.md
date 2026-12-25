@@ -9,11 +9,14 @@ tags:
   - "systems/orpheus-and-eurydice"
 system: "[[Orpheus and Eurydice System]]"
 homeworld: "[[Alchemis]]"
+cover: "Formoquens.jpg"
 ---
 
 # Formoquens
 
-*Quadrupedal crystalline automaton from Alchemis*
+![[images/Formoquens.jpg]]
+
+*A quadrupedal crystalline automaton from Alchemis*
 
 ## Species properties
 

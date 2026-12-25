@@ -33,9 +33,14 @@ intelligent_species:
   - "Pedonpods"
 civilization_level: "Sapience-emergent; early tools, farming, and symbolic behavior; no established industrial civilization"
 surface_coverage: "Sub-Jovian temperate plains; Antijovian subsurface aquifers"
+cover: "Life_on_Nibbles_biosphere.jpg"
 ---
 
 # Life on Nibbles
+
+![[images/Life_on_Nibbles_biosphere.jpg]]
+
+*Sub-Jovian plains on Nibbles: patchy mats, aerial drifters, and a distant Pedonpod under Jerry and Tom’s accretion glow*
 
 ## Biosphere properties
 
