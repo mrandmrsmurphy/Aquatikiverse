@@ -32,14 +32,14 @@ escape_kms: 21.3502
 area_km2: 3998910000
 volume_km3: 23778600000000
 circumference_km: 112084
-cover: "Tito_terminator_concept.png"
+cover: "Tito_water_world.jpg"
 ---
 
 # Tito
 
-![[images/Tito_terminator_concept.png]]
+![[images/Tito_water_world.jpg]]
 
-*Terminator infrastructure and nightside cities on Tito*
+*Tito from orbit: a global dayside ocean, the nightside ice sheet and the lit terminator infrastructure, under the red-orange sun Stellula*
 
 ## Planetary properties
 
