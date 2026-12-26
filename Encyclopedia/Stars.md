@@ -47,6 +47,10 @@ A close binary acts as one source of luminosity L₁ + L₂ for distant planets,
 
 ## In the Aquatikiverse
 
+![[images/Stars_main_sequence_lineup.svg]]
+
+*The Sun and Thrírlitir A, B and C: disk radii to scale, blackbody colors, and luminosity on a linear scale. Lifetimes are order-of-magnitude estimates.*
+
 [[Thrírlitir]] is a hierarchical triple: A is an F8 V star (1.3 M☉, 1.35 R☉, 6,250 K, 2.505 L☉; M/L lifetime ≈ 5 Gyr), B a G8 V star (0.85 M☉, 0.88 R☉, 5,350 K, 0.566 L☉; ≈ 15 Gyr) and C an M1 V dwarf (0.40 M☉, 0.464 R☉, 3,800 K, 0.0405 L☉; ≈ 100 Gyr by this crude scaling). Their earth-like distances √L are 1.58 AU for A (where [[Aialon]] orbits) and 0.78 AU for the B+C pair (0.6065 L☉; where [[Valen]] orbits at 0.80 AU). A's more intense UV (UV-B 1.38 times the Sun's per unit flux) and B's red tail define the light environments of [[Aialon]], [[Valen]] and [[Aphrod]].
 
 ## References

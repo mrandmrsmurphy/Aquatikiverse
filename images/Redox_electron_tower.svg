@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1240" width="1440" height="1240" version="1.1">
+<title>Electron tower</title>
+<desc>Eleven redox couples placed by reduction potential at pH 7, from CO2/CH2O at -0.425 V at the top to H2O2/H2O at +1.348 V at the bottom. Arrows show electrons falling from hydrogen to oxygen, and from methane to nitrate, iron hydroxide and sulfate, with the energy released. A column lists the Aquatikiverse biospheres that use each couple.</desc>
+<rect width="1440" height="1240" fill="#000"/>
+<style>text{font-family:Helvetica,Arial,sans-serif;fill:#fff} .s{font-size:16px} .t{font-size:24px;font-weight:700} .h{font-size:15px;font-weight:700} .n{font-size:14px;fill:#ccc}</style>
+<text class="t" x="40" y="46">The electron tower</text>
+<text class="n" x="40" y="72">Electrons fall from a donor high on the tower to an acceptor lower down. The longer the drop, the more energy per electron. Rungs are at true voltage scale.</text>
+<text class="h" x="40" y="126">E°′ at pH 7 (V)</text>
+<text class="h" x="800" y="126">Couple (oxidized / reduced)</text>
+<text class="h" x="1070" y="126">Used by</text>
+<line x1="100" y1="170" x2="100" y2="1080" stroke="#888" stroke-width="1.5"/>
+<line x1="93" y1="217.9" x2="100" y2="217.9" stroke="#888"/>
+<text class="n" x="88" y="222.9" text-anchor="end">−0.4</text>
+<line x1="93" y1="313.7" x2="100" y2="313.7" stroke="#888"/>
+<text class="n" x="88" y="318.7" text-anchor="end">−0.2</text>
+<line x1="93" y1="409.5" x2="100" y2="409.5" stroke="#888"/>
+<text class="n" x="88" y="414.5" text-anchor="end">0</text>
+<line x1="93" y1="505.3" x2="100" y2="505.3" stroke="#888"/>
+<text class="n" x="88" y="510.3" text-anchor="end">+0.2</text>
+<line x1="93" y1="601.1" x2="100" y2="601.1" stroke="#888"/>
+<text class="n" x="88" y="606.1" text-anchor="end">+0.4</text>
+<line x1="93" y1="696.8" x2="100" y2="696.8" stroke="#888"/>
+<text class="n" x="88" y="701.8" text-anchor="end">+0.6</text>
+<line x1="93" y1="792.6" x2="100" y2="792.6" stroke="#888"/>
+<text class="n" x="88" y="797.6" text-anchor="end">+0.8</text>
+<line x1="93" y1="888.4" x2="100" y2="888.4" stroke="#888"/>
+<text class="n" x="88" y="893.4" text-anchor="end">+1.0</text>
+<line x1="93" y1="984.2" x2="100" y2="984.2" stroke="#888"/>
+<text class="n" x="88" y="989.2" text-anchor="end">+1.2</text>
+<line x1="93" y1="1080.0" x2="100" y2="1080.0" stroke="#888"/>
+<text class="n" x="88" y="1085.0" text-anchor="end">+1.4</text>
+<line x1="100" y1="205.9" x2="750" y2="205.9" stroke="#9fd08a" stroke-width="1.6" opacity="0.75"/>
+<line x1="750" y1="205.9" x2="790" y2="191.6" stroke="#9fd08a" stroke-width="1.2" opacity="0.75"/>
+<text class="s" x="800" y="196.6" style="fill:#9fd08a">CO₂ / CH₂O</text>
+<text class="s" x="985" y="196.6">−0.425</text>
+<text class="n" x="1070" y="196.6">Aphrod; Earth photosynthesis</text>
+<line x1="100" y1="211.2" x2="750" y2="211.2" stroke="#f0f0f0" stroke-width="1.6" opacity="0.75"/>
+<line x1="750" y1="211.2" x2="790" y2="225.6" stroke="#f0f0f0" stroke-width="1.2" opacity="0.75"/>
+<text class="s" x="800" y="230.6" style="fill:#f0f0f0">H⁺ / H₂</text>
+<text class="s" x="985" y="230.6">−0.414</text>
+<text class="n" x="1070" y="230.6">Azotia, Neonova, Ferruva, Oxhydra, Skemer</text>
+<line x1="100" y1="292.1" x2="750" y2="292.1" stroke="#9fd08a" stroke-width="1.6" opacity="0.75"/>
+<line x1="750" y1="292.1" x2="790" y2="280.5" stroke="#9fd08a" stroke-width="1.2" opacity="0.75"/>
+<text class="s" x="800" y="285.5" style="fill:#9fd08a">CO₂ / CH₄</text>
+<text class="s" x="985" y="285.5">−0.245</text>
+<text class="n" x="1070" y="285.5">Aphrod, Azotia, Neonova, Nibbles, Ferruva, Oxhydra</text>
+<line x1="100" y1="305.5" x2="750" y2="305.5" stroke="#e8d44d" stroke-width="1.6" opacity="0.75"/>
+<line x1="750" y1="305.5" x2="790" y2="314.5" stroke="#e8d44d" stroke-width="1.2" opacity="0.75"/>
+<text class="s" x="800" y="319.5" style="fill:#e8d44d">SO₄²⁻ / HS⁻</text>
+<text class="s" x="985" y="319.5">−0.217</text>
+<text class="n" x="1070" y="319.5">Ferruva, Oxhydra</text>
+<line x1="100" y1="345.8" x2="750" y2="345.8" stroke="#e08a4a" stroke-width="1.6" opacity="0.75"/>
+<line x1="750" y1="345.8" x2="790" y2="348.5" stroke="#e08a4a" stroke-width="1.2" opacity="0.75"/>
+<text class="s" x="800" y="353.5" style="fill:#e08a4a">Fe(OH)₃ / Fe(OH)₂</text>
+<text class="s" x="985" y="353.5">−0.133</text>
+<text class="n" x="1070" y="353.5">Aphrod</text>
+<line x1="100" y1="572.3" x2="750" y2="572.3" stroke="#6fa8ff" stroke-width="1.6" opacity="0.75"/>
+<line x1="750" y1="572.3" x2="790" y2="572.3" stroke="#6fa8ff" stroke-width="1.2" opacity="0.75"/>
+<text class="s" x="800" y="577.3" style="fill:#6fa8ff">NO₂⁻ / NH₄⁺</text>
+<text class="s" x="985" y="577.3">+0.340</text>
+<text class="n" x="1070" y="577.3">Azotia, Ferruva (nitrate to ammonium)</text>
+<line x1="100" y1="615.9" x2="750" y2="615.9" stroke="#6fa8ff" stroke-width="1.6" opacity="0.75"/>
+<line x1="750" y1="615.9" x2="790" y2="615.9" stroke="#6fa8ff" stroke-width="1.2" opacity="0.75"/>
+<text class="s" x="800" y="620.9" style="fill:#6fa8ff">NO₃⁻ / NO₂⁻</text>
+<text class="s" x="985" y="620.9">+0.431</text>
+<text class="n" x="1070" y="620.9">Azotia, Ferruva (nitrate to ammonium)</text>
+<line x1="100" y1="767.2" x2="750" y2="767.2" stroke="#6fa8ff" stroke-width="1.6" opacity="0.75"/>
+<line x1="750" y1="767.2" x2="790" y2="747.6" stroke="#6fa8ff" stroke-width="1.2" opacity="0.75"/>
+<text class="s" x="800" y="752.6" style="fill:#6fa8ff">NO₃⁻ / N₂</text>
+<text class="s" x="985" y="752.6">+0.747</text>
+<text class="n" x="1070" y="752.6">Nibbles</text>
+<line x1="100" y1="777.8" x2="750" y2="777.8" stroke="#e08a4a" stroke-width="1.6" opacity="0.75"/>
+<line x1="750" y1="777.8" x2="790" y2="781.6" stroke="#e08a4a" stroke-width="1.2" opacity="0.75"/>
+<text class="s" x="800" y="786.6" style="fill:#e08a4a">Fe³⁺ / Fe²⁺ (acid)</text>
+<text class="s" x="985" y="786.6">+0.769</text>
+<text class="n" x="1070" y="786.6">Neonova</text>
+<line x1="100" y1="799.8" x2="750" y2="799.8" stroke="#ff7a7a" stroke-width="1.6" opacity="0.75"/>
+<line x1="750" y1="799.8" x2="790" y2="815.6" stroke="#ff7a7a" stroke-width="1.2" opacity="0.75"/>
+<text class="s" x="800" y="820.6" style="fill:#ff7a7a">O₂ / H₂O</text>
+<text class="s" x="985" y="820.6">+0.815</text>
+<text class="n" x="1070" y="820.6">Middle Path, Skemer; Earth respiration</text>
+<line x1="100" y1="1055.1" x2="750" y2="1055.1" stroke="#ff7a7a" stroke-width="1.6" opacity="0.75"/>
+<line x1="750" y1="1055.1" x2="790" y2="1055.1" stroke="#ff7a7a" stroke-width="1.2" opacity="0.75"/>
+<text class="s" x="800" y="1060.1" style="fill:#ff7a7a">H₂O₂ / H₂O</text>
+<text class="s" x="985" y="1060.1">+1.348</text>
+<text class="n" x="1070" y="1060.1">Oxhydra, Ferruva</text>
+<circle cx="125" cy="211.2" r="4" fill="#ffffff"/>
+<line x1="125" y1="211.2" x2="125" y2="787.8" stroke="#ffffff" stroke-width="3"/>
+<polygon points="125,799.8 119.0,787.8 131.0,787.8" fill="#ffffff"/>
+<text class="h" x="139" y="385.8">H₂ with O₂</text>
+<text class="n" x="139" y="406.8">1.23 V × 4 e⁻</text>
+<text class="n" x="139" y="427.8">−474 kJ per O₂</text>
+<text class="n" x="139" y="448.8">the big payoff</text>
+<circle cx="290" cy="292.1" r="4" fill="#6fa8ff"/>
+<line x1="290" y1="292.1" x2="290" y2="755.2" stroke="#6fa8ff" stroke-width="3"/>
+<polygon points="290,767.2 284.0,755.2 296.0,755.2" fill="#6fa8ff"/>
+<text class="h" x="304" y="385.8">CH₄ with NO₃⁻</text>
+<text class="n" x="304" y="406.8">0.99 V × 8 e⁻</text>
+<text class="n" x="304" y="427.8">−766 kJ per CH₄</text>
+<text class="n" x="304" y="448.8">Nibbles</text>
+<circle cx="455" cy="292.1" r="4" fill="#e08a4a"/>
+<line x1="455" y1="292.1" x2="455" y2="333.8" stroke="#e08a4a" stroke-width="3"/>
+<polygon points="455,345.8 449.0,333.8 461.0,333.8" fill="#e08a4a"/>
+<text class="h" x="469" y="385.8">CH₄ with Fe(OH)₃</text>
+<text class="n" x="469" y="406.8">0.11 V × 8 e⁻</text>
+<text class="n" x="469" y="427.8">−86 kJ per CH₄</text>
+<text class="n" x="469" y="448.8">Aphrod</text>
+<circle cx="610" cy="292.1" r="4" fill="#e8d44d"/>
+<line x1="610" y1="292.1" x2="610" y2="297.5" stroke="#e8d44d" stroke-width="3"/>
+<polygon points="610,305.5 605.0,297.5 615.0,297.5" fill="#e8d44d"/>
+<text class="h" x="624" y="385.8">CH₄ with SO₄²⁻</text>
+<text class="n" x="624" y="406.8">0.028 V × 8 e⁻</text>
+<text class="n" x="624" y="427.8">−22 kJ per CH₄ *</text>
+<text class="n" x="624" y="448.8">Ferruva</text>
+<text class="n" x="800" y="447.8">Above: reduced forms are good donors.</text>
+<text class="n" x="800" y="469.8">Below: oxidized forms are good acceptors.</text>
+<text class="n" x="40" y="1130">* With CO₂ gas as the product. Written with bicarbonate, as in the reaction tables, the yield is −17 kJ. Either way it sits at the edge of the 15–20 kJ a cell needs to profit.</text>
+<text class="n" x="40" y="1154">Values are for water at 298 K, with solutes at 1 M, gases at 1 atm and pH 7. Dissolved Fe³⁺ exists only in acid; its potential is shown for comparison.</text>
+<text class="n" x="40" y="1178">Not on this tower: Stygium (arsenic in liquid SO₂), Dysmorph (uranium and cerium), Thionis (H₂S and sulfur) and the silane donor of Middle Path.</text>
+</svg>

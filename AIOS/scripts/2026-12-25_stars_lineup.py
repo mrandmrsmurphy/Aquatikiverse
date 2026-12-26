@@ -2,7 +2,7 @@
 """
 2026-12-25_stars_lineup.py
 
-Writes images/Stars_main_sequence_lineup_draft.svg: the Sun and Thrírlitir
+Writes images/Stars_main_sequence_lineup.svg: the Sun and Thrírlitir
 A, B and C as a main-sequence lineup for Encyclopedia/Stars.md.
 
 Disk radii are to scale. Colours are blackbody sRGB from each star's
@@ -17,7 +17,7 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.normpath(
-    os.path.join(HERE, "..", "..", "images", "Stars_main_sequence_lineup_draft.svg")
+    os.path.join(HERE, "..", "..", "images", "Stars_main_sequence_lineup.svg")
 )
 
 # name, type, radius Rsun, Teff K, luminosity Lsun, lifetime label

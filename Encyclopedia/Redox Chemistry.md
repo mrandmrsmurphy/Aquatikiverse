@@ -10,9 +10,14 @@ tags:
   - "chemistry"
   - "biology"
 status: "draft"
+cover: "Redox_electron_tower.svg"
 ---
 
 # Redox Chemistry
+
+![[images/Redox_electron_tower.svg]]
+
+*The electron tower: redox couples at true voltage scale, the biospheres that use them, and the energy released when electrons fall from donor to acceptor*
 
 ## Summary
 
@@ -36,7 +41,7 @@ A redox reaction splits into two half-reactions. Each couple (oxidized form / re
 | O₂ / H₂O | 4 | +0.815 |
 | H₂O₂ / H₂O | 2 | +1.348 |
 
-Electrons flow downhill, from a reduced species high in the table to an oxidized species lower down, and the voltage gap sets the energy: **ΔG = −n F ΔE**, with F = 96.485 kJ per volt per mole of electrons. Hydrogen with oxygen has a gap of 0.815 − (−0.414) = 1.23 V across 4 electrons, which is 474 kJ per mole of O₂. Methane with sulfate has a gap of only 0.028 V across 8 electrons: ΔG° ≈ −17 kJ per mole of methane, which is why sulfate-driven methane oxidation is a life on the edge. Two of the entries are fragile in this scale: dissolved Fe³⁺ exists only in acid (at neutral or alkaline pH iron precipitates as Fe(OH)₃, whose potential is 0.9 V lower), and H₂O₂ is so oxidizing that it attacks most organic molecules and decomposes by itself.
+Electrons flow downhill, from a reduced species high in the table to an oxidized species lower down, and the voltage gap sets the energy: **ΔG = −n F ΔE**, with F = 96.485 kJ per volt per mole of electrons. Hydrogen with oxygen has a gap of 0.815 − (−0.414) = 1.23 V across 4 electrons, which is 474 kJ per mole of O₂. Methane with sulfate has a gap of only 0.028 V across 8 electrons: about −22 kJ per mole of methane if the product is CO₂ gas, or −17 kJ if it is dissolved bicarbonate (the form used in the tables below), which is why sulfate-driven methane oxidation is a life on the edge. Two of the entries are fragile in this scale: dissolved Fe³⁺ exists only in acid (at neutral or alkaline pH iron precipitates as Fe(OH)₃, whose potential is 0.9 V lower), and H₂O₂ is so oxidizing that it attacks most organic molecules and decomposes by itself.
 
 ## The energy ledger
 
@@ -100,7 +105,7 @@ All reaction energies below are computed from standard formation energies for th
 | HS⁻ + 4 H₂O₂ → SO₄²⁻ + 4 H₂O + H⁺ | −1,169 | −1,209 | [[Life on Oxhydra]] |
 | SiH₄ + 2 O₂ → SiO₂ + 2 H₂O | −1,387 | −1,387 | [[Life on Middle Path]] |
 
-Reading the table is itself the analysis. The sulfate–methane reaction yields only −17 kJ, right at the minimum quantum, so a biosphere built on it can only be slow and thin. The iron–methane reaction on [[Aphrod]] yields −86 kJ because solid iron hydroxides are strongly bound, which is what limits its yield (about 1 ATP). The peroxide reactions of [[Oxhydra]] yield −340 to −1,230 kJ, far above the minimum, so peroxide organisms can afford to be sluggish and cold; the cost is that H₂O₂ itself takes +340 kJ per mole to make from water and H₂. Nitrate-driven methane oxidation on [[Nibbles (habitable moon)|Nibbles]] yields about −766 kJ per methane at pH 7, comparable with methane burning in oxygen (−818 kJ per CH₄ to CO₂ gas), so a nitrate-rich world can host a respiration as productive as oxygen's.
+Reading the table is itself the analysis. The sulfate–methane reaction yields only −17 kJ, right at the minimum quantum, so a biosphere built on it can only be slow and thin. The iron–methane reaction on [[Aphrod]] yields −86 kJ because solid iron hydroxides are strongly bound, which is what limits its yield (about 1 ATP). The peroxide reactions of [[Oxhydra]] yield −340 to −1,230 kJ, far above the minimum, so peroxide organisms can afford to be sluggish and cold; the cost is that H₂O₂ itself takes +340 kJ per mole to make from water. Nitrate-driven methane oxidation on [[Nibbles (habitable moon)|Nibbles]] yields about −766 kJ per methane at pH 7, comparable with methane burning in oxygen (−818 kJ per CH₄ to CO₂ gas), so a nitrate-rich world can host a respiration as productive as oxygen's.
 
 ### Regeneration reactions
 
