@@ -11,7 +11,7 @@ mass_earth: 1.4
 radius_earth: 0.949615
 radius_polar_earth: 0.948831
 semimajor_au: 1.6
-period_days: 840.075
+period_days: 831.7
 flux_earth: 0.15
 albedo_bond: 0.3
 temperature_mean_k: 325

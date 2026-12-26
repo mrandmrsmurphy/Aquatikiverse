@@ -57,5 +57,5 @@ The vault uses these tools to check its own worlds. In [[Thrírlitir System]], V
 
 - [JPL Planetary Physical Parameters](https://ssd.jpl.nasa.gov/planets/phys_par.html) and [NASA Planetary Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html): the Solar System values used above.
 - [Holman & Wiegert 1999, "Long-term stability of planets in binary systems"](https://arxiv.org/abs/astro-ph/9809315): the critical-radius formulae.
-- Kopp & Lean 2011, *Geophysical Research Letters* 38, L01706, the solar constant of 1,361 W/m² (cited from memory; not yet checked against the source).
+- [Kopp & Lean 2011, "A new, lower value of total solar irradiance"](https://doi.org/10.1029/2010GL045777), *Geophysical Research Letters* 38, L01706: the solar constant, 1,360.8 ± 0.5 W/m² (rounded to 1,361 here).
 - The Kepler, Hill, Roche and equilibrium-temperature formulae are standard textbook results.

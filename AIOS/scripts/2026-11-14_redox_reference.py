@@ -1,8 +1,8 @@
 """Redox reference calculations for Encyclopedia/Redox Chemistry.md.
 
 Standard Gibbs energies of formation (298 K, kJ/mol): solutes at 1 M, gases at 1 atm,
-solids pure. Values are standard textbook (NBS/CODATA-type) numbers entered from memory
-and NOT yet checked against the tables; each reaction below is atom- and charge-balanced
+solids pure. Values agree with Thauer et al. 1977 Table 15 (solutes and gases) and OpenStax
+Chemistry 2e Appendix G (iron hydroxides, SiH4, SiO2, enthalpies); each reaction below is atom- and charge-balanced
 by the script. Run with: python3 -I redox_reference.py
 """
 import json, re, math, os

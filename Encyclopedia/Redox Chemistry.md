@@ -50,7 +50,7 @@ For a reaction written out and balanced, the standard free-energy change is the 
 Three benchmarks keep numbers in proportion:
 
 - **ATP** costs roughly 50–70 kJ per mole to make inside a cell, so a reaction yielding −100 kJ pays for 1–2 ATP.
-- **Minimum quantum:** a cell can only conserve energy from a reaction that yields about −15 to −20 kJ or more (about a third of an ATP, because the cell's proton pump moves ions in whole units). Below that, no organism can profit, whatever the chemistry says on paper.
+- **Minimum quantum:** a cell can only conserve energy from a reaction that yields about −15 to −20 kJ or more (about a third of an ATP, because the cell's proton pump moves ions in whole units). The exact figure depends on the voltage across the cell's membrane, and the lowest reported for a living organism is −8 to −20 kJ. Well below that, no organism can profit, whatever the chemistry says on paper.
 - **Kinetics:** a large negative ΔG says a reaction is allowed, not that it happens. Most strongly favoured reactions (methane with oxygen, hydrogen with sulfur) are slow without a catalyst, and the catalyst is the enzyme or mineral surface. Biospheres exploit this: they live where a reaction is thermodynamically open but kinetically held shut.
 
 ## Closing the loop
@@ -135,6 +135,8 @@ The vault treats a biosphere's reaction set as the thing that connects a world's
 
 ## References
 
-- Thauer, Jungermann & Decker 1977, "Energy conservation in chemotrophic anaerobic bacteria", *Bacteriological Reviews* 41, 100–180: the standard table of E°′ values and free energies for microbial couples (cited from memory; not yet checked against the source).
-- Schink 1997, "Energetics of syntrophic cooperation in methanogenic degradation", *Microbiology and Molecular Biology Reviews* 61, 262–280: the minimum energy quantum of about −20 kJ per reaction (cited from memory; not yet checked against the source).
-- Stumm & Morgan, *Aquatic Chemistry* (3rd ed., 1996) and the NBS/CODATA thermodynamic tables: standard formation energies and pH-dependent redox calculations (textbook results; the values used here were entered from memory and not yet checked against the tables).
+- [Thauer, Jungermann & Decker 1977, "Energy conservation in chemotrophic anaerobic bacteria"](https://pmc.ncbi.nlm.nih.gov/articles/PMC413997/), *Bacteriological Reviews* 41, 100–180: formation energies and E°′ values for microbial couples. Its formation energies reproduce the potentials on this page to within 0.001 V, apart from the iron hydroxide couple, which it does not cover.
+- [Schink 1997, "Energetics of syntrophic cooperation in methanogenic degradation"](https://doi.org/10.1128/mmbr.61.2.262-280.1997), *Microbiology and Molecular Biology Reviews* 61, 262–280: the cost of ATP in a cell, and a minimum energy quantum of one-third of an ATP, which it puts at 20–25 kJ.
+- [Müller & Hess 2017, "The Minimum Biological Energy Quantum"](https://doi.org/10.3389/fmicb.2017.02019), *Frontiers in Microbiology* 8, 2019: the lower range used here, −14.5 to −20.2 kJ to move one ion across a membrane at 150 to 210 mV, and the lowest reported value.
+- [OpenStax *Chemistry 2e*, Appendix G](https://openstax.org/books/chemistry-2e/pages/g-standard-thermodynamic-properties-for-selected-substances): formation energies of the iron hydroxides, silane and silica, which Thauer's table does not list.
+- Stumm & Morgan, *Aquatic Chemistry* (3rd ed., 1996): further reading on pH-dependent redox calculations; no value here is taken from it.

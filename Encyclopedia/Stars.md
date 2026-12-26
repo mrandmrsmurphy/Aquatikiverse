@@ -39,7 +39,7 @@ Luminosity follows from radius and temperature: **L = 4πR²σT⁴**, or L/L☉ 
 
 ## Habitable zones
 
-The distance at which a planet receives the same flux as Earth scales as √L, so a star's "Earth-like" distance is a ≈ √(L/L☉) AU. The conservative habitable zone is wider (its inner edge set by a runaway-greenhouse limit, its outer edge by the limit of CO₂ greenhouse warming) and shifts with the star's spectrum. Faint red dwarfs have close, narrow zones where tidal locking and flares matter; heavier F stars have wide, distant zones and shorter lifetimes.
+The distance at which a planet receives the same flux as Earth scales as √L, so a star's "Earth-like" distance is a ≈ √(L/L☉) AU. The conservative habitable zone is a band around that distance (its inner edge set by a runaway-greenhouse limit, its outer edge by the limit of CO₂ greenhouse warming; about 0.95–1.68 AU for the Sun) and shifts with the star's spectrum. Faint red dwarfs have close, narrow zones where tidal locking and flares matter; heavier F stars have wide, distant zones and shorter lifetimes.
 
 ## Binaries and flux variation
 
@@ -57,5 +57,6 @@ A close binary acts as one source of luminosity L₁ + L₂ for distant planets,
 
 - [NASA Sun Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html): the Sun's mass, radius, luminosity and effective temperature.
 - [ESO, Hertzsprung–Russell Diagram](https://www.eso.org/public/images/eso0728c/): the chart on this page. Credit ESO, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- Kasting, Whitmire & Reynolds 1993, *Icarus* 101, 108, habitable zones around main-sequence stars (cited from memory; not yet checked against the source).
+- [Kopparapu et al. 2014, "Habitable zones around main-sequence stars: dependence on planetary mass"](https://arxiv.org/abs/1404.5292), *Astrophysical Journal Letters* 787, L29: the runaway-greenhouse and maximum-greenhouse limits.
+- [Kasting, Whitmire & Reynolds 1993, "Habitable zones around main sequence stars"](https://doi.org/10.1006/icar.1993.1010), *Icarus* 101, 108–128: the original climate-model limits, with the conservative inner edge set by water loss instead (0.95 AU).
 - The mass–luminosity relation, blackbody laws and main-sequence lifetime scaling are standard textbook results; the M/L lifetimes quoted are order-of-magnitude estimates.

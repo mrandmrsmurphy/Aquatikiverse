@@ -160,7 +160,7 @@ Flux is the stellar flux at the world's orbit. Mean temperature is the adopted m
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [[Alchemis]] | 3.5 | 1.3 | 8.73 | 20.3 | 0.4 | 104 | 2.5 | — |
 | [[Laputa]] | 1.8 | 1.3 | 4.49 | 10.4 | 0.63 | 205 | 1.01 | 289 |
-| [[Dysmorph]] | 1.4 | 0.95 | 9.01 | 15.2 | 1.6 | 840 | 0.15 | 325 |
+| [[Dysmorph]] | 1.4 | 0.95 | 9.01 | 15.2 | 1.6 | 832 | 0.15 | 325 |
 
 ## Brown dwarfs
 
