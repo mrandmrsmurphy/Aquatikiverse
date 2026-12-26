@@ -55,7 +55,7 @@ Approximate properties by epoch:
 - Early Red Dwarf (RD) epoch (0–1 trillion years):
   - Luminosity: L ≈ 0.003 L☉
   - Radius: R ≈ 0.18 R☉
-  - Effective temperature: T_eff ≈ 3200 K
+  - Effective temperature: $T_\text{eff}$ ≈ 3200 K
   - Peak emission: near ~900 nm (near-infrared)
 
 - Glow-Up (GU) epoch (1–2.5 trillion years):
@@ -66,7 +66,7 @@ Approximate properties by epoch:
 - Blue Dwarf (BD) epoch (2.5 trillion years–present):
   - Luminosity (current): L ≈ 0.02 L☉
   - Radius (current): R ≈ 0.30 R☉
-  - Effective temperature (current): T_eff ≈ 4000 K
+  - Effective temperature (current): $T_\text{eff}$ ≈ 4000 K
   - Peak emission: near ~720 nm (deep red), with a much larger visible component than in the early RD phase
 
 At its current age of roughly 3 trillion years, Methuselah is in the late part of its hydrogen-burning life. Published models of very low-mass stars (Laughlin, Bodenheimer & Adams 1997) give burning lifetimes of ~10¹³ yr at 0.08 M☉, somewhat more than 6×10¹² yr at 0.10 M☉ and ~10¹² yr at 0.20 M☉, so a 0.15 M☉ star burns for several trillion years (about 2–3 Tyr by interpolation, up to ~6–8 Tyr in other models). In those models the radius first grows to a maximum and then shrinks while the surface temperature keeps rising: the star will become a true blue dwarf (a temperature peak near 5,800 K for the 0.10 M☉ model) and finally cool as a helium white dwarf. The 4,000 K, 0.30 R☉ phase of the vault is the brightening that precedes that blue-dwarf peak.
@@ -101,7 +101,7 @@ In this framework, Melchior (and thus Magnum) at 0.25 AU has spent most of cosmi
 
 Methuselah provides the radiative environment that governs the long-term climate and habitability of the [[Methuselan System]]. At Melchior’s orbital distance of 0.25 AU, the present stellar flux is:
 
-> F ≈ (0.02 L☉) / (0.25 AU)² ≈ 0.32 F⊕
+$$F = \frac{L}{a^2} \approx \frac{0.02}{0.25^2} \approx 0.32 F_\oplus$$
 
 At that distance, the equilibrium temperature for a Bond albedo of 0.30 and uniform redistribution is around 190 K, far below the freezing point of water. Magnum’s observed climate is considerably warmer, with a mean near 270 K. Its atmosphere has a surface pressure of 2.5–4 bar with about 0.15–0.25 bar of CO₂, a greenhouse of roughly +80 K (an optical depth of about 4, compared with Earth's 0.8). The result is a temperate, ocean-dominated habitable environment on a world that technically lies outside Methuselah’s conservative HZ.
 
@@ -135,9 +135,9 @@ Methuselah shows no known strong variability, large flares, or irregular dimming
 
 ## Physical basis
 
-**Luminosity and colour.** The luminosity follows L = R² (T / 5,772 K)⁴. The present values, R = 0.30 R☉ and T = 4,000 K, give 0.0208 L☉ (a luminosity of exactly 0.02 L☉ corresponds to 3,963 K). The early values, 0.18 R☉ and 3,200 K, give 0.003 L☉ (0.003 L☉ corresponds to 3,184 K). By Wien's law the spectrum peaks at 905 nm at 3,200 K, 724 nm at 4,000 K and 527 nm at 5,500 K, the temperature the star approaches at the blue-dwarf peak.
+**Luminosity and colour.** The luminosity in solar units follows $L = R^2 (T/5772 \text{ K})^4$. The present values, $R$ = 0.30 R☉ and $T$ = 4,000 K, give 0.0208 L☉ (a luminosity of exactly 0.02 L☉ corresponds to 3,963 K). The early values, 0.18 R☉ and 3,200 K, give 0.003 L☉ (0.003 L☉ corresponds to 3,184 K). By Wien's law the spectrum peaks at 905 nm at 3,200 K, 724 nm at 4,000 K and 527 nm at 5,500 K, the temperature the star approaches at the blue-dwarf peak.
 
-**Zones.** The conservative habitable zone lies between √(L/1.1) and √(L/0.53) AU and the frost line at √(L/0.139) AU:
+**Zones.** The conservative habitable zone lies between $\sqrt{L/1.1}$ and $\sqrt{L/0.53}$ AU and the frost line at $\sqrt{L/0.139}$ AU:
 
 | Luminosity (L☉) | Habitable zone (AU) | Frost line (AU) |
 | --- | --- | --- |

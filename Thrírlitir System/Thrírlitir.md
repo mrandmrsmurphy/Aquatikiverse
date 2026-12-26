@@ -157,7 +157,7 @@ For the inhabitants of [[Aialon]] and [[Valen]], Thrírlitir’s three suns are 
 
 ## Physical basis
 
-**Luminosities.** L = R² (T / 5,772 K)⁴ gives 2.505 L☉ for A and 0.572 L☉ for B, against the adopted 2.505 and 0.566. C's radius of 0.464 R☉ makes its radius, temperature (3,800 K) and adopted luminosity (0.0405 L☉) agree.
+**Luminosities.** In solar units, $L = R^2 (T/5772 \text{ K})^4$ gives 2.505 L☉ for A and 0.572 L☉ for B, against the adopted 2.505 and 0.566. C's radius of 0.464 R☉ makes its radius, temperature (3,800 K) and adopted luminosity (0.0405 L☉) agree.
 
 **System extent.** The outer boundary of about 1.5 light-years is the effective extent of the system's comet cloud and debris, not a tidal Hill radius (the rough Galactic tidal radius for 2.55 M☉ is about 6 light-years).
 

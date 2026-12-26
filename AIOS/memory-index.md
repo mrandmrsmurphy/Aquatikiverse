@@ -32,3 +32,4 @@ Read this first, every session, before touching vault content. Each line points 
 - [Formoquen renders](memory/feedback_formoquen_renders.md) — Future Formoquen renders should be headless modular lattices; the approved first study still has an animal-like head.
 - [Skemer images](memory/feedback_skemer_images.md) — Skemer image replacements done; keep `Skemer_and_moon_in_space.png`; surface, biosphere and Skemer-mense images replaced.
 - [Rendering capability](memory/project_rendering_capability.md) — No numpy/PIL/matplotlib here; star renders use a standard-library script (tested 2026-12-25 on Thrírlitir A).
+- [LaTeX for formulas](memory/feedback_latex_for_formulas.md) — Formulas are written as `$...$` or `$$...$$`; chemistry and plain values stay as text.

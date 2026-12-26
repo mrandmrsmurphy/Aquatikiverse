@@ -39,8 +39,8 @@ Tom is modeled as a Kerr black hole of approximately 5×10⁶ M☉, with provisi
 
 | Property | Working value or interpretation |
 | --- | --- |
-| Gravitational radius GM/c² | ~0.0494 AU |
-| Schwarzschild radius 2GM/c² | ~0.0987 AU; nonrotating reference |
+| Gravitational radius $GM/c^2$ | ~0.0494 AU |
+| Schwarzschild radius $2GM/c^2$ | ~0.0987 AU; nonrotating reference |
 | Kerr horizon radius | ~0.0525–0.0592 AU for the assumed spin range, in Boyer–Lindquist coordinates |
 | Bolometric luminosity | ~2,000 L☉ / 7.66×10²⁹ W, selected to support Nibbles’ heat budget |
 | Eddington luminosity | ~6.3×10³⁷ W, electron-scattering reference |

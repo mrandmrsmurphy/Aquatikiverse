@@ -141,7 +141,7 @@ Quoted radii follow the new explicit size convention; masses are nominal inputs 
 
 The minor-moon census remains50–200, with potentially overlapping categories:6–12shepherds,50–100captured bodies,20–30collision-chain fragments and 10–15quasi-hydrostatic candidates300–800 km insize. Their shape/volatile retention and individual long-term orbits are not established by size alone. No total of 10–15rounded bodies is applied to the entire Aethonix system.
 
-A0.2R_Clocation span is~5097 km, distinct from narrow strand widths. A diffuse sheet can occupy2.1–2.3R_Cwhile the named mid strand sits near 2.05R_C; erosion/collisions replenish fine grains and shepherd dynamics shape arcs. Color, density, optical depth and the thermal/condensation profiles of methane/NH₃/H₂S-bearing atmosphere and satellites remain separate physical requirements. A cold effective temperature itself is not an automatic observational detection advantage.
+A location span of 0.2 Cryodon radii is ~5097 km, distinct from narrow strand widths. A diffuse sheet can occupy 2.1–2.3 Cryodon radii while the named mid strand sits near 2.05 radii; erosion/collisions replenish fine grains and shepherd dynamics shape arcs. Color, density, optical depth and the thermal/condensation profiles of methane/NH₃/H₂S-bearing atmosphere and satellites remain separate physical requirements. A cold effective temperature itself is not an automatic observational detection advantage.
 
 ## Physical basis
 

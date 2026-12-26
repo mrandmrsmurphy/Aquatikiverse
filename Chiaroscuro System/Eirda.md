@@ -45,8 +45,8 @@ cover: "Eirda_twilight.png"
 | Period | ≈3.33 years (≈1,216 days), nominal Keplerian value |
 | Inclination | Nearly coplanar reference orbit. Exact eclipse geometry remains to be specified. |
 | Mean radius | 1.05 R⊕ |
-| Surface area | 5.62 × 10^14 m² |
-| Volume | 1.25 × 10^21 m³ |
+| Surface area | 5.62 × 10¹⁴ m² |
+| Volume | 1.25 × 10²¹ m³ |
 | Density | ~5.7 g/cm³ |
 | Mass | 1.2 M⊕ |
 | Surface gravity | ~10.7 m/s² |

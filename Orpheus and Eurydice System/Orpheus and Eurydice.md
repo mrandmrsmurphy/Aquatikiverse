@@ -93,4 +93,4 @@ The system motivates study of chemically enriched planetary environments, possib
 
 ## Physical basis
 
-The adopted 0.79 M☉, 5250 K and 0.40 L☉ agree with a radius of about 0.765 R☉ (L = R²(T/5772 K)⁴). Formation and recycling histories are explicitly uncertain. The system has two current stellar objects and three planets, and the 20–40 AU companion distance is an observational estimate, not a specified periastron or apastron range.
+The adopted 0.79 M☉, 5250 K and 0.40 L☉ agree with a radius of about 0.765 R☉ ($L = R^2 (T/5772 \text{ K})^4$ in solar units). Formation and recycling histories are explicitly uncertain. The system has two current stellar objects and three planets, and the 20–40 AU companion distance is an observational estimate, not a specified periastron or apastron range.

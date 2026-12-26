@@ -38,7 +38,7 @@ cover: "Trigemina_system_diagram.svg"
 | Right ascension | 12h 00m 00s (placeholder) |
 | Declination | +00° 00′ 00″ (placeholder) |
 | Apparent visual magnitude | ~8.9 (combined; 8.71 L☉ at 200 pc) |
-| Absolute visual magnitude | ~4.0 (M_bol ≈ 2.4) |
+| Absolute visual magnitude | ~4.0 ($M_\text{bol}$ ≈ 2.4) |
 | Distance from Earth | 640 ± 40 ly (200 ± 10 pc) |
 | Age | ~2–3 Gyr (limited by the F3 star's ~3.6 Gyr lifetime) |
 
@@ -53,7 +53,7 @@ cover: "Trigemina_system_diagram.svg"
 | C1 | F4 V | 1.19 ± 0.06 | 6,400 ± 120 | 2.31 | 1.32 ± 0.08 |
 | C2 | K7 V | 0.58 ± 0.04 | 3,900 ± 100 | 0.07 | 0.56 ± 0.05 |
 
-The listed luminosities agree with L = R²(T/5772 K)⁴ within the stated radius and temperature errors (for example A1 2.67, C1 2.63 and C2 0.065 L☉). The mass–luminosity pairings are typical of main-sequence F and K stars. System: [[Trigeminal System]].
+The listed luminosities agree with $L = R^2 (T/5772 \text{ K})^4$ within the stated radius and temperature errors (for example A1 2.67, C1 2.63 and C2 0.065 L☉). The mass–luminosity pairings are typical of main-sequence F and K stars. System: [[Trigeminal System]].
 
 **Trigemina** is a hierarchical sextuple star system about 200 parsecs from Earth. It has three gravitationally bound binaries, each pairing an F-type star with a K-type companion in a tight orbit of a few days. The binaries A and C orbit each other, and binary B orbits the A–C pair far out. The system is dynamically stable on long timescales. It holds no known planets, but each binary has a computed circumbinary habitable zone. It is a rare sextuple system that could host three independent habitable planets, each associated with its own F+K stellar pair, and its moderate eccentricities and inclinations are consistent with formation by core fragmentation.
 
@@ -81,7 +81,7 @@ Binary B orbits the A–C barycentre at 220 AU (154–286 AU) with eccentricity 
 
 ## Habitable zones
 
-Each binary's habitable zone is circumbinary. Conservative zones scale as √(L/1.1) to √(L/0.53) AU:
+Each binary's habitable zone is circumbinary. Conservative zones scale as $\sqrt{L/1.1}$ to $\sqrt{L/0.53}$ AU:
 
 | Binary | Combined L (L☉) | Centre (AU) | Conservative zone (AU) | Stability limit (AU) |
 | --- | --- | --- | --- | --- |
@@ -109,7 +109,7 @@ The Holman–Wiegert limits (2.1 AU for A and C) are a conservative bound: orbit
 
 ## Physical basis
 
-**Stars.** The listed luminosities agree with L = R²(T/5,772 K)⁴ within the stated errors: the formula gives 2.67, 0.078, 3.59, 0.133, 2.63 and 0.065 L☉ for A1, A2, B1, B2, C1 and C2, against the listed 2.52, 0.07, 3.62, 0.12, 2.31 and 0.07. The binary luminosities are 2.59, 3.74 and 2.38 L☉ (8.71 L☉ in total), and the binary masses are 1.80, 1.96 and 1.77 M☉ (3.57 M☉ for A+C and 5.53 M☉ for the whole system).
+**Stars.** The listed luminosities agree with $L = R^2 (T/5772 \text{ K})^4$ within the stated errors: the formula gives 2.67, 0.078, 3.59, 0.133, 2.63 and 0.065 L☉ for A1, A2, B1, B2, C1 and C2, against the listed 2.52, 0.07, 3.62, 0.12, 2.31 and 0.07. The binary luminosities are 2.59, 3.74 and 2.38 L☉ (8.71 L☉ in total), and the binary masses are 1.80, 1.96 and 1.77 M☉ (3.57 M☉ for A+C and 5.53 M☉ for the whole system).
 
 **Photometry.** A bolometric magnitude of 2.39 for 8.71 L☉ puts the system at V ≈ 8.9 at 200 pc; a visual magnitude of 10.5 would need a distance of about 419 pc.
 

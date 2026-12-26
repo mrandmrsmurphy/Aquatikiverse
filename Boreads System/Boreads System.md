@@ -77,7 +77,7 @@ These are deep-time groupings of ecological, evolutionary, and cultural successi
 
 At 0.006 AU, the detached circular quadrupole coalescence reference for 0.65+0.55 M☉ is approximately **0.97 Gyr**. Mass transfer/contact begins before point masses literally merge. This future evolution is distinct from the present cooling-driven diaspora and does not automatically imply a supernova. [Peters (1964)](https://doi.org/10.1103/PhysRev.136.B1224).
 
-Backward integration of `a⁴` under that idealized gravitational-wave law gives approximately **0.00879 AU** at seeding and **0.00917 AU** at the last common-envelope reference event. An empirical circular circumbinary test-particle fit places the critical axis near 2.42 binary separations: about **0.0222 AU** in that earlier envelope-era snapshot and **0.0145 AU** now. Thus the new 0.030 AU orbit has screening margin at both epochs, unlike the old fixed 0.015 AU layout. The fit is a guide, not a proof for a massive, tidally evolving, irradiated planet. [Holman and Wiegert (1999)](https://arxiv.org/abs/astro-ph/9809315).
+Backward integration of $a^4$ under that idealized gravitational-wave law gives approximately **0.00879 AU** at seeding and **0.00917 AU** at the last common-envelope reference event. An empirical circular circumbinary test-particle fit places the critical axis near 2.42 binary separations: about **0.0222 AU** in that earlier envelope-era snapshot and **0.0145 AU** now. Thus the new 0.030 AU orbit has screening margin at both epochs, unlike the old fixed 0.015 AU layout. The fit is a guide, not a proof for a massive, tidally evolving, irradiated planet. [Holman and Wiegert (1999)](https://arxiv.org/abs/astro-ph/9809315).
 
 Low eccentricity, tides, relativity, planetary spin, and the whole slowly changing architecture still need modeling. Binary-driven oscillations are not equivalent to a single Keplerian eccentricity or to two suns fixed in the sky.
 
@@ -94,7 +94,7 @@ A direct planar three-body screen used the two adopted stellar masses and a 0.77
 
 No trial crossed the screening thresholds of planetary radius below 1.5 binary separations or above twice the nominal planet axis. These thresholds are diagnostics, not a measured boundary. The initial Kepler circles include free and forced responses to the binary; the quoted osculating eccentricities do not directly define dissipative tidal forcing.
 
-Reproducibility: AU–Julian-year–M☉ units, G=4π², 1 M⊕=3.0034896×10⁻⁶ M☉. The stars initially lie on the x-axis about their barycenter, with circular relative velocity. Planet phase is k×2.3999632297 radians and its speed initially sqrt(G×1.20/0.030). Direct pairwise accelerations are integrated by the fourth-order symmetric composition of velocity-Verlet with coefficients w₁=1/(2−2^(1/3)), w₀=−2^(1/3)/(2−2^(1/3)), w₁. Steps are 2×10⁻⁶ year for the wider binary snapshots and 10⁻⁶ year for the present one and the envelope-era half-step check. Radius and orbital-element diagnostics are sampled every 25 steps and energy every 2,500 steps.
+Reproducibility: AU–Julian-year–M☉ units, $G = 4\pi^2$, 1 M⊕=3.0034896×10⁻⁶ M☉. The stars initially lie on the x-axis about their barycenter, with circular relative velocity. Planet phase is $k \times 2.3999632297$ radians and its speed initially $\sqrt{G \times 1.20/0.030}$. Direct pairwise accelerations are integrated by the fourth-order symmetric composition of velocity-Verlet with coefficients $w_1, w_0, w_1$, where $w_1 = 1/(2 - 2^{1/3})$ and $w_0 = -2^{1/3}/(2 - 2^{1/3})$. Steps are 2×10⁻⁶ year for the wider binary snapshots and 10⁻⁶ year for the present one and the envelope-era half-step check. Radius and orbital-element diagnostics are sampled every 25 steps and energy every 2,500 steps.
 
 This is a short screening result, not a 3.5 Gyr certification. It omits evolving binary separation, relativistic precession, tides, oblateness, inclination, climate, mass loss, and formation/capture transport. Long integrations initialized on low-free-eccentricity circumbinary trajectories and coupled to the inspiral and spin history remain necessary.
 
@@ -102,11 +102,19 @@ This is a short screening result, not a 3.5 Gyr certification. It omits evolving
 
 A planet around a moving binary experiences a varying tidal tensor even when its mean orbit is nearly circular. A habitability assessment must include the individual moving stars and the planet’s frequency-dependent solid and ocean response. The old assertion that low eccentricity alone ensures negligible tidal heating is not used.
 
-As a diagnostic, for prescribed circular stellar and planetary trajectories and synchronous mean rotation, the degree-two tidal tensor is `Eᵢⱼ = Σ Gm [3rᵢrⱼ/r⁵ − δᵢⱼ/r³]` in the body frame. Fourier amplitudes through harmonic 16 were sampled at 2,048 binary-relative phases. An illustrative constant imaginary Love response **|Im k₂|=10⁻⁶** at those forcing frequencies gives a direct binary-tide flux of approximately **1–3 W/m²** across the present-to-wider reference snapshots at 0.030 AU. This is a chosen low-loss test response, not a measured or validated rheology. Increasing it by a factor of 100 increases the diagnostic power by the same factor.
+As a diagnostic, for prescribed circular stellar and planetary trajectories and synchronous mean rotation, the degree-two tidal tensor in the body frame is
+
+$$E_{ij} = \sum G m \left[ \frac{3 r_i r_j}{r^5} - \frac{\delta_{ij}}{r^3} \right]$$
+
+Fourier amplitudes through harmonic 16 were sampled at 2,048 binary-relative phases. An illustrative constant imaginary Love response $\lvert \text{Im } k_2 \rvert = 10^{-6}$ at those forcing frequencies gives a direct binary-tide flux of approximately **1–3 W/m²** across the present-to-wider reference snapshots at 0.030 AU. This is a chosen low-loss test response, not a measured or validated rheology. Increasing it by a factor of 100 increases the diagnostic power by the same factor.
 
 The degree-two tensor normalization reduces to the standard 21/2 eccentricity-heating coefficient for a synchronous eccentric two-body reference, providing an algebraic consistency check, not empirical validation.
 
-The diagnostic uses `F_tide = R³/(48πG) Σ ω |Im k₂(ω)| Σᵢⱼ |Eᵢⱼ,ω|²` for real sinusoidal amplitudes, and R=0.91 R⊕. It omits the planet’s actual forced orbital and libration response, free eccentricity, ocean resonances, feedback of heating on viscosity, and spin evolution. It therefore cannot certify the planet’s temperature. A viable model must keep total dissipative heating compatible with the retained wet habitats; if realistic rheology fails that requirement, the orbit and cooling reference need another revision.
+The diagnostic uses
+
+$$F_\text{tide} = \frac{R^3}{48 \pi G} \sum_\omega \omega \lvert \text{Im } k_2(\omega) \rvert \sum_{ij} \lvert E_{ij,\omega} \rvert^2$$
+
+for real sinusoidal amplitudes, with $R$ = 0.91 R⊕. It omits the planet’s actual forced orbital and libration response, free eccentricity, ocean resonances, feedback of heating on viscosity, and spin evolution. It therefore cannot certify the planet’s temperature. A viable model must keep total dissipative heating compatible with the retained wet habitats; if realistic rheology fails that requirement, the orbit and cooling reference need another revision.
 
 White-dwarf irradiation and tides can remove water before a radiative habitable zone arrives. Late water supply, protected reservoirs, and an explicit physical loss history remain required. [White-dwarf habitability study](https://arxiv.org/abs/1211.6467). Long-duration cool-white-dwarf irradiation windows are possible models, not a guarantee for this binary. [Agol (2011)](https://arxiv.org/abs/1103.2791).
 

@@ -199,7 +199,7 @@ Philosophical debates over how quickly and how completely to seed Valen have bec
 
 **Cycles.** Named cycles are Valen's year (0.640 years), the 53.7-day binary cycle and the 11.60-year stellar cycle; the 69.7-day beat and the Aialon–Valen conjunction every 1.012 years are record-keeping.
 
-**Limits.** Flux and eccentricity numbers come from the N-body screen (10-day samples, random phases); the CO₂ greenhouse estimate uses logarithmic forcing (5.35 ln(C/C₀)) with a sensitivity of 0.8 K per W/m² and an Earth baseline of 33 K; ozone and terraforming figures are scalings with assumed efficiencies, not a climate or photochemistry model (the 270 K pre-terraform state implies a very high albedo of about 0.6 by a rough greenhouse estimate); the moon pair is not integrated, and its geometry, tides and tilt stability are Hill-radius, equilibrium-tide and precession-constant estimates.
+**Limits.** Flux and eccentricity numbers come from the N-body screen (10-day samples, random phases); the CO₂ greenhouse estimate uses logarithmic forcing ($5.35 \ln(C/C_0)$ W/m²) with a sensitivity of 0.8 K per W/m² and an Earth baseline of 33 K; ozone and terraforming figures are scalings with assumed efficiencies, not a climate or photochemistry model (the 270 K pre-terraform state implies a very high albedo of about 0.6 by a rough greenhouse estimate); the moon pair is not integrated, and its geometry, tides and tilt stability are Hill-radius, equilibrium-tide and precession-constant estimates.
 
 ## See also
 

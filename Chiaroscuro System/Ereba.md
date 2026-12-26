@@ -44,8 +44,8 @@ cover: "Ereba.png"
 | Period | ≈47.3 years, nominal Keplerian reference |
 | Inclination | 0.2º |
 | Mean radius | 5 R⊕ |
-| Surface area | 1.28 × 10^16 m² |
-| Volume | 1.36 × 10^23 m³ |
+| Surface area | 1.28 × 10¹⁶ m² |
+| Volume | 1.36 × 10²³ m³ |
 | Density | ≈1.01 g/cm³ |
 | Mass | 23 M⊕ |
 | Surface gravity | 8.98 m/s² |

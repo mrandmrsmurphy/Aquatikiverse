@@ -44,7 +44,7 @@ Its defining biological premise is literal: natural fission provinces are suffic
 | Host / system | [[Mirar's Veil]], fictional AQ-MV-01; [[Ɬiʔa System]] |
 | Semimajor axis | 0.10068888 AU |
 | Orbital period / synchronous rotation | Approximately 26.09 Earth days |
-| Ratio with c | Target Pd/Pc = 3/2; actual libration remains untested |
+| Ratio with c | Target $P_d/P_c$ = 3/2; actual libration remains untested |
 | Eccentricity / inclination | Nearly circular, eccentricity not finally fitted; nominal inclination 2° to the inner reference plane |
 | Axial tilt | Approximately 0° |
 | Mass / radius | 2 M⊕ / 1.4 R⊕, approximately 8919 km |
@@ -103,7 +103,7 @@ The richest **exchange provinces** are mineral- and fluid-fed corridors that con
 
 A rock-rich deep interior supplies geochemical and thermal context. Uranium, thorium and potassium occur in appropriate silicate/mineral reservoirs rather than being assigned arbitrary unlimited heat in a metallic core. The deep pressure and temperature ranges are not the normal bodily conditions of organisms in the ocean.
 
-A declared exploratory total internal-heat budget of **10¹⁴ W** corresponds to roughly **0.10 W/m²** averaged over the surface. Within that total, **10¹³ W** is provisionally assigned to all geological and biological fission combined; it is not added a second time as extra heat. These are finite fictional model inputs, not an inferred fuel inventory or validated cooling history. They require an interior/phase/transport calculation, especially because a cold uniform 20-km conductive lid (k ≈ 651/T, with boundaries at 220 and 260 K) would carry only several mW/m². Regional thinning, convection, warmer interfaces and melting must be assessed.
+A declared exploratory total internal-heat budget of **10¹⁴ W** corresponds to roughly **0.10 W/m²** averaged over the surface. Within that total, **10¹³ W** is provisionally assigned to all geological and biological fission combined; it is not added a second time as extra heat. These are finite fictional model inputs, not an inferred fuel inventory or validated cooling history. They require an interior/phase/transport calculation, especially because a cold uniform 20-km conductive lid ($k \approx 651/T$, with boundaries at 220 and 260 K) would carry only several mW/m². Regional thinning, convection, warmer interfaces and melting must be assessed.
 
 ## Natural fission provinces and Corions
 
@@ -147,9 +147,9 @@ The high-pressure nuclear biosphere is explicit speculative fiction supported by
 
 ## Physical basis
 
-**Pressure with depth.** Below the reference lid, p ≈ ρ_ice g H_ice + ρ_brine g (z − H_ice), with fixed densities (920 and 1,100 kg/m³) and surface gravity rather than a compressible hydrostatic model. It gives only the order of magnitude and depth scale: 0.184 GPa under the 20-km lid, and 1, 2 and 3 GPa at about 94, 185 and 275 km. A real profile needs an equation of state, composition and temperature fields and self-gravity. The 100–300 GPa deep rock is not the inhabited ocean and ice domain.
+**Pressure with depth.** Below the reference lid, $p \approx \rho_\text{ice} g H_\text{ice} + \rho_\text{brine} g (z - H_\text{ice})$, with fixed densities (920 and 1,100 kg/m³) and surface gravity rather than a compressible hydrostatic model. It gives only the order of magnitude and depth scale: 0.184 GPa under the 20-km lid, and 1, 2 and 3 GPa at about 94, 185 and 275 km. A real profile needs an equation of state, composition and temperature fields and self-gravity. The 100–300 GPa deep rock is not the inhabited ocean and ice domain.
 
-**Heat and chemical work.** The exploratory budget is 10¹⁴ W of internal heat (about 0.10 W/m²): 10¹³ W of natural and biological fission, counted inside that total, and 9×10¹³ W of other heat. An assumed 0.1% conversion of the fission heat into bioavailable chemical work gives about 10¹⁰ W; this is an assumption, not an observed radiolytic yield or biological efficiency. Other redox and surface-photochemical resources contribute where separately budgeted. Waste heat, chemical storage, biomass, respiration, mineral access and repair are not closed in an energy balance, and no organism density is calculated. Cold ice with k ≈ 651/T between 220 and 260 K carries only several mW/m² across 20 km, so the heat must be carried by convection, variable lid thickness, localized heat flow and melting.
+**Heat and chemical work.** The exploratory budget is 10¹⁴ W of internal heat (about 0.10 W/m²): 10¹³ W of natural and biological fission, counted inside that total, and 9×10¹³ W of other heat. An assumed 0.1% conversion of the fission heat into bioavailable chemical work gives about 10¹⁰ W; this is an assumption, not an observed radiolytic yield or biological efficiency. Other redox and surface-photochemical resources contribute where separately budgeted. Waste heat, chemical storage, biomass, respiration, mineral access and repair are not closed in an energy balance, and no organism density is calculated. Cold ice with $k \approx 651/T$ between 220 and 260 K carries only several mW/m² across 20 km, so the heat must be carried by convection, variable lid thickness, localized heat flow and melting.
 
 **Limits.** The dimensional orbital and thermal scales, the monotonic pressure–depth estimates, the chronological ordering and the additive energy bookkeeping are checked. Not established: a compressible mixture equation of state or interior solution; climate, ice and escape; the fission resource inventory or the feasibility of a biological reactor; complete ecology and productivity; visible emission; current and magnetohydrodynamic structure; and orbital chain evolution.
 

@@ -52,7 +52,7 @@ An irregular girdle of auroral arcs, electrically lit geysers, ionized dust and 
 | Rotation | Synchronous, approximately 11.60 Earth days |
 | Axial tilt | Nominal 2° |
 | Orbital eccentricity / inclination | Nominal 0.01 / 1° to the inner reference plane; complete resonant elements remain pending |
-| Period ratio with c | Target Pb/Pc = 2/3; resonance libration not yet demonstrated |
+| Period ratio with c | Target $P_b/P_c$ = 2/3; resonance libration not yet demonstrated |
 | Mass | 2.1 M⊕, approximately 1.254×10²⁵ kg |
 | Radius | 1.1 R⊕, approximately 7008 km |
 | Mean density | Approximately 8.70 g/cm³ |
@@ -74,7 +74,7 @@ An irregular girdle of auroral arcs, electrically lit geysers, ionized dust and 
 | Magnetic-axis inclination | Nominal ~85° to the spin axis; does not define a continuous terminator pole |
 | Hill scale | Approximately 192,000 km circular reference; approximately 190,000 km at nominal periastron |
 | Roche reference | Fluid aggregate at 3000 kg/m³: approximately 24,400 km from the center; icy 1000-kg/m³ aggregate: approximately 35,200 km; material dependent |
-| Tidal response | Q = 80 is a model input, not a measurement; k₂ and internal response require modeling |
+| Tidal response | Q = 80 is a model input, not a measurement; $k_2$ and internal response require modeling |
 | Moons / rings | None supplied; the luminous girdle is atmospheric/plasma emission, not a particulate ring |
 
 Reference precision is computational, not observational. The orbital scale follows the adopted star and c-flux priority. Density, gravity and dimensions use one common set of constants. The 60-μT field and 75%-core target are not derived uniquely from mass, radius or rotation.
@@ -201,13 +201,13 @@ The calculations use the shared stellar reference and declared planet and event 
 | CO₂ saturation pressure at 160 K | about 3,127 Pa |
 | Black-surface radiation at 180 K | 59.53 W/m² |
 | 180-K hemisphere radiation as a share of absorbed stellar power | 5.42% (1.84×10¹⁶ W) |
-| Tidal output for k₂ = 0.3, Q = 80, e = 0.01 | about 9.67×10¹² W (0.0157 W/m² averaged over the surface) |
+| Tidal output for $k_2$ = 0.3, Q = 80, e = 0.01 | about 9.67×10¹² W (0.0157 W/m² averaged over the surface) |
 | Magnetic stand-off scale | about 2.98 planetary radii |
 | Intercepted magnetic energy-flux scale | about 1.68×10¹⁵ W |
 | Spin–orbit beat period | about 2.42 days |
 | Angular diameter from c (circular extrema) | about 17.7–2.4 arcminutes |
 
-Roche values depend on the assumed material, so there is no unique radius. The tidal output is illustrative, not a dissipation model or proof that the eccentricity is maintained; k₂ and Q are uncertain and depend on frequency and structure. These numbers do not establish the core's longevity, the field's tilt or its intensity.
+Roche values depend on the assumed material, so there is no unique radius. The tidal output is illustrative, not a dissipation model or proof that the eccentricity is maintained; $k_2$ and Q are uncertain and depend on frequency and structure. These numbers do not establish the core's longevity, the field's tilt or its intensity.
 
 **Phase check.** The CO₂ saturation pressure uses the NIST Antoine fit (A = 6.80657, B = 1,301.679, C = −3.494, with pressure in atm and temperature in K), valid only between 154.26 and 195.89 K and not extrapolated below. At the lower limit it is about 1,508 Pa, already above the 910-Pa CO₂ partial pressure, so the 160–190 K target is phase-consistent; this does not show resistance to atmospheric collapse under every circulation or cloud state. The 180-K radiation figure is a surface diagnostic, not top-of-atmosphere radiation or transport power, and the atmosphere absorbs and reemits infrared while the night is not uniform, so a nongray radiative, photochemical and circulation model is still needed. A protected volatile deposit can still lose material through cracks and needs a quantified supply and escape history. The 400–450 K ordinary surface and the 700-K sites are design targets: a high event-power allocation gives a finite possible budget but does not calculate current focusing, rock thermal inertia or vent emissivity.
 

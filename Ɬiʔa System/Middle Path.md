@@ -68,7 +68,7 @@ All numbers on this page are adopted values. Most are scaling arithmetic, not si
 | Satellites | One artificial dome, the Tethered Moon |
 | Biospheres | Native silicon (~3 Gyr); transplanted carbon (<10,000 yr) |
 
-The 1.0-g surface gravity and a substantial iron core fix the mass and radius together: at 1 g the radius follows R = √M in Earth units, and 1.05 M⊕ gives the largest core compatible with it. A 1.5 M⊕ planet at 1 g would need a density below that of iron-free rock.
+The 1.0-g surface gravity and a substantial iron core fix the mass and radius together: at 1 g the radius follows $R = \sqrt{M}$ in Earth units, and 1.05 M⊕ gives the largest core compatible with it. A 1.5 M⊕ planet at 1 g would need a density below that of iron-free rock.
 
 ## Orbit, rotation and the sky
 
@@ -223,7 +223,7 @@ Humans live in the belt, bounded inward by heat and glare and outward by cold an
 
 ## Physical basis
 
-**Bulk planet.** A gravity of exactly 1.00 g and a large iron core fix the mass and radius together: for a rocky planet 1.00 g gives R = √M in Earth units, and mass trades against core fraction. The core fraction comes from the approximate rocky mass–radius fit R = (1.07 − 0.21 CMF) M^0.27, not an interior-structure model, so a full model may shift the radius and density by a few percent; the core holds about 92% of Earth's core mass. A large core does not by itself guarantee a dynamo: convective power, the rotation (about 17 times slower than Earth's) and mantle behavior matter.
+**Bulk planet.** A gravity of exactly 1.00 g and a large iron core fix the mass and radius together: for a rocky planet 1.00 g gives $R = \sqrt{M}$ in Earth units, and mass trades against core fraction. The core fraction comes from the approximate rocky mass–radius fit $R = (1.07 - 0.21 \text{ CMF}) M^{0.27}$ (CMF is the core mass fraction), not an interior-structure model, so a full model may shift the radius and density by a few percent; the core holds about 92% of Earth's core mass. A large core does not by itself guarantee a dynamo: convective power, the rotation (about 17 times slower than Earth's) and mantle behavior matter.
 
 **Climate budget.** The design is a band, not a point. A coldest nightside above 273 K needs a heat-transport coefficient of at least 9 W/m²/K at a greenhouse optical depth τ = 1.2 (at least 15 at τ = 1.0 and 3.5 at τ = 2.0). Across the 5–10 W/m²/K range the bright ring peaks at about 315 K (D = 5) to 304 K (D = 10) and the far-nightside antipode sits at about 263 K to 275 K; the lower end leaves a possible cold cap on the far nightside (about a quarter of the planet below freezing) and the upper end leaves nowhere frozen. The nightside radiates 35–44% of the absorbed power. Whether 0.008 atm of CO₂ with water vapor delivers τ ≈ 1.2 is a rough judgment that awaits a radiative-transfer calculation.
 

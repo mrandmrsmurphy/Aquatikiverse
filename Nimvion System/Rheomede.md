@@ -68,7 +68,7 @@ The incident stellar flux is about 1.7 times that received by Earth. With a Bond
 | Mass | 70.42 M⊕ |
 | Equatorial radius | 11.64 R⊕ (≈74,200 km) |
 | Polar radius | 10.22 R⊕ (≈65,100 km) |
-| Flattening ratio | 0.122 (R_eq/R_pol ≈ 1.14) |
+| Flattening ratio | 0.122 ($R_\text{eq}/R_\text{pol}$ ≈ 1.14) |
 | Rotation period | ≈16 hours |
 | Substellar radiative limit | ≈416 K with no redistribution |
 | Deep atmospheric reference temperature | ≈420 K at an unspecified level below the visible clouds |

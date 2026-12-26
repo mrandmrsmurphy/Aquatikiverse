@@ -45,7 +45,7 @@ cover: "Umbryl_during_an_event.png"
 | Surface area | 7.08×10¹⁶ m² |
 | Volume | 1.77×10²⁴ m³ |
 | Density | 2.2×10⁴ kg/m³ |
-| Mass | 20.3 M_J |
+| Mass | 20.3 M♃ |
 | Surface gravity | 460 m/s² |
 | Escape velocity | 260 km/s |
 | Albedo | <0.01 |
@@ -54,7 +54,7 @@ cover: "Umbryl_during_an_event.png"
 **Umbryl** is a cool brown dwarf, provisionally described as late-T/early-Y, in the [[Chiaroscuro]] planetary system, orbiting the central binary at 5.90 AU. It is the outermost massive object in the system before the cometary belt and functions as a transitional body between the inner and outer system. Its disk has very low visible reflectivity, and rare impact-driven bursts provide a much stronger infrared signature.
 
 ## Physical Characteristics
-With a mass of 20.3 Jupiter masses, Umbryl lies well below the threshold for sustained hydrogen fusion but above the deuterium-burning limit of roughly 13 M_J. It likely experienced a brief phase of deuterium fusion early in its history; that phase ended billions of years ago, leaving a cooling, fully substellar object. Its interior is strongly compressed and partially supported by electron degeneracy pressure, giving it a compact, high-gravity structure. Its reflected brightness depends on atmospheric optical properties and viewing geometry.
+With a mass of 20.3 Jupiter masses, Umbryl lies well below the threshold for sustained hydrogen fusion but above the deuterium-burning limit of roughly 13 M♃. It likely experienced a brief phase of deuterium fusion early in its history; that phase ended billions of years ago, leaving a cooling, fully substellar object. Its interior is strongly compressed and partially supported by electron degeneracy pressure, giving it a compact, high-gravity structure. Its reflected brightness depends on atmospheric optical properties and viewing geometry.
 
 Umbryl has a radius of 1.05 times that of Jupiter and a bulk density of about 2.2×10⁴ kg/m³ (~22 g/cm³). Surface gravity is extreme, around 460 m/s², compressing a deep hydrogen–helium atmosphere laced with methane and ammonia absorption bands. A representative cool outer-atmospheric layer is near 500 K. The effective temperature and radius must be matched to a 20.3 M♃ cooling model at the system’s age. Stellar irradiation at 5.90 AU would give an equilibrium temperature near 179 K at very low Bond albedo, allowing interior heat to dominate.
 

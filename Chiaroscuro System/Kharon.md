@@ -46,11 +46,11 @@ cover: "Kharon.png"
 | Eccentricity | ≈0.005 at the reference epoch |
 | Period | 1.78 years (650 days) |
 | Inclination | Approximately coplanar with the low-inclination planetary reference model. Eclipse geometry remains to be specified. |
-| Mean radius | 1.1 R_J |
-| Surface area | 7.77 × 10^16 m² |
-| Volume | 2.03 × 10^24 m³ |
+| Mean radius | 1.1 R♃ |
+| Surface area | 7.77 × 10¹⁶ m² |
+| Volume | 2.03 × 10²⁴ m³ |
 | Density | 3.6 g/cm³ |
-| Mass | 3.8 M_J |
+| Mass | 3.8 M♃ |
 | Surface gravity | 77.7 m/s² |
 | Escape velocity | 110 km/s |
 | Albedo | Working Bond albedo ≈0.001 and visible geometric albedo of the same order, pending an atmosphere model |
@@ -59,7 +59,7 @@ cover: "Kharon.png"
 **Kharon** is a super-jovian planet in a circumbinary orbit around the twin stars of [[Chiaroscuro]], at a distance of 1.91 AU from the system barycenter. It is distinguished by its exceptionally low reflectivity and imposing mass, making it the darkest non–brown-dwarf body in the [[Chiaroscuro System]]. Its very low proposed Bond albedo gives strong absorption of incident light. It is faint in reflected light and most readily studied through thermal emission and silhouettes during stellar transits.
 
 ## Physical Characteristics
-Kharon possesses a mass of approximately 3.8 Jupiter masses and a radius of 1.1 R_J. Its mean density of roughly 3.6 g/cm³ is consistent with strong self-compression. Core mass and heavy-element enrichment require an interior model. The planet’s bulk structure is dominated by deep layers of molecular hydrogen and helium overlying a region of increasingly degenerate, metallic hydrogen at depth.
+Kharon possesses a mass of approximately 3.8 Jupiter masses and a radius of 1.1 R♃. Its mean density of roughly 3.6 g/cm³ is consistent with strong self-compression. Core mass and heavy-element enrichment require an interior model. The planet’s bulk structure is dominated by deep layers of molecular hydrogen and helium overlying a region of increasingly degenerate, metallic hydrogen at depth.
 
 The upper atmosphere is capped by an extremely dark haze or dust layer. This coating, potentially containing carbonaceous aerosols and strongly absorbing condensates, makes Kharon difficult to detect in reflected optical light. In reflected light, it is darker than charcoal or fresh asphalt, with only a faint reflected signal in sufficiently deep exposures. Its visible spectrum remains to be determined.
 

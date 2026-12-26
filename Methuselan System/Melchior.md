@@ -60,7 +60,7 @@ Melchior’s radius is approximately 71,500 km (1.02 R♃), at the upper end of 
 
 The atmosphere is primarily composed of molecular hydrogen (H₂) and helium (He), with trace constituents such as methane (CH₄), ammonia (NH₃), water vapor (H₂O), and a suite of photochemical products. Deep layers contain cloud decks of various condensates (e.g., water, sulfides, alkali salts), while the upper atmosphere hosts hazes produced by photolysis of methane and other hydrocarbons.
 
-Melchior's formation heat is long gone. A Jupiter-like planet cools roughly as L ∝ t⁻¹·³: its intrinsic temperature falls from ~100 K at 4.6 Gyr to ~17 K at 1 Tyr and ~12 K at 3 Tyr (0.005 and 0.001 W/m²), against 11–19 W/m² absorbed from the star even in the dim RD epoch. Melchior has therefore been heated almost entirely by Methuselah throughout the Red Dwarf (RD), Glow-Up (GU) and Blue Dwarf (BD) epochs; tidal heating by its moons is small. With so little internal heat flux, the planet's interior is largely stagnant and any convective magnetic dynamo is weak (a cold-giant estimate, not modeled).
+Melchior's formation heat is long gone. A Jupiter-like planet cools roughly as $L \propto t^{-1.3}$: its intrinsic temperature falls from ~100 K at 4.6 Gyr to ~17 K at 1 Tyr and ~12 K at 3 Tyr (0.005 and 0.001 W/m²), against 11–19 W/m² absorbed from the star even in the dim RD epoch. Melchior has therefore been heated almost entirely by Methuselah throughout the Red Dwarf (RD), Glow-Up (GU) and Blue Dwarf (BD) epochs; tidal heating by its moons is small. With so little internal heat flux, the planet's interior is largely stagnant and any convective magnetic dynamo is weak (a cold-giant estimate, not modeled).
 
 ### Color evolution
 
@@ -128,7 +128,7 @@ With so little tidal power available to the whole system (≲10¹³ W in total),
 
 Jéréboam is an icy-rock hybrid that forms the outer anchor of the resonance chain. Its orbit, together with those of Clavelin and Magnum, maintains a Laplace-like 1:2:4 period ratio:
 
-> P_Clavelin : P_Magnum : P_Jéréboam ≈ 1 : 2 : 4  
+$$P_\text{Clavelin} : P_\text{Magnum} : P_\text{Jéréboam} \approx 1 : 2 : 4$$
 
 This configuration maintains small non-zero eccentricities in all three moons, generating weak long-term tidal heating. For Jéréboam this heat can at most keep thin subsurface brines plausible, and the surface remains cold and heavily ice-dominated.
 
@@ -170,7 +170,7 @@ Melchior has not developed a massive ring system, though minor dusty rings or tr
 
 **Bulk.** For 1.07 M♃ and the adopted ~71,500 km radius (a cold giant of this mass is expected at 0.95–1.0 R♃), the surface gravity is 26.5 m/s² and the escape velocity 61.6 km/s.
 
-**Internal heat.** Scaling a Jupiter-like cooling law (L ∝ t⁻¹·³) from Jupiter's ~100 K at 4.6 Gyr gives:
+**Internal heat.** Scaling a Jupiter-like cooling law ($L \propto t^{-1.3}$) from Jupiter's ~100 K at 4.6 Gyr gives:
 
 | Age | Internal temperature (K) | Internal flux (W/m²) |
 | --- | --- | --- |

@@ -58,9 +58,9 @@ Antediluvian humans descended from Enoch, their long lives, divine transplantati
 
 **The priority is c's received stellar flux.** Preserve **1.0 Earth flux** at the semimajor-axis reference, before eclipses, clouds, atmospheric absorption or surface effects. With the adopted star:
 
-`a_c = sqrt(0.0059043846) AU = 0.07683999 AU`.
+$$a_c = \sqrt{0.0059043846} \text{ AU} = 0.07683999 \text{ AU}$$
 
-This is the circular/semimajor-axis irradiation reference; eccentricity-dependent orbit averaging will be specified when the planetary elements are settled. The inner architecture then uses successive **3:2 target period ratios**, with each entry's ratio stated relative to c. Those ratios set reference axes via `a/a_c = (P/P_c)^(2/3)` in the common central-mass approximation. Finite planet masses and actual resonant phases require a subsequent dynamical fit. No librating resonant angle or long-term survival has been demonstrated.
+This is the circular/semimajor-axis irradiation reference; eccentricity-dependent orbit averaging will be specified when the planetary elements are settled. The inner architecture then uses successive **3:2 target period ratios**, with each entry's ratio stated relative to c. Those ratios set reference axes via $a/a_c = (P/P_c)^{2/3}$ in the common central-mass approximation. Finite planet masses and actual resonant phases require a subsequent dynamical fit. No librating resonant angle or long-term survival has been demonstrated.
 
 | Orbital entry | Reference semimajor axis (AU) | Target P/Pc |
 | --- | --- | --- |

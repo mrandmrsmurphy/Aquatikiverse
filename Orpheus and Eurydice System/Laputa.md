@@ -59,7 +59,7 @@ cover: "Laputa's_Floating_Crystal_Mountains.png"
 | Flattening | ~0.012 |
 | Circumference | ~52,200 km |
 | Surface area | ~867 million km² |
-| Volume | ~2.4 × 10^12 km³ |
+| Volume | ~2.4 × 10¹² km³ |
 | Mass | ~1.8 Earth masses |
 | Density | ~4.5 g/cm³ |
 | Surface grav | ~1.1 g |

@@ -47,7 +47,7 @@ cover: "Alchemis.png"
 | Mean radius | 8,300 km |
 | Circumference | ~52,200 km |
 | Surface area | ~866 million km² |
-| Volume | ~2.4 × 10^12 km³ |
+| Volume | ~2.4 × 10¹² km³ |
 | Mass | 3.5 M🜨 |
 | Density | ~8.7 g/cm³ |
 | Surface gravity | 20.34 m/s² |

@@ -58,7 +58,7 @@ cover: "Dysmorph_render.png"
 | Flattening | ~0.0025 |
 | Circumference | ~38,000 km |
 | Surface area | ~460 million km² |
-| Volume | ~9.3 × 10^11 km³ |
+| Volume | ~9.3 × 10¹¹ km³ |
 | Mass | ~1.4 Earth masses |
 | Density | ~9.0 g/cm³ |
 | Surface grav | ~1.6 g (mean; highly variable locally) |

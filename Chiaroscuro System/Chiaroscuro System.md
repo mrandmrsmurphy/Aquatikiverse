@@ -107,7 +107,7 @@ A further 100,000-year run at half the timestep for one phase sample also retain
 
 The point-mass approximation omits the resolved stellar binary, Phothinos, Nyx, inclinations, tides, and stellar evolution. One million years is a finite screening interval within the three-billion-year system age. These results support a candidate layout and leave full three-dimensional, binary-resolved longevity as further work.
 
-For reproducibility, the six outer companions use the listed order, masses, and axes. Initial mean anomalies follow `[(j + 1) × 2.3999632297 + s × 0.734 × (j + 1)] mod 2π`, for `j = 0…5` and phase samples `s = 0, 1, 2`. Initial periapses are aligned. Velocities are initialized astrocentrically, then the model is shifted to its center-of-mass frame. Units are AU, years, and solar masses with `G = 4π²`.
+For reproducibility, the six outer companions use the listed order, masses, and axes. Initial mean anomalies follow `[(j + 1) × 2.3999632297 + s × 0.734 × (j + 1)] mod 2π`, for `j = 0…5` and phase samples `s = 0, 1, 2`. Initial periapses are aligned. Velocities are initialized astrocentrically, then the model is shifted to its center-of-mass frame. Units are AU, years, and solar masses with $G = 4\pi^2$.
 
 ## Remaining model work
 

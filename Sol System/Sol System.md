@@ -62,8 +62,8 @@ The **asteroid belt** between Mars and Jupiter (roughly 2.1–3.3 AU) holds rock
 ## Conventions
 
 - **Semimajor axis, eccentricity, inclination:** JPL approximate planetary elements (Table 1, 1800–2050) for the planets; JPL Small-Body Database osculating elements (epoch JD 2461200.5) for Ceres, Haumea, Makemake and Eris; NASA Planetary Fact Sheet for Pluto. Inclinations are to the ecliptic.
-- **Period:** Kepler's third law, P = a^1.5 years, which agrees with the published sidereal periods to within 0.2%.
-- **Flux:** 1/a² in units of Earth's flux at 1 AU (about 1,361 W/m²), at the semimajor axis. The orbit-averaged flux is higher by a factor 1/√(1−e²): +0.2% for Earth, +2.2% for Mercury (a 6.7 F⊕ nominal becomes 6.8), +3% for Pluto.
+- **Period:** Kepler's third law, $P = a^{1.5}$ years, which agrees with the published sidereal periods to within 0.2%.
+- **Flux:** $1/a^2$ in units of Earth's flux at 1 AU (about 1,361 W/m²), at the semimajor axis. The orbit-averaged flux is higher by a factor $1/\sqrt{1 - e^2}$: +0.2% for Earth, +2.2% for Mercury (a 6.7 F⊕ nominal becomes 6.8), +3% for Pluto.
 - **Radius and density:** the volumetric mean radius (a sphere with the same volume), as defined by JPL; density is the bulk density from mass and mean radius. The equatorial radius is larger for fast spinners (Jupiter 71,492 km, Saturn 60,268 km) and appears in each body article.
 - **Rotation:** sidereal period in days; "R" marks retrograde rotation. **Obliquity:** tilt of the spin axis to the orbit; "—" where the NASA fact sheet gives no value.
 - **Moons:** known satellites per the NASA Planetary Fact Sheet for the planets and Pluto, and standard catalogue counts for Ceres (0), Haumea (2), Makemake (1) and Eris (1). Counts rise as new moons are found.

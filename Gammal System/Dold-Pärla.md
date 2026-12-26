@@ -95,11 +95,11 @@ A transparent energy illustration uses direct stellar input, central-eclipse dut
 
 ### Tides and four-billion-year persistence
 
-The chosen **e=0.003** retains the desired dynamical character without reducing it to the earlier very-low-e proposal. In a simple synchronous tide model, **k₂m/Qm=3×10⁻⁴** yields about **2.4 W/m²** internally. A response range 10⁻⁴–10⁻³ gives about **0.8–8 W/m²** at the same eccentricity. These illustrative rheological responses are requirements to test, not measured material properties. They can make tectonics vigorous and affect climate materially.
+The chosen **e=0.003** retains the desired dynamical character without reducing it to the earlier very-low-e proposal. In a simple synchronous tide model, $k_{2,\text{m}}/Q_\text{m} = 3 \times 10^{-4}$ yields about **2.4 W/m²** internally. A response range 10⁻⁴–10⁻³ gives about **0.8–8 W/m²** at the same eccentricity. These illustrative rheological responses are requirements to test, not measured material properties. They can make tectonics vigorous and affect climate materially.
 
 The reference eccentricity damping time is about **0.8 Myr**. Present excitation therefore need not have persisted for all four billion years. A recent perturbation or forcing is compatible with the Archive’s reported minor-satellite anomalies, but a causal link has not been established. An ordinary dissipative event must not be invoked to shift a massive ocean world dramatically while ignoring its heating.
 
-For the primary tides, a simplified weak-response branch with **Qp/k₂p≈3×10⁷** allows a reference axis to evolve from about **413,000 km four billion years ago to 480,000 km now**. This protects the desired four-billion-year native interval in the working scenario, but **does not demonstrate that Storebror has the required response**. It is much weaker than familiar giant-planet dissipation at some observed frequencies. Earlier history, giant contraction/spin, interactions, moon rheology and changing stellar luminosity remain to be modeled. Native history is retained as canon; the orbital/thermal realization is explicitly under investigation.[^tides]
+For the primary tides, a simplified weak-response branch with $Q_\text{p}/k_{2,\text{p}} \approx 3 \times 10^7$ allows a reference axis to evolve from about **413,000 km four billion years ago to 480,000 km now**. This protects the desired four-billion-year native interval in the working scenario, but **does not demonstrate that Storebror has the required response**. It is much weaker than familiar giant-planet dissipation at some observed frequencies. Earlier history, giant contraction/spin, interactions, moon rheology and changing stellar luminosity remain to be modeled. Native history is retained as canon; the orbital/thermal realization is explicitly under investigation.[^tides]
 
 ## Magnetosphere and radiation environment
 
@@ -159,7 +159,7 @@ The 288-K climate, founders, adaptations and native ecology therefore describe a
 
 ## Physical basis
 
-At 0.572 AU the stellar flux is F = L/(4πa²) ≈ 1414.5 W/m². For Dold-Pärla's Bond albedo of 0.32 and the central eclipse reference, the global-mean illustration is:
+At 0.572 AU the stellar flux is $F = L/(4 \pi a^2)$ ≈ 1414.5 W/m². For Dold-Pärla's Bond albedo of 0.32 and the central eclipse reference, the global-mean illustration is:
 
 | Contribution | Global-mean illustration |
 | --- | --- |
@@ -170,7 +170,7 @@ At 0.572 AU the stellar flux is F = L/(4πa²) ≈ 1414.5 W/m². For Dold-Pärla
 | Other interior heat | 0.08 W/m², an illustrative background, not a solved interior flux |
 | Total | about 232.5 W/m² |
 
-The planet's thermal input uses a uniform 252-K equilibrium globe and disk dilution, divided by four for the lunar area. Reflection uses an illustrative Lambertian globe with a geometric albedo of 0.35/1.5 ≈ 0.233, a full-phase scale A_g F (R_p/a)², a mean phase factor of 4/π², a lunar area factor of 1/4 and a lunar absorption of 0.68. Rings, thermal bandpass absorption, real cloud anisotropy and partial shadowing are omitted. For the Lambertian reference the phase integral is 1.5, so a geometric albedo of 0.233 is paired with a Bond albedo of 0.35 to conserve reflected and absorbed power; the real cloud phase function can differ.
+The planet's thermal input uses a uniform 252-K equilibrium globe and disk dilution, divided by four for the lunar area. Reflection uses an illustrative Lambertian globe with a geometric albedo of 0.35/1.5 ≈ 0.233, a full-phase scale $A_\text{g} F (R_\text{p}/a)^2$, a mean phase factor of $4/\pi^2$, a lunar area factor of 1/4 and a lunar absorption of 0.68. Rings, thermal bandpass absorption, real cloud anisotropy and partial shadowing are omitted. For the Lambertian reference the phase integral is 1.5, so a geometric albedo of 0.233 is paired with a Bond albedo of 0.35 to conserve reflected and absorbed power; the real cloud phase function can differ.
 
 The effective emission temperature is about 253 K, and an approximately 35-K greenhouse would connect it to the 288-K surface reference. This is a target budget, not a radiative-convective or circulation solution: the tilted geometry changes the eclipse duty, and ocean and cloud feedbacks could alter the result substantially ([Heller & Barnes 2013](https://arxiv.org/abs/1209.5323)).
 

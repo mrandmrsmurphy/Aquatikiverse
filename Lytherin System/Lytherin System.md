@@ -161,7 +161,9 @@ Beyond the orbit of Zucchero, the system's outermost intact gas-rich planet, lie
 | Jötunn | 7.400 | 11.081 yr | ~17 M⊕ / ~4.4 R⊕ | 0.201 |
 | Zucchero | 9.800 | 16.888 yr | 3.2 M⊕ / 6.8 R⊕ optical | 0.115 |
 
-Freya's e = 0.004 gives apsides of 3.00294 and 3.02706 AU, and Frey's e = 0.005 gives 4.183975 and 4.226025 AU. Their mutual separation is about 5.75 mutual Hill radii in the central-mass approximation, a screening measure, not a stability theorem for the whole system. The circular circumbinary test-particle critical radius is about 0.24 AU, inside Pele's 0.4 AU, but the empirical boundary does not guarantee stability for massive interacting planets ([Holman & Wiegert](https://arxiv.org/abs/astro-ph/9809315)). The formulae are P² = a³/M, S/S⊕ = L/a², ρ = 3m/(4πR³), g = Gm/R² and escape speed √(2Gm/R).
+Freya's e = 0.004 gives apsides of 3.00294 and 3.02706 AU, and Frey's e = 0.005 gives 4.183975 and 4.226025 AU. Their mutual separation is about 5.75 mutual Hill radii in the central-mass approximation, a screening measure, not a stability theorem for the whole system. The circular circumbinary test-particle critical radius is about 0.24 AU, inside Pele's 0.4 AU, but the empirical boundary does not guarantee stability for massive interacting planets ([Holman & Wiegert](https://arxiv.org/abs/astro-ph/9809315)). The formulae are
+
+$$P^2 = \frac{a^3}{M} \qquad \frac{S}{S_\oplus} = \frac{L}{a^2} \qquad \rho = \frac{3m}{4 \pi R^3} \qquad g = \frac{Gm}{R^2} \qquad v_\text{esc} = \sqrt{\frac{2Gm}{R}}$$
 
 **Numerical screens.** The satellite screen covers one giant, its four or five finite-mass moons and a 3.3-M☉ stellar point source, using a fourth-order symplectic composition. The adopted layout puts the inner moons at 800,000 and 700,000 km, which reduces tidal heating and increases inner-system clearance, and those wider isolated layouts survived 1000-year trials. The full-binary screen includes both stars, six intact planets, all nine massive inhabited moons and Callinora, with a barycentric reflex adjustment for the three satellite-host systems; the debris populations and Jiwe are omitted. Planet and inhabited-moon orbits start coplanar in this screen despite the articles' small illustrative system-plane inclinations, and Callinora is inclined 35° under an aligned-equator assumption, so it is an idealized architecture screen, not an element fit to every inclination.
 
@@ -173,7 +175,11 @@ The main timestep is 0.0001 yr (about 52.6 minutes) and the half step 0.00005 yr
 
 **Resonance.** A genuine resonance needs librating critical angles, not just a ratio of periods, and these screens did not show that the 5:2 angles librate. The architecture is therefore described as engineered target commensurabilities with resonance management, not a proven passive billion-year chain; resonant chains can themselves destabilize ([Pichierri & Morbidelli](https://arxiv.org/abs/2004.07789)).
 
-**Tides.** The low-eccentricity synchronous equilibrium-tide sensitivity is P_tide = (21/2)(k₂/Q) G^(3/2) M_p^(5/2) R_s⁵ e² / a^(15/2). For k₂/Q = 0.003 and e = 0.02 the inner Freya moon receives about 1.66 W/m² and the inner Frey moon about 5.30 W/m², and the heating scales as e² at higher sampled eccentricities. This is a sensitivity, not a coupled thermal–orbital solution; dissipation, eccentricity evolution and heat transport need longer modeling ([Heller & Barnes](https://pmc.ncbi.nlm.nih.gov/articles/PMC3549631/) discuss illumination and tidal coupling for exomoon habitability).
+**Tides.** The low-eccentricity synchronous equilibrium-tide sensitivity, for a moon of radius $R_\text{s}$ around a planet of mass $M_\text{p}$, is
+
+$$P_\text{tide} = \frac{21}{2} \frac{k_2}{Q} \frac{G^{3/2} M_\text{p}^{5/2} R_\text{s}^5 e^2}{a^{15/2}}$$
+
+For $k_2/Q$ = 0.003 and $e$ = 0.02 the inner Freya moon receives about 1.66 W/m² and the inner Frey moon about 5.30 W/m², and the heating scales as $e^2$ at higher sampled eccentricities. This is a sensitivity, not a coupled thermal–orbital solution; dissipation, eccentricity evolution and heat transport need longer modeling ([Heller & Barnes](https://pmc.ncbi.nlm.nih.gov/articles/PMC3549631/) discuss illumination and tidal coupling for exomoon habitability).
 
 **Sunder and the ice field.** Sunder is a dwarf-sized precursor of order 0.01 M⊕ disrupted 500 Myr after stellar ignition by an illustrative ~800-km embryo at 25–35 km/s, an order-of-magnitude impact and binding-energy comparison. Coupling, reaccretion, the present belt mass and the collisional lifetime are not simulated.
 

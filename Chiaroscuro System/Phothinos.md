@@ -41,11 +41,11 @@ cover: "Phothinos.png"
 | Period | 22.0 days |
 | Inclination | 0.1º |
 | Mean radius | 1.3 R⊕ |
-| Surface area | 8.63×10^14 m^2 |
-| Volume | 2.38×10^21 m^3 |
-| Density | 6270 kg/m^3 |
+| Surface area | 8.63×10¹⁴ m² |
+| Volume | 2.38×10²¹ m³ |
+| Density | 6270 kg/m³ |
 | Mass | 2.5 M⊕ |
-| Surface gravity | 14.54 m/s^2 |
+| Surface gravity | 14.54 m/s² |
 | Albedo | Working Bond albedo ≈0.80, visible geometric albedo ≈0.85 |
 | Temperature | ≈650 K stellar equilibrium at Bond albedo 0.80. Surface temperatures depend on atmospheric depth and local geology. |
 

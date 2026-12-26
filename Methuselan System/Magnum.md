@@ -59,7 +59,7 @@ Magnum is the only known body in the system with an active surface–subsurface 
 
 Magnum is the largest of Melchior’s moons and occupies the middle position in a compact resonant system with the inner moon Clavelin and the outer moon Jéréboam. The three moons are locked in a near 1:2:4 mean-motion resonance:
 
-> P_Clavelin : P_Magnum : P_Jéréboam ≈ 1 : 2 : 4
+$$P_\text{Clavelin} : P_\text{Magnum} : P_\text{Jéréboam} \approx 1 : 2 : 4$$
 
 Approximate orbital parameters around Melchior (M ≈ 1.07 M♃):
 
@@ -91,7 +91,7 @@ Piccolo orbits Magnum at a distance of ~45,000 km (about 4.9 Magnum radii), with
 - Within Magnum’s Hill sphere around Melchior (~123,000 km), at about 0.37 of its radius
 - Outside Magnum’s fluid Roche limit (~31,500 km for Piccolo’s density)
 
-Magnum rotates once per 5 days, much more slowly than Piccolo orbits, and Magnum's synchronous orbit (178,000 km) lies outside its Hill sphere. Tides raised on Magnum therefore pull Piccolo inward, at about 0.2–1.7 km per year for k₂/Q between 3×10⁻⁴ and 3×10⁻³, which brings it to the Roche limit within roughly 10⁴–10⁵ years. Piccolo is geologically young, perhaps a few thousand years old, and will break up into a ring around Magnum. The tidal heating it adds to Magnum is negligible over its short life. A moon this massive cannot be primordial in a system trillions of years old.
+Magnum rotates once per 5 days, much more slowly than Piccolo orbits, and Magnum's synchronous orbit (178,000 km) lies outside its Hill sphere. Tides raised on Magnum therefore pull Piccolo inward, at about 0.2–1.7 km per year for $k_2/Q$ between 3×10⁻⁴ and 3×10⁻³, which brings it to the Roche limit within roughly 10⁴–10⁵ years. Piccolo is geologically young, perhaps a few thousand years old, and will break up into a ring around Magnum. The tidal heating it adds to Magnum is negligible over its short life. A moon this massive cannot be primordial in a system trillions of years old.
 
 ### Rotation and tides
 
@@ -281,19 +281,31 @@ Eclipses of Methuselah by Melchior are common and dramatic: Magnum passes throug
 
 Magnum adopts R = 1.45 R⊕ (9,238 km): density 5.43 g/cm³, gravity 14.0 m/s², escape velocity 16.1 km/s, surface area 1.07×10⁹ km², ocean-and-rock volume 3.30×10¹² km³, and an atmospheric scale height of 5.5 km at 270 K. The 15 km ocean is 0.09% of the mass. A deeper ocean cannot sit on a rocky seafloor here: a low-density composition of 3.7 g/cm³ (rock 6.0, water and ice 2.0 g/cm³) would need 31% water, and even 1% water is a 129 km ocean, whose base freezes into ice VII at about 2 GPa (185 km depth at 10.8 m/s²) and buries the seafloor.
 
-**Greenhouse.** For a gray atmosphere, T_s = T_eq (1 + 0.75 τ)¼. A surface at 270 K from T_eq = 190.6 K needs τ = 4.0 (4.8 for T_eq = 184 K), against 0.84 for Earth; τ = 1.5 gives 230 K. In the Red Dwarf epoch, 200 K from 128 K needs τ = 6.6, and CO₂ vapor is limited to about 6 bar at 200 K. The CO₂ logarithmic law (5.35 ln(p/p₀) W/m², 0.8 K per W/m²), from a 1.8 mbar baseline (600 ppm in 3 bar), gives only +14, +17, +20 and +22 K for 0.05, 0.1, 0.2 and 0.3 bar of CO₂. The full 270 K therefore also rests on collision-induced absorption by the 3 bar of N₂ and O₂, a dark ocean (albedo ~0.3) and water-vapor feedback, and the estimated range is 255–270 K. The adopted atmosphere has 0.15–0.25 bar CO₂ (5–8% of ~3 bar) and 0.45–0.6 bar O₂.
+**Greenhouse.** For a gray atmosphere of optical depth $\tau$,
 
-**Tidal heating.** The synchronous-body formula is 10.5 (k₂/Q) G M² R⁵ n e² / a⁶, with Melchior's mass, a = 8.6×10⁵ km and n = 2π/5 d. For the adopted radius and k₂/Q = 0.003:
+$$T_\text{s} = T_\text{eq} (1 + 0.75 \tau)^{1/4}$$
+
+A surface at 270 K from $T_\text{eq}$ = 190.6 K needs $\tau$ = 4.0 (4.8 for $T_\text{eq}$ = 184 K), against 0.84 for Earth; $\tau$ = 1.5 gives 230 K. In the Red Dwarf epoch, 200 K from 128 K needs $\tau$ = 6.6, and CO₂ vapor is limited to about 6 bar at 200 K. The CO₂ logarithmic law ($5.35 \ln(p/p_0)$ W/m², 0.8 K per W/m²), from a 1.8 mbar baseline (600 ppm in 3 bar), gives only +14, +17, +20 and +22 K for 0.05, 0.1, 0.2 and 0.3 bar of CO₂. The full 270 K therefore also rests on collision-induced absorption by the 3 bar of N₂ and O₂, a dark ocean (albedo ~0.3) and water-vapor feedback, and the estimated range is 255–270 K. The adopted atmosphere has 0.15–0.25 bar CO₂ (5–8% of ~3 bar) and 0.45–0.6 bar O₂.
+
+**Tidal heating.** The synchronous-body formula is
+
+$$P_\text{tidal} = \frac{21}{2} \frac{k_2}{Q} \frac{G M^2 R^5 n e^2}{a^6}$$
+
+with $M$ Melchior's mass, $R$ Magnum's radius, $a$ = 8.6×10⁵ km and $n = 2\pi/(5 \text{ d})$. For the adopted radius and $k_2/Q$ = 0.003:
 
 | Eccentricity | 10⁻⁴ | 2×10⁻⁴ | 3×10⁻⁴ | 5×10⁻⁴ | 10⁻³ |
 | --- | --- | --- | --- | --- | --- |
 | Surface heat flux (W/m²) | 0.0002 | 0.0008 | 0.0018 | 0.0049 | 0.020 |
 
-The values are five times larger for k₂/Q = 0.015. The adopted eccentricity of 1–6×10⁻⁴ gives 0.001–0.008 W/m², a total of 10¹²–10¹³ W. The energy for this must be supplied by tides on Melchior, and the supply is 8.2×10¹³, 8.2×10¹², 8.2×10¹¹ and 8.2×10¹⁰ W for Melchior Q = 10⁷, 10⁸, 10⁹ and 10¹⁰. Magnum would migrate outward by 0.158 m/yr at Q = 10⁵ (a timescale of 5.5 Gyr), 0.0016 m/yr at 10⁷ (545 Gyr) and 1.6×10⁻⁵ m/yr at 10⁹ (54 Tyr), so a heat supply of 10¹²–10¹³ W requires Q ≳ 10⁸–10⁹.
+The values are five times larger for $k_2/Q$ = 0.015. The adopted eccentricity of 1–6×10⁻⁴ gives 0.001–0.008 W/m², a total of 10¹²–10¹³ W. The energy for this must be supplied by tides on Melchior, and the supply is 8.2×10¹³, 8.2×10¹², 8.2×10¹¹ and 8.2×10¹⁰ W for Melchior Q = 10⁷, 10⁸, 10⁹ and 10¹⁰. Magnum would migrate outward by 0.158 m/yr at Q = 10⁵ (a timescale of 5.5 Gyr), 0.0016 m/yr at 10⁷ (545 Gyr) and 1.6×10⁻⁵ m/yr at 10⁹ (54 Tyr), so a heat supply of 10¹²–10¹³ W requires Q ≳ 10⁸–10⁹.
 
-**Piccolo.** Piccolo is 0.005 M⊕, 1,530 km in radius, of density 2.0 g/cm³, at 45,000 km (4.87 Magnum radii) with a period of 15.2 h. Tides raised on Magnum shrink its orbit at da/dt = −3 (k₂/Q)(m/M)(R/a)⁵ n a:
+**Piccolo.** Piccolo is 0.005 M⊕, 1,530 km in radius, of density 2.0 g/cm³, at 45,000 km (4.87 Magnum radii) with a period of 15.2 h. Tides raised on Magnum shrink its orbit at
 
-| k₂/Q (Magnum) | 3×10⁻⁴ | 3×10⁻³ | 10⁻² |
+$$\frac{da}{dt} = -3 \frac{k_2}{Q} \frac{m}{M} \left(\frac{R}{a}\right)^5 n a$$
+
+with $m$ Piccolo's mass, and $M$ and $R$ Magnum's mass and radius:
+
+| $k_2/Q$ (Magnum) | 3×10⁻⁴ | 3×10⁻³ | 10⁻² |
 | --- | --- | --- | --- |
 | Inspiral rate (m/yr) | 170 | 1,700 | 5,660 |
 | Time to reach 32,000 km (yr) | 77,000 | 7,700 | 2,300 |

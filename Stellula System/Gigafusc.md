@@ -50,8 +50,8 @@ cover: "Gigafusc_brown_dwarf.jpg"
 | Polar radius | ~76,500 km |
 | Flattening | ~0.04 |
 | Circumference | ~502,700 km (equatorial) |
-| Surface area | ~7.90×10^10 km² |
-| Volume | ~2.05×10^15 km³ |
+| Surface area | ~7.90×10¹⁰ km² |
+| Volume | ~2.05×10¹⁵ km³ |
 | Mass | 14.0 M♃ (≈4,450 M🜨) |
 | Density | ~13.0 g/cm³ |
 | Surface grav | ~286.8 m/s² (≈29.2 g at 1-bar level) |
@@ -182,7 +182,7 @@ Between the ring system and Lumora lie several mid-sized regular satellites and 
 
 ### Outer irregular cluster
 
-Across and beyond the nominal prograde screening limit, between ~1.8×10^6 and 2.5×10^6 km, orbits a swarm of small irregular moonlets:
+Across and beyond the nominal prograde screening limit, between ~1.8×10⁶ and 2.5×10⁶ km, orbits a swarm of small irregular moonlets:
 
 - Typical radii range from 10 to 80 km.
 - Orbits are significantly inclined (40°–150°) and moderately eccentric.
@@ -216,7 +216,11 @@ Although no permanent human colonies exist in the Gigafuscan system at the curre
 
 **Temperature and luminosity.** For 14 M♃ at 1.1 R♃ (13.0 g/cm³), evolutionary models give an effective temperature of about 650–750 K at 2 Gyr (cited from memory, not recomputed). The adopted ~700 K gives a luminosity of 1.06×10²¹ W, 1.9% of Stellula's. At Lumora's distance (1.5×10⁶ km) Gigafusc's infrared flux is 37.4 W/m² against 19.6 W/m² from the star, which gives an equilibrium temperature of about 105–115 K there.
 
-**Rings and clouds.** A ring particle's equilibrium temperature is T = T_eff (R / 2d)^½:
+**Rings and clouds.** A ring particle's equilibrium temperature is
+
+$$T = T_\text{eff} \sqrt{\frac{R}{2d}}$$
+
+where $R$ is Gigafusc's radius and $d$ the distance from its center:
 
 | Distance from Gigafusc (km) | Particle temperature (K) |
 | --- | --- |
@@ -226,6 +230,6 @@ Although no permanent human colonies exist in the Gigafuscan system at the curre
 
 Water ice needs less than about 150 K, so the main rings are rock, sulfur and salt dust, and ice survives only beyond about 1.3×10⁶ km. At 700 K the upper atmosphere has no water or ammonia ice clouds; Na₂S, KCl and ZnS clouds lie below the photosphere.
 
-**Scauron and Lumora.** Scauron orbits at 944,941 km (1.5862 d) in a 2:1 resonance with Lumora (1.4×10²³ kg, four times Scauron's 3.1×10²² kg). Scauron's eccentricity damps in 0.53 Myr, so volcanism there depends on the resonance forcing it. Tidal heating on Scauron is 0.10, 0.94 and 2.6 W/m² for e = 10⁻³, 0.003 and 5×10⁻³ (k₂/Q = 0.015). Lumora's heating is 0.014, 0.125 and 1.39 W/m² for e = 10⁻³, 3×10⁻³ and 10⁻² (k₂/Q = 0.01). Gigafusc spans 9.5° from Scauron and 6.0° from Lumora. The Family Moons orbit at 550,000–850,000 km; they are rock-rich and their surfaces are at 150–190 K.
+**Scauron and Lumora.** Scauron orbits at 944,941 km (1.5862 d) in a 2:1 resonance with Lumora (1.4×10²³ kg, four times Scauron's 3.1×10²² kg). Scauron's eccentricity damps in 0.53 Myr, so volcanism there depends on the resonance forcing it. Tidal heating on Scauron is 0.10, 0.94 and 2.6 W/m² for e = 10⁻³, 0.003 and 5×10⁻³ ($k_2/Q$ = 0.015). Lumora's heating is 0.014, 0.125 and 1.39 W/m² for e = 10⁻³, 3×10⁻³ and 10⁻² ($k_2/Q$ = 0.01). Gigafusc spans 9.5° from Scauron and 6.0° from Lumora. The Family Moons orbit at 550,000–850,000 km; they are rock-rich and their surfaces are at 150–190 K.
 
-**Adopted values.** The 1.1 R♃ radius is adopted. Tidal heating figures assume Io-like k₂/Q values and are scalings, not integrations. Ring particle temperatures are equilibrium estimates; auroral and ring brightness are qualitative. The outer irregulars' long-term stability remains an open modeling detail.
+**Adopted values.** The 1.1 R♃ radius is adopted. Tidal heating figures assume Io-like $k_2/Q$ values and are scalings, not integrations. Ring particle temperatures are equilibrium estimates; auroral and ring brightness are qualitative. The outer irregulars' long-term stability remains an open modeling detail.

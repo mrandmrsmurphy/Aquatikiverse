@@ -58,7 +58,7 @@ The system has five planets: two around A ([[Ceraun]] and [[Aialon]]), two aroun
 
 Main article: [[Ceraun]]
 
-Ceraun is a tidally locked hot Jupiter (150 M⊕, 1.1 R_J) orbiting A at 0.1 AU in 10.13 days, receiving about 250 times Earth's flux. It has a dark, hot, absorptive dayside (Bond albedo ~0.1) with bright silicate and iron clouds on the cooler limb and nightside. Moderate atmospheric escape (~9×10⁶ kg/s) feeds a telescopic glow tail of ultraviolet, hydrogen-alpha and sodium emission bent back ~15° from the anti-stellar direction. It has no moons, and from Valen it is lost in A's glare except when it transits.
+Ceraun is a tidally locked hot Jupiter (150 M⊕, 1.1 R♃) orbiting A at 0.1 AU in 10.13 days, receiving about 250 times Earth's flux. It has a dark, hot, absorptive dayside (Bond albedo ~0.1) with bright silicate and iron clouds on the cooler limb and nightside. Moderate atmospheric escape (~9×10⁶ kg/s) feeds a telescopic glow tail of ultraviolet, hydrogen-alpha and sodium emission bent back ~15° from the anti-stellar direction. It has no moons, and from Valen it is lost in A's glare except when it transits.
 
 ### Aialon
 
@@ -82,7 +82,7 @@ Aphrod orbits the B+C pair at 1.0 AU with a period 1.398 times Valen's (within 0
 
 Main article: [[Mot]]
 
-Mot is a ~30 M⊕ frozen ice giant at 117 AU (34,000 km radius, T_eff 35 K), orbiting all three stars every 792.5 years. A stably layered interior keeps it cold, and slow weather, rare methane megastorms, stratified haze towers and polar hexagons mark a world almost forsaken by sunlight. Mot I (~1,200 km radius, retrograde at 580,000 km) carries over 99.5% of the satellite mass, with at least eleven irregular minor moons.
+Mot is a ~30 M⊕ frozen ice giant at 117 AU (34,000 km radius, $T_\text{eff}$ 35 K), orbiting all three stars every 792.5 years. A stably layered interior keeps it cold, and slow weather, rare methane megastorms, stratified haze towers and polar hexagons mark a world almost forsaken by sunlight. Mot I (~1,200 km radius, retrograde at 580,000 km) carries over 99.5% of the satellite mass, with at least eleven irregular minor moons.
 
 ## Dwarf planets
 

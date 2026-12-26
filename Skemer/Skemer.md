@@ -42,7 +42,7 @@ Image description: Skemer and its moon in deep space.
 | Volume | 1.87×10²¹ m³ |
 | Escape speed | 14 km/s |
 | Rotation | 40 hours |
-| Tidal response | Illustrative constant time lag 100 s, k₂=0.3; frequency-dependent Q |
+| Tidal response | Illustrative constant time lag 100 s, $k_2$=0.3; frequency-dependent Q |
 | Stellar flux | Zero direct host-star illumination |
 | Circumference | 48,000 km |
 | Sky location | Hydra, assuming J2000 coordinates RA 10h04m, Dec −24°30′ |
@@ -249,7 +249,33 @@ Battery forests, petrified belts, and vent-centered biospheres offer a model for
 
 **Bulk.** The body values follow from 1.87 M⊕ and 1.2 R⊕: a surface area of 7.345×10¹⁴ m², a volume of 1.872×10²¹ m³ and a circumference of 48,036 km. Maan (0.02 M⊕, 2,200 km, 2.68 g/cm³, 1.65 m/s²) has a working core radius fraction of 30%, which clarifies an ambiguous proportion and is not a measured mass fraction.
 
-**Coupled tidal model.** The model uses the all-eccentricity equilibrium-tide equations of [Leconte et al. (2010)](https://arxiv.org/html/1004.0463v1) (equations 2–13 and appendix A) with zero obliquity, fixed radii, a primary moment coefficient of 0.33, primary k₂ = 0.3 and lag 100 s, and lunar k₂ = 0.03 and lag 100 s. These are illustrative material responses, not observations. Maan is on the relaxed pseudosynchronous spin branch and its small spin angular momentum is neglected; a permanently distorted rocky moon could instead occupy a spin resonance, which would change its heat and eccentricity evolution. With x = e², n = √[G(M+m)/a³], planetary spin w and I = 0.33MR², the eccentricity functions are N = (1 + 15x/2 + 45x²/8 + 5x³/16)/(1 − x)⁶, Nₐ = (1 + 31x/2 + 255x²/8 + 185x³/16 + 25x⁴/64)/(1 − x)^(15/2), Ω = (1 + 3x + 3x²/8)/(1 − x)^(9/2) and Kᵢ = (3/2) k₂ᵢ Δtᵢ G Mⱼ² Rᵢ⁵ n²/a⁶. The planetary torque is T = (2Kp/n)(N − Ωw/n) and the planetary dissipation Hp = 2Kp[Nₐ − 2Nw/n + Ω(w/n)²]; the relaxed moon has wₘ/n = N/Ω and Hm = 2Km(Nₐ − N²/Ω), with zero mean torque. Then Ėorb = −Hp − wT − Hm, L̇orb = −T, ȧ = 2a²Ėorb/(GMm), ẋ = 2(1 − x)[ȧ/(2a) − L̇orb/Lorb] and ẇ = T/I, which ties orbital work, spin work and heat together instead of fixing the spin reservoir.
+**Coupled tidal model.** The model uses the all-eccentricity equilibrium-tide equations of [Leconte et al. (2010)](https://arxiv.org/html/1004.0463v1) (equations 2–13 and appendix A) with zero obliquity, fixed radii, a primary moment coefficient of 0.33, primary $k_2$ = 0.3 and lag 100 s, and lunar $k_2$ = 0.03 and lag 100 s. These are illustrative material responses, not observations. Maan is on the relaxed pseudosynchronous spin branch and its small spin angular momentum is neglected; a permanently distorted rocky moon could instead occupy a spin resonance, which would change its heat and eccentricity evolution. With $x = e^2$, $n = \sqrt{G(M+m)/a^3}$, planetary spin $w$ and $I = 0.33 M R^2$, the eccentricity functions are
+
+$$N = \frac{1 + \frac{15}{2}x + \frac{45}{8}x^2 + \frac{5}{16}x^3}{(1-x)^6}$$
+
+$$N_a = \frac{1 + \frac{31}{2}x + \frac{255}{8}x^2 + \frac{185}{16}x^3 + \frac{25}{64}x^4}{(1-x)^{15/2}}$$
+
+$$\Omega = \frac{1 + 3x + \frac{3}{8}x^2}{(1-x)^{9/2}}$$
+
+and the tidal coefficient of body $i$, raised by body $j$, is
+
+$$K_i = \frac{3}{2} k_{2,i} \Delta t_i \frac{G M_j^2 R_i^5 n^2}{a^6}$$
+
+The planetary torque and dissipation are
+
+$$T = \frac{2K_\text{p}}{n} \left( N - \Omega \frac{w}{n} \right) \qquad H_\text{p} = 2K_\text{p} \left[ N_a - 2N \frac{w}{n} + \Omega \left(\frac{w}{n}\right)^2 \right]$$
+
+The relaxed moon has zero mean torque, with
+
+$$\frac{w_\text{m}}{n} = \frac{N}{\Omega} \qquad H_\text{m} = 2K_\text{m} \left( N_a - \frac{N^2}{\Omega} \right)$$
+
+Then
+
+$$\dot E_\text{orb} = -H_\text{p} - wT - H_\text{m} \qquad \dot L_\text{orb} = -T \qquad \dot w = \frac{T}{I}$$
+
+$$\dot a = \frac{2a^2 \dot E_\text{orb}}{GMm} \qquad \dot x = 2(1-x) \left[ \frac{\dot a}{2a} - \frac{\dot L_\text{orb}}{L_\text{orb}} \right]$$
+
+which ties orbital work, spin work and heat together instead of fixing the spin reservoir.
 
 | Time | Maan semimajor axis (km) | Eccentricity | Skemer spin (h) | Planetary tidal heat (W/m²) |
 | --- | --- | --- | --- | --- |
@@ -259,11 +285,11 @@ Battery forests, petrified belts, and vent-centered biospheres offer a model for
 
 At present Maan dissipates 0.00307 W/m² on the moon itself (not added to planetary heating), and the planetary total is 0.31228 W/m² (2.294×10¹⁴ W, an effective emitting temperature of 48.44 K), of which Maan's tide is about 4%. A planetary tidal term much larger than today's cannot persist at a 40-hour spin, because the spin is a finite mechanical reservoir and an isolated moon moved outward does not replenish it; the model keeps Maan's role as an eccentric heat source without assigning it perpetual free orbital energy. Eccentricity need not decay monotonically, since the faster planet transfers spin angular momentum to the orbit, and no extra perturber is invented.
 
-The integration uses fourth-order Runge–Kutta steps of 10,000 years over ±300 Myr, a representative several-hundred-million-year native-life interval, not a measured biosphere age. Heating stays positive; the summed orbital-plus-planetary-spin angular momentum changes by about 4×10⁻¹⁵ fractionally, and halving the step changes the endpoint quantities by less than 10⁻¹⁰. These checks address numerical bookkeeping, not rheology: fixed response, neglected lunar spin momentum, unmodeled ocean tides, spin resonances and changing interior structure dominate the physical uncertainty. The orbit stays separated, but this is not an N-body stability proof or a guarantee under encounters. The semidiurnal comparison Q ≈ 1/[2|w − n|Δt] is about 130 today; it is a single-mode convention, not one constant Q for all eccentricity harmonics.
+The integration uses fourth-order Runge–Kutta steps of 10,000 years over ±300 Myr, a representative several-hundred-million-year native-life interval, not a measured biosphere age. Heating stays positive; the summed orbital-plus-planetary-spin angular momentum changes by about 4×10⁻¹⁵ fractionally, and halving the step changes the endpoint quantities by less than 10⁻¹⁰. These checks address numerical bookkeeping, not rheology: fixed response, neglected lunar spin momentum, unmodeled ocean tides, spin resonances and changing interior structure dominate the physical uncertainty. The orbit stays separated, but this is not an N-body stability proof or a guarantee under encounters. The semidiurnal comparison $Q \approx 1/(2 \lvert w - n \rvert \Delta t)$ is about 130 today; it is a single-mode convention, not one constant $Q$ for all eccentricity harmonics.
 
 **Heat sources.** The radiogenic (0.20 W/m²) and cooling (0.10 W/m²) values are working values that need an eventual age and interior inventory; they do not follow merely from a large metallic core. Uranium, thorium and potassium enrichment belongs mainly to silicate reservoirs, and core convection, heat-producing rock, secular cooling and tidal stirring are distinct contributions. A magnetic field modifies charged-particle access but does not prove unlimited gas retention or total cosmic-ray protection.
 
-**Atmosphere.** The 100-bar reference strengthens the insulation premise; it is not a computed minimum or sufficient pressure. Hydrogen-rich envelope studies support the mechanism, including interior-heated worlds, but no published result models this composition, flux, forest coverage and gravity, so the final pressure must follow an atmosphere and interior calculation that maintains the full biological life cycle. Because the total is 100 bar, each numerical percent in the composition table equals its partial pressure in bar; this is a coincidence, not a general conversion. Typical 260-K water vapor is pH₂O ≈ 0.0022 bar, and ice and brine activity change it. The effective emitting temperature is Teff = (F/σ)^¼ = 48.44 K; the roughly 11-μm thermal peak belongs to a 260-K material surface, while the effective outgoing thermal scale is near 60 μm and the real spectrum is non-grey. Background chemistry needs a coupled transport, deposition, reaction and escape model, and the global 0.30-bar O₂ inventory is an unsolved source–sink requirement, especially in H₂-rich air over reactive minerals. Pressure–temperature closure, net oxygen export and native and engineered productivity are the main outstanding quantitative work.
+**Atmosphere.** The 100-bar reference strengthens the insulation premise; it is not a computed minimum or sufficient pressure. Hydrogen-rich envelope studies support the mechanism, including interior-heated worlds, but no published result models this composition, flux, forest coverage and gravity, so the final pressure must follow an atmosphere and interior calculation that maintains the full biological life cycle. Because the total is 100 bar, each numerical percent in the composition table equals its partial pressure in bar; this is a coincidence, not a general conversion. Typical 260-K water vapor pressure is ≈ 0.0022 bar, and ice and brine activity change it. The effective emitting temperature is $T_\text{eff} = (F/\sigma)^{1/4}$ = 48.44 K; the roughly 11-μm thermal peak belongs to a 260-K material surface, while the effective outgoing thermal scale is near 60 μm and the real spectrum is non-grey. Background chemistry needs a coupled transport, deposition, reaction and escape model, and the global 0.30-bar O₂ inventory is an unsolved source–sink requirement, especially in H₂-rich air over reactive minerals. Pressure–temperature closure, net oxygen export and native and engineered productivity are the main outstanding quantitative work.
 
 **Battery-forest energy.** Charging draws on replenished donor–acceptor disequilibria, nuclear radiolysis and a speculative thermogalvanic route with a heat sink. Carbon fixation, ATP synthesis, maintenance, electrolysis and chemical transport compete for that usable work, and radiolytic chemical energy is not counted again as independent heat. The water-oxidation half-reaction is coupled to a cathode and paid electrical work, and peroxide disproportionation requires a peroxide supply. Ideal electrolysis needs about 474 kJ/mol O₂ at standard conditions, and real overpotentials increase that; assigning all of the internal luminosity to this one task gives a ceiling of about 4.8×10⁸ mol O₂/s, an intentionally unrealistic upper bound. Peroxide made from existing O₂ and decomposed again is not net production, and nitrates, perchlorates and oxidized minerals are not inexhaustible.
 

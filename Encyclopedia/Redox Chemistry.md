@@ -25,9 +25,9 @@ All life runs on **redox reactions**: an electron donor hands electrons to an el
 
 ## Donors, acceptors and half-reactions
 
-A redox reaction splits into two half-reactions. Each couple (oxidized form / reduced form) has a **reduction potential** E°′, measured in volts at a stated pH (biochemists use pH 7). A couple with a low (negative) E°′ is a good electron donor in its reduced form; one with a high E°′ is a good acceptor in its oxidized form. Stacking couples in order gives the **electron tower**:
+A redox reaction splits into two half-reactions. Each couple (oxidized form / reduced form) has a **reduction potential** $E^{\circ\prime}$, measured in volts at a stated pH (biochemists use pH 7). A couple with a low (negative) $E^{\circ\prime}$ is a good electron donor in its reduced form; one with a high $E^{\circ\prime}$ is a good acceptor in its oxidized form. Stacking couples in order gives the **electron tower**:
 
-| Couple (oxidized / reduced) | Electrons (n) | E°′ at pH 7 (V) |
+| Couple (oxidized / reduced) | Electrons ($n$) | $E^{\circ\prime}$ at pH 7 (V) |
 | --- | --- | --- |
 | CO₂ / CH₂O (carbohydrate) | 4 | −0.425 |
 | H⁺ / H₂ | 2 | −0.414 |
@@ -41,17 +41,25 @@ A redox reaction splits into two half-reactions. Each couple (oxidized form / re
 | O₂ / H₂O | 4 | +0.815 |
 | H₂O₂ / H₂O | 2 | +1.348 |
 
-Electrons flow downhill, from a reduced species high in the table to an oxidized species lower down, and the voltage gap sets the energy: **ΔG = −n F ΔE**, with F = 96.485 kJ per volt per mole of electrons. Hydrogen with oxygen has a gap of 0.815 − (−0.414) = 1.23 V across 4 electrons, which is 474 kJ per mole of O₂. Methane with sulfate has a gap of only 0.028 V across 8 electrons: about −22 kJ per mole of methane if the product is CO₂ gas, or −17 kJ if it is dissolved bicarbonate (the form used in the tables below), which is why sulfate-driven methane oxidation is a life on the edge. Two of the entries are fragile in this scale: dissolved Fe³⁺ exists only in acid (at neutral or alkaline pH iron precipitates as Fe(OH)₃, whose potential is 0.9 V lower), and H₂O₂ is so oxidizing that it attacks most organic molecules and decomposes by itself.
+Electrons flow downhill, from a reduced species high in the table to an oxidized species lower down, and the voltage gap sets the energy:
+
+$$\Delta G = -n F \Delta E$$
+
+with $F$ = 96.485 kJ per volt per mole of electrons. Hydrogen with oxygen has a gap of $0.815 - (-0.414) = 1.23$ V across 4 electrons, which is 474 kJ per mole of O₂. Methane with sulfate has a gap of only 0.028 V across 8 electrons: about −22 kJ per mole of methane if the product is CO₂ gas, or −17 kJ if it is dissolved bicarbonate (the form used in the tables below), which is why sulfate-driven methane oxidation is a life on the edge. Two of the entries are fragile in this scale: dissolved Fe³⁺ exists only in acid (at neutral or alkaline pH iron precipitates as Fe(OH)₃, whose potential is 0.9 V lower), and H₂O₂ is so oxidizing that it attacks most organic molecules and decomposes by itself.
 
 ## The energy ledger
 
-For a reaction written out and balanced, the standard free-energy change is the sum of the formation energies of the products minus those of the reactants, and the real value shifts with concentration: **ΔG = ΔG° + RT ln Q**, where Q is the product-over-reactant activity ratio. Hydrogen ions count too, so a reaction that consumes H⁺ is more favourable in acid and one that releases H⁺ is more favourable in base (at pH 7 each H⁺ consumed adds 39.9 kJ to ΔG relative to pH 0).
+For a reaction written out and balanced, the standard free-energy change is the sum of the formation energies of the products minus those of the reactants, and the real value shifts with concentration:
+
+$$\Delta G = \Delta G^\circ + RT \ln Q$$
+
+where $Q$ is the product-over-reactant activity ratio, $R$ the gas constant and $T$ the temperature. Hydrogen ions count too, so a reaction that consumes H⁺ is more favourable in acid and one that releases H⁺ is more favourable in base (at pH 7 each H⁺ consumed adds 39.9 kJ to $\Delta G$ relative to pH 0).
 
 Three benchmarks keep numbers in proportion:
 
 - **ATP** costs roughly 50–70 kJ per mole to make inside a cell, so a reaction yielding −100 kJ pays for 1–2 ATP.
 - **Minimum quantum:** a cell can only conserve energy from a reaction that yields about −15 to −20 kJ or more (about a third of an ATP, because the cell's proton pump moves ions in whole units). The exact figure depends on the voltage across the cell's membrane, and the lowest reported for a living organism is −8 to −20 kJ. Well below that, no organism can profit, whatever the chemistry says on paper.
-- **Kinetics:** a large negative ΔG says a reaction is allowed, not that it happens. Most strongly favoured reactions (methane with oxygen, hydrogen with sulfur) are slow without a catalyst, and the catalyst is the enzyme or mineral surface. Biospheres exploit this: they live where a reaction is thermodynamically open but kinetically held shut.
+- **Kinetics:** a large negative $\Delta G$ says a reaction is allowed, not that it happens. Most strongly favoured reactions (methane with oxygen, hydrogen with sulfur) are slow without a catalyst, and the catalyst is the enzyme or mineral surface. Biospheres exploit this: they live where a reaction is thermodynamically open but kinetically held shut.
 
 ## Closing the loop
 
@@ -59,7 +67,7 @@ A forward reaction turns donor + acceptor into waste products and releases free 
 
 The source is one of only a few types:
 
-- **Light.** Photons lift electrons uphill. Oxygenic photosynthesis (CO₂ + H₂O → CH₂O + O₂, ΔG° = +479 kJ) rebuilds both carbohydrate and the oxygen that burns it. A photon of 1.3 eV carries 125 kJ per mole, so the +479 kJ of oxygenic photosynthesis needs at least 4 such photons even at perfect efficiency; real organisms use more (the standard figure is 8–10 photons, with bigger photons of about 1.8 eV), and the less energy per photon, the more photons each step needs.
+- **Light.** Photons lift electrons uphill. Oxygenic photosynthesis (CO₂ + H₂O → CH₂O + O₂, $\Delta G^\circ$ = +479 kJ) rebuilds both carbohydrate and the oxygen that burns it. A photon of 1.3 eV carries 125 kJ per mole, so the +479 kJ of oxygenic photosynthesis needs at least 4 such photons even at perfect efficiency; real organisms use more (the standard figure is 8–10 photons, with bigger photons of about 1.8 eV), and the less energy per photon, the more photons each step needs.
 - **Geothermal and geological disequilibrium.** Hot rock and water react to make H₂, H₂S, Fe²⁺ and CH₄ (reduced donors) at some places and leave oxidized crust at others. The biosphere's energy supply is the continuing separation of the two.
 - **Radiolysis.** Ionizing radiation from decaying uranium, thorium and potassium splits water into H₂ and oxidants such as H₂O₂ (2 H₂O → H₂ + H₂O₂, +340 kJ per mole, paid by the radiation, not the organism).
 - **Burial.** If part of the organic carbon (or silicon, in the silicon biosphere) is buried before it can react back, the unreacted oxidant accumulates as free O₂. Net oxygen production equals the burial rate, not the photosynthesis rate.
@@ -74,11 +82,11 @@ A set of reactions for a speculative biosphere can be built and tested in nine s
 
 1. **Fix the solvent and conditions.** The solvent (water, ammonia–water, liquid SO₂, a dry siloxane lattice) decides which species stay dissolved, which are stable, and what the pH or acidity scale means. A reaction set only works if neither partner reacts with the solvent: strongly oxidizing H₂O₂ or ClO₄⁻ is stable in water for a time but oxidizes SO₂-based or organic solvents.
 2. **List the available elements and their oxidation states.** Which elements are common on the world and have two or more stable oxidation states that are close together in energy (C, H, N, O, S, Fe, Mn, As, I, U, Ce, Si)? These make the donors and acceptors.
-3. **Pick a couple pair.** Choose one reduced couple as donor and one oxidized couple as acceptor with a large enough potential gap. Check the two E°′ values give at least −20 kJ per electron-pair, with margin for concentrations.
+3. **Pick a couple pair.** Choose one reduced couple as donor and one oxidized couple as acceptor with a large enough potential gap. Check the two $E^{\circ\prime}$ values give at least −20 kJ per electron-pair, with margin for concentrations.
 4. **Balance the reaction.** Atoms and charge must balance, with H₂O, H⁺ and OH⁻ added as the solvent allows. An unbalanced equation is the most common error in a draft and hides missing products.
-5. **Compute ΔG at the environment's conditions.** Use the pH, temperature and concentrations of the actual niche, not the standard state. Check the product accumulation: a reaction that yields −17 kJ in a standard state may give zero at the concentrations the products reach.
+5. **Compute $\Delta G$ at the environment's conditions.** Use the pH, temperature and concentrations of the actual niche, not the standard state. Check the product accumulation: a reaction that yields −17 kJ in a standard state may give zero at the concentrations the products reach.
 6. **Write the reverse path.** List the reactions that turn each product back into donor and acceptor. Check that every waste is consumed by someone, or removed by a physical process (burial, outgassing, precipitation, escape).
-7. **Name the driver.** The regeneration must be coupled to an energy source: photon, thermal gradient, radiolysis, burial or a geological supply. Compute the minimum photons (ΔG ÷ photon energy ÷ efficiency) or watts it needs.
+7. **Name the driver.** The regeneration must be coupled to an energy source: photon, thermal gradient, radiolysis, burial or a geological supply. Compute the minimum photons ($\Delta G$ ÷ photon energy ÷ efficiency) or watts it needs.
 8. **Check the throughput.** The energy source in watts per square metre and the cost per mole set the biosphere's mass of fixed carbon, which in turn must be consistent with the biomass and gas inventory the world page claims.
 9. **Look for leaks.** What is lost permanently (hydrogen escape, burial of carbon, sequestered oxidant)? Is the loss replaced by something external over the life of the biosphere?
 
@@ -88,7 +96,7 @@ All reaction energies below are computed from standard formation energies for th
 
 ### Forward reactions
 
-| Reaction (as written on the page) | ΔG° (kJ) | ΔG at pH 7 (kJ) | World |
+| Reaction (as written on the page) | $\Delta G^\circ$ (kJ) | $\Delta G$ at pH 7 (kJ) | World |
 | --- | --- | --- | --- |
 | 2 H₂ + O₂ → 2 H₂O | −474 | −474 | Earth reference |
 | 4 H₂ + CO₂ → CH₄ + 2 H₂O | −131 | −131 | [[Life on Azotia]], [[Life on Neonova]] |
@@ -109,7 +117,7 @@ Reading the table is itself the analysis. The sulfate–methane reaction yields 
 
 ### Regeneration reactions
 
-| Reaction | ΔG (kJ) | Driver |
+| Reaction | $\Delta G$ (kJ) | Driver |
 | --- | --- | --- |
 | CO₂ + H₂O → CH₂O + O₂ | +479 | Light |
 | CO₂ + 4 Fe(OH)₂ + 3 H₂O → CH₂O + 4 Fe(OH)₃ | +113 | Light (4 photons of 1.3 eV, about 22% efficient) |
@@ -135,7 +143,7 @@ The vault treats a biosphere's reaction set as the thing that connects a world's
 
 ## References
 
-- [Thauer, Jungermann & Decker 1977, "Energy conservation in chemotrophic anaerobic bacteria"](https://pmc.ncbi.nlm.nih.gov/articles/PMC413997/), *Bacteriological Reviews* 41, 100–180: formation energies and E°′ values for microbial couples. Its formation energies reproduce the potentials on this page to within 0.001 V, apart from the iron hydroxide couple, which it does not cover.
+- [Thauer, Jungermann & Decker 1977, "Energy conservation in chemotrophic anaerobic bacteria"](https://pmc.ncbi.nlm.nih.gov/articles/PMC413997/), *Bacteriological Reviews* 41, 100–180: formation energies and $E^{\circ\prime}$ values for microbial couples. Its formation energies reproduce the potentials on this page to within 0.001 V, apart from the iron hydroxide couple, which it does not cover.
 - [Schink 1997, "Energetics of syntrophic cooperation in methanogenic degradation"](https://doi.org/10.1128/mmbr.61.2.262-280.1997), *Microbiology and Molecular Biology Reviews* 61, 262–280: the cost of ATP in a cell, and a minimum energy quantum of one-third of an ATP, which it puts at 20–25 kJ.
 - [Müller & Hess 2017, "The Minimum Biological Energy Quantum"](https://doi.org/10.3389/fmicb.2017.02019), *Frontiers in Microbiology* 8, 2019: the lower range used here, −14.5 to −20.2 kJ to move one ion across a membrane at 150 to 210 mV, and the lowest reported value.
 - [OpenStax *Chemistry 2e*, Appendix G](https://openstax.org/books/chemistry-2e/pages/g-standard-thermodynamic-properties-for-selected-substances): formation energies of the iron hydroxides, silane and silica, which Thauer's table does not list.

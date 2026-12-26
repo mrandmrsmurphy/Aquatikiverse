@@ -129,7 +129,7 @@ Janusthropes retain six limbs, six specialized eyes, dome bodies/manipulators/fl
 
 *Cryodon viewed from an outer moon*
 
-[[Cryodon]] retains 17 M⊕/4 R⊕,6 AU and~123 K equilibrium, methane-blue/cyan atmosphere, yellow-green bands, reddish-gray clouds/high haze and carbonaceous/silicate/dark-ice rings. Broad ring location zones contain200/300 km strands rather than having those widths equal0.2R_C. Evara, Halix, Vesca, Zhenya, Myrrh and eccentric retrograde Roqan use explicitly declared radii and nominal masses/axes; the original sizes lacked a radius/diameter convention. Oceans, plumes, cryovolcanic stripes, hydrocarbon-cycle haze and capture histories remain hypotheses tied to actual volatile/thermal histories.50–200minor moons, shepherds/captures/fragment chains and rounded candidates remain distinct census categories.
+[[Cryodon]] retains 17 M⊕/4 R⊕,6 AU and~123 K equilibrium, methane-blue/cyan atmosphere, yellow-green bands, reddish-gray clouds/high haze and carbonaceous/silicate/dark-ice rings. Broad ring location zones contain200/300 km strands rather than having those widths equal 0.2 Cryodon radii. Evara, Halix, Vesca, Zhenya, Myrrh and eccentric retrograde Roqan use explicitly declared radii and nominal masses/axes; the original sizes lacked a radius/diameter convention. Oceans, plumes, cryovolcanic stripes, hydrocarbon-cycle haze and capture histories remain hypotheses tied to actual volatile/thermal histories.50–200minor moons, shepherds/captures/fragment chains and rounded candidates remain distinct census categories.
 
 ### Tsurai
 

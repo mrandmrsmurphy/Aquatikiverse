@@ -59,8 +59,8 @@ cover: "Stygium_so2_basins.jpg"
 | Temperature | ≈260 K |
 | Surface pressure | ≈2 atm |
 | Circumference | 48,800 km |
-| Surface area | 7.59×10^8 km² |
-| Volume | 1.97×10^12 km³ |
+| Surface area | 7.59×10⁸ km² |
+| Volume | 1.97×10¹² km³ |
 | Sidereal day | 10 h |
 
 ## Overview

@@ -78,11 +78,23 @@ Dold-Pärla is designed as a temperate ocean world near the warm edge. Its low r
 
 ## Physical basis
 
-**Constants.** The calculations use G = 6.67430×10⁻¹¹ SI, M☉ = 1.98847×10³⁰ kg, M♃ = 1.89813×10²⁷ kg, M⊕ = 5.9722×10²⁴ kg, R☉ = 695,700 km, R♃ = 71,492 km, R⊕ = 6,371 km, AU = 149,597,870.7 km, L☉ = 3.828×10²⁶ W, σ = 5.670374419×10⁻⁸ SI and a 365.25-day year; rounded narrative values are not precise measurements. Bulk quantities follow ρ = 3M/(4πR³), g = GM/R², v_esc = √(2GM/R), a spherical area 4πR² and a volume 4πR³/3.
+**Constants.** The calculations use $G$ = 6.67430×10⁻¹¹ SI, M☉ = 1.98847×10³⁰ kg, M♃ = 1.89813×10²⁷ kg, M⊕ = 5.9722×10²⁴ kg, R☉ = 695,700 km, R♃ = 71,492 km, R⊕ = 6,371 km, AU = 149,597,870.7 km, L☉ = 3.828×10²⁶ W, $\sigma$ = 5.670374419×10⁻⁸ SI and a 365.25-day year; rounded narrative values are not precise measurements. Bulk quantities follow
 
-**Star.** The Stefan–Boltzmann relation T = 5772 K × (0.34/0.79²)^¼ gives about 4,959 K. Photometry m = M + 5 log₁₀(d/10 pc) + Av gives 20.10–21.60 for Mv = 6.21, d = 3,000 pc and Av = 1.5–3.0. For a sightline near the Galactic Center, an Earth distance of about 3 kpc and a solar Galactocentric radius of about 8.3 kpc imply roughly 5.3 kpc from the center.
+$$\rho = \frac{3M}{4 \pi R^3} \qquad g = \frac{GM}{R^2} \qquad v_\text{esc} = \sqrt{\frac{2GM}{R}}$$
 
-**Orbits and transits.** For near-circular motion P = 2π√[a³/G(M+m)] and v = √[G(M+m)/a], and the stellar radial-velocity semi-amplitude is √(G/a) m sin i / √(M+m), with a negligible eccentricity correction at e = 0.005. A transit requires |a cos i| ≲ R★ + R_body in the circular reference: Storebror needs approximately i > 89.58°, so 88° would not work, and the adopted 89.8° also permits Gycklare's transit. The stellar inclination, giant spin obliquity, moon-equatorial inclination and Galactic orbit inclination are distinct.
+with a spherical area $4 \pi R^2$ and a volume $4 \pi R^3/3$.
+
+**Star.** The Stefan–Boltzmann relation $T = 5772 \text{ K} \times (0.34/0.79^2)^{1/4}$ gives about 4,959 K. Photometry $m = M_V + 5 \log_{10}(d/10 \text{ pc}) + A_V$ gives 20.10–21.60 for $M_V$ = 6.21, $d$ = 3,000 pc and $A_V$ = 1.5–3.0. For a sightline near the Galactic Center, an Earth distance of about 3 kpc and a solar Galactocentric radius of about 8.3 kpc imply roughly 5.3 kpc from the center.
+
+**Orbits and transits.** For near-circular motion
+
+$$P = 2\pi \sqrt{\frac{a^3}{G(M+m)}} \qquad v = \sqrt{\frac{G(M+m)}{a}}$$
+
+and the stellar radial-velocity semi-amplitude is
+
+$$K = \sqrt{\frac{G}{a}} \frac{m \sin i}{\sqrt{M+m}}$$
+
+with a negligible eccentricity correction at $e$ = 0.005. A transit requires $\lvert a \cos i \rvert \lesssim R_\star + R_\text{body}$ in the circular reference: Storebror needs approximately $i$ > 89.58°, so 88° would not work, and the adopted 89.8° also permits Gycklare's transit. The stellar inclination, giant spin obliquity, moon-equatorial inclination and Galactic orbit inclination are distinct.
 
 **Habitable-zone context.** A roughly 0.58–1.05 AU terrestrial habitable-zone polynomial at this stellar temperature is context only, not a climate result.
 

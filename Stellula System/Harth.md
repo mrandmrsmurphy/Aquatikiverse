@@ -55,9 +55,9 @@ cover: "Harth_terminator_belt.jpg"
 | Polar radius | 6,356.8 km |
 | Flattening | 0.0033 |
 | Circumference | 40,075 km (equatorial) |
-| Surface area | 5.10×10^8 km² |
+| Surface area | 5.10×10⁸ km² |
 | Volume | 1.083×10¹² km³ |
-| Mass | 1.0 M🜨 (5.97×10^24 kg) |
+| Mass | 1.0 M🜨 (5.97×10²⁴ kg) |
 | Density | 5.51 g/cm³ |
 | Surface gravity | 9.81 m/s² (1.00 g) |
 | Escape velocity | 11.19 km/s |
@@ -93,13 +93,13 @@ The synodic period between Tito and Harth is approximately 3.4102 days. At a cen
 
 Harth is close to a physical twin of Earth, with a mass of 1.0 M🜨 and a mean radius of 6,371 km. Its mean density is 5.51 g/cm³, consistent with a differentiated structure consisting of a metallic core and silicate mantle. Surface gravity is 9.81 m/s², and the escape velocity is 11.19 km/s.
 
-The planet's surface area (5.10×10^8 km²) and volume (1.083×10¹² km³) match Earth's within measurement precision. Slight oblateness (flattening ≈0.0033) arises from rotation, though the tidal lock and short day length mean Harth does not experience seasonal cycles in the way that tilted, rotating planets do.
+The planet's surface area (5.10×10⁸ km²) and volume (1.083×10¹² km³) match Earth's within measurement precision. Slight oblateness (flattening ≈0.0033) arises from rotation, though the tidal lock and short day length mean Harth does not experience seasonal cycles in the way that tilted, rotating planets do.
 
 The stellar flux at Harth's orbit, combined with a roughly Earth-like albedo and greenhouse effect, yields a global-mean surface temperature near 288 K. The thermal contrast between permanent dayside, twilight ring and nightside is moderated by atmospheric and oceanic heat transport, as well as by the planet's inherited Earth-like climate feedbacks. Stellula's red and near-infrared light scatters less (Rayleigh scattering falls steeply with wavelength) and is absorbed more by water vapor, ice and snow than sunlight is, so the true Bond albedo is probably somewhat lower than Earth's 0.30; 0.30 is adopted.
 
 ### Tidal heating
 
-Harth is 1.8 million km from a 0.08 M☉ star and in a 3:2 mean-motion relation with the 10.2 M⊕ Tito and the 14 M♃ Gigafusc. N-body integrations give Harth an osculating eccentricity of about 0.01–0.12 near the adopted ratio (about 0.002–0.005 from Gigafusc alone). With ordinary rocky-planet dissipation (k₂/Q ≈ 0.003) the tidal heat flux of a synchronous planet here is 1.4 W/m² at e = 0.001 and 137 W/m² at e = 0.01 (Io's is about 2 W/m², Earth's interior heat 0.09 W/m²), so a conventional Harth would be volcanic to the point of a molten surface. Harth's Earth-like geology is therefore an **adopted speculative premise**: an unusually rigid, low-dissipation interior that holds the tidal heat flux at about 0.1–1 W/m². The required dissipation is orders of magnitude below any known rocky planet; the premise is not derived from the physics.
+Harth is 1.8 million km from a 0.08 M☉ star and in a 3:2 mean-motion relation with the 10.2 M⊕ Tito and the 14 M♃ Gigafusc. N-body integrations give Harth an osculating eccentricity of about 0.01–0.12 near the adopted ratio (about 0.002–0.005 from Gigafusc alone). With ordinary rocky-planet dissipation ($k_2/Q$ ≈ 0.003) the tidal heat flux of a synchronous planet here is 1.4 W/m² at e = 0.001 and 137 W/m² at e = 0.01 (Io's is about 2 W/m², Earth's interior heat 0.09 W/m²), so a conventional Harth would be volcanic to the point of a molten surface. Harth's Earth-like geology is therefore an **adopted speculative premise**: an unusually rigid, low-dissipation interior that holds the tidal heat flux at about 0.1–1 W/m². The required dissipation is orders of magnitude below any known rocky planet; the premise is not derived from the physics.
 
 ### Light for photosynthesis
 
@@ -222,7 +222,11 @@ Future epochs may see intelligent species arise on Harth from hybrid lineages, i
 
 **Forced eccentricity.** Tito's near-exact 3:2 resonance pumps Harth's osculating eccentricity to 0.01–0.12 (a mean of 0.035–0.049 over 10⁵ years); Gigafusc alone would force only 0.002–0.005. Harth's eccentricity damps in 1.06 Myr. Detuning the period ratio lowers the mean eccentricity only slowly (0.021, 0.012, 0.006 and 0.004 at ratios 1.52, 1.55, 1.60 and 1.70) and the eclipse stops being total above a ratio of about 1.55, so the orbit stays as written and the heating question falls on Harth's interior.
 
-**Tidal heating.** The synchronous-rotator heating is 10.5 (k₂/Q) G M★² R⁵ n e² / a⁶. For k₂/Q = 0.003:
+**Tidal heating.** The synchronous-rotator heating is
+
+$$P_\text{tidal} = \frac{21}{2} \frac{k_2}{Q} \frac{G M_\star^2 R^5 n e^2}{a^6}$$
+
+For $k_2/Q$ = 0.003:
 
 | Eccentricity | 10⁻⁴ | 3×10⁻⁴ | 10⁻³ | 3×10⁻³ | 10⁻² | 3×10⁻² |
 | --- | --- | --- | --- | --- | --- | --- |

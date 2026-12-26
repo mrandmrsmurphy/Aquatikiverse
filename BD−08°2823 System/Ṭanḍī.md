@@ -42,7 +42,7 @@ cover: "Ṭanḍī_and_Sarkon.png"
 | Orbital period | ~1,112 days |
 | Mean radius | 1.2 R🜨 |
 | Surface area | 735 million km² |
-| Volume | 1.87×10^21 m³ |
+| Volume | 1.87×10²¹ m³ |
 | Density | 8.0 g/cm³ |
 | Mass | 2.5 M🜨 |
 | Surface gravity | ~1.74 g |

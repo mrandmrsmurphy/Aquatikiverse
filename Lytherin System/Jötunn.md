@@ -78,7 +78,7 @@ The atmospheric composition is dominated by molecular hydrogen (H₂) and helium
 Jötunn's cloud features are characterized by subtle pastel banding and slow-moving, large storm systems. Unlike the vivid belts of Jupiter or Saturn, these formations are more muted, displaying tones of aquamarine, ivory, and bluish-gray.
 
 ### Thermal and Internal Structure
-The irradiation-equilibrium reference is about 164 K at Bond albedo 0.4. An illustrative intrinsic temperature of 50 K denotes internal heat flux, not a second measurement of total emission: T_eff⁴ = T_irr⁴ + T_int⁴ gives a total effective temperature near 164.4 K. The broader 150–170-K description represents atmospheric/model uncertainty and different sampled layers. Formation heat, secular cooling and contraction supply internal flux; the 50-K intrinsic reference is a modelling convention, not an independent claimed observation.
+The irradiation-equilibrium reference is about 164 K at Bond albedo 0.4. An illustrative intrinsic temperature of 50 K denotes internal heat flux, not a second measurement of total emission: $T_\text{eff}^4 = T_\text{irr}^4 + T_\text{int}^4$ gives a total effective temperature near 164.4 K. The broader 150–170-K description represents atmospheric/model uncertainty and different sampled layers. Formation heat, secular cooling and contraction supply internal flux; the 50-K intrinsic reference is a modelling convention, not an independent claimed observation.
 
 The internal structure is theorized to comprise:
 

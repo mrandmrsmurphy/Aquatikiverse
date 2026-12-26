@@ -73,7 +73,7 @@ In earlier epochs, Methuselah was cooler and fainter:
 - Early Red Dwarf (RD) epoch (0–1 trillion years):  
   - L ≈ 0.003 L☉  
   - R ≈ 0.18 R☉  
-  - T_eff ≈ 3200 K, peak near ~900 nm (near-infrared)  
+  - $T_\text{eff}$ ≈ 3200 K, peak near ~900 nm (near-infrared)  
 
 - Glow-Up (GU) epoch (1–2.5 trillion years):  
   - L rising from ~0.003 to ~0.02 L☉ (slowly at first, then faster)  
@@ -160,20 +160,20 @@ Approximate basic properties:
 The principal moons share a compact, resonant configuration around Melchior. The following values are approximate and rounded; the underlying orbital design maintains a near-exact 1:2:4 resonance in periods:
 
 - Clavelin:  
-  - Semimajor axis: ~7.6 R_Melchior (~0.54 million km)  
+  - Semimajor axis: ~7.6 Melchior radii (~0.54 million km)  
   - Orbital period: ~2.5 days  
 
 - Magnum:  
-  - Semimajor axis: ~12.0 R_Melchior (~0.86 million km)  
+  - Semimajor axis: ~12.0 Melchior radii (~0.86 million km)  
   - Orbital period: ~5.0 days  
 
 - Jéréboam:  
-  - Semimajor axis: ~19.0 R_Melchior (~1.36 million km)  
+  - Semimajor axis: ~19.0 Melchior radii (~1.36 million km)  
   - Orbital period: ~10.0 days  
 
 These orbits lie well within Melchior’s Hill radius of ~4.9 million km, consistent with the present orbital geometry. The three moons participate in a Laplace-like resonance chain similar in spirit to the Io–Europa–Ganymede configuration in the Solar System:
 
-> P_Clavelin : P_Magnum : P_Jéréboam ≈ 1 : 2 : 4  
+$$P_\text{Clavelin} : P_\text{Magnum} : P_\text{Jéréboam} \approx 1 : 2 : 4$$
 
 This resonance maintains small orbital eccentricities (about 1–6×10⁻⁴ for Magnum), driving weak tidal heating in each moon. For Magnum the ~10¹²–10¹³ W (0.001–0.008 W/m²) helps sustain hydrothermal activity. The energy is limited: Melchior's tides can supply at most ~8×10¹¹–8×10¹² W (for tidal quality factors Q = 10⁹–10⁸), and keeping the moons in place for ~2.5 Tyr requires a Melchior far less dissipative than Jupiter (Q ≳ 10⁸–10⁹), an adopted premise.
 

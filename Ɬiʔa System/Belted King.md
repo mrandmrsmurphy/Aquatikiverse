@@ -46,7 +46,7 @@ cover: "Belted_King.png"
 | Spin | 15 hours, prograde reference |
 | Area / volume | 2.040×10¹⁵ m² / 8.666×10²¹ m³ |
 | Hill radius | Approximately 672,000 km |
-| Period ratio with Epilepticus | Pf/Pe = 3/2 target; resonant libration untested |
+| Period ratio with Epilepticus | $P_f/P_e$ = 3/2 target; resonant libration untested |
 | Satellites | Five named-by-number reference moons |
 
 ## Atmosphere and interior
@@ -88,6 +88,6 @@ Moon III's activity requires eccentricity forcing and dissipation consistent wit
 
 ## Physical basis
 
-Values use the stellar reference, SI units, spherical bulk geometry, Kepler periods and circular Hill scales; they are not N-body, fluid, climate, atmospheric-escape or evolutionary calculations. Irradiation is the semimajor-axis reference, not an eccentric-orbit average. Gray equilibrium temperature is [1361 S (1 − A) / (4σ)]^¼, and the nonredistributed substellar reference is √2 times that. At 0.17289 AU and 58.7124 days Belted King receives 0.19753 S⊕, giving 166.6 K at a Bond albedo of 0.35; the bulk is 3.5 M⊕ and 2.0 R⊕.
+Values use the stellar reference, SI units, spherical bulk geometry, Kepler periods and circular Hill scales; they are not N-body, fluid, climate, atmospheric-escape or evolutionary calculations. Irradiation is the semimajor-axis reference, not an eccentric-orbit average. Gray equilibrium temperature is $[1361 S (1 - A)/(4\sigma)]^{1/4}$, and the nonredistributed substellar reference is $\sqrt{2}$ times that. At 0.17289 AU and 58.7124 days Belted King receives 0.19753 S⊕, giving 166.6 K at a Bond albedo of 0.35; the bulk is 3.5 M⊕ and 2.0 R⊕.
 
-The adopted 15-hour prograde rotation is tested with a constant-Q stellar torque (k₂ = 0.3, inertia coefficient 0.25, Q = 10⁵–10⁶): the ratio of spin angular momentum to torque is about 59–587 Gyr. Those dissipation parameters are illustrative assumptions, so the spin is plausible to investigate, not a reconstructed 4.5-Gyr spin history. Domingos, Winter & Yokoyama (2006, [MNRAS 373, 1227](https://articles.adsabs.harvard.edu/pdf/2006MNRAS.373.1227D)) give restricted-problem satellite-stability boundaries; their coplanar fits are not universal guarantees for inclined multisatellite systems such as the retrograde outer moon. Specific ring resonances, cold-particle lifetime and interior phase assignments remain unmodeled.
+The adopted 15-hour prograde rotation is tested with a constant-Q stellar torque ($k_2$ = 0.3, inertia coefficient 0.25, Q = 10⁵–10⁶): the ratio of spin angular momentum to torque is about 59–587 Gyr. Those dissipation parameters are illustrative assumptions, so the spin is plausible to investigate, not a reconstructed 4.5-Gyr spin history. Domingos, Winter & Yokoyama (2006, [MNRAS 373, 1227](https://articles.adsabs.harvard.edu/pdf/2006MNRAS.373.1227D)) give restricted-problem satellite-stability boundaries; their coplanar fits are not universal guarantees for inclined multisatellite systems such as the retrograde outer moon. Specific ring resonances, cold-particle lifetime and interior phase assignments remain unmodeled.
