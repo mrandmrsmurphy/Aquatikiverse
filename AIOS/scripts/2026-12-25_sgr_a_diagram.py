@@ -2,7 +2,7 @@
 """
 2026-12-25_sgr_a_diagram.py
 
-Writes images/Sagittarius_A_diagram_draft.svg: a schematic of Sagittarius A*
+Writes images/Sagittarius_A_diagram.svg: a schematic of Sagittarius A*
 from Milky Way/Sagittarius A*.md. Standard library only.
 
 The drawing is not the Event Horizon Telescope image and not a visible-light
@@ -16,7 +16,7 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.normpath(
-    os.path.join(HERE, "..", "..", "images", "Sagittarius_A_diagram_draft.svg")
+    os.path.join(HERE, "..", "..", "images", "Sagittarius_A_diagram.svg")
 )
 
 W, H = 1200, 900

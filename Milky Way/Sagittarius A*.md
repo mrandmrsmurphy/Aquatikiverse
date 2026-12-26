@@ -7,9 +7,14 @@ tags:
   - "aquatikiverse"
   - "black-holes"
   - "real-astronomy"
+cover: "Sagittarius_A_diagram.svg"
 ---
 
 # Sagittarius A*
+
+![[images/Sagittarius_A_diagram.svg]]
+
+*Schematic of the roughly 50-microarcsecond radio emission ring around a dark central region. Not the Event Horizon Telescope image, and not a visible-light photograph.*
 
 ## Real astronomical background
 

@@ -17,4 +17,6 @@ The user said (2026-12-25): "Let's just go in order, one at a time. I'd definite
 
 **Skemer images (2026-12-25):** the old Skemer images were replaced, keeping only the planet-and-moon picture. See [[feedback-skemer-images]].
 
-**Sagittarius A* (2026-12-25):** the reference page states that the EHT picture is a radio structure, not a visible-light photograph, and that emission-ring size, shadow, and event-horizon size are different quantities. The draft for that page is a labeled schematic, not an artistic black-hole scene and not a copy of the EHT image. Not embedded until approved.
+**Sagittarius A* (2026-12-25):** the reference page states that the EHT picture is a radio structure, not a visible-light photograph, and that emission-ring size, shadow, and event-horizon size are different quantities. The approved page image is the labeled schematic `images/Sagittarius_A_diagram.svg`, not an artistic black-hole scene and not a copy of the EHT image.
+
+**Encyclopedia Stars (2026-12-25):** the user chose ESO’s free Hertzsprung–Russell diagram for `Encyclopedia/Stars.md` rather than a homemade chart. The page image is `images/Hertzsprung_Russell_ESO.png`, credited to ESO under CC BY 4.0. A separate four-star lineup of the Sun and Thrírlitir A, B and C was drafted afterward and is not on the page until approved.

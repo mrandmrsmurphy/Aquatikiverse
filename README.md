@@ -38,7 +38,7 @@ Clone the repository and open the folder as a vault in Obsidian to get links, gr
 
 ## License
 
-All text and images are released under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). You may share and adapt the material for non-commercial purposes if you give credit and license your changes under the same terms. The full text is in [`LICENSE.md`](LICENSE.md). Factual statements about the real universe, and the cited sources on reference pages, remain the property of their original authors.
+All text and images are released under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). You may share and adapt the material for non-commercial purposes if you give credit and license your changes under the same terms. The full text is in [`LICENSE.md`](LICENSE.md). Factual statements about the real universe, and the cited sources on reference pages, remain the property of their original authors. The Hertzsprung–Russell diagram on [`Encyclopedia/Stars.md`](Encyclopedia/Stars.md) is ESO’s chart, used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit to [ESO](https://www.eso.org/public/images/eso0728c/).
 
 ## Citing
 

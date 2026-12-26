@@ -5,7 +5,7 @@ metadata:
   type: project
 ---
 
-The public repo `mrandmrsmurphy/Aquatikiverse` is licensed CC BY-NC-SA 4.0 for all text and images (the user made the images). Root files: `README.md`, `LICENSE.md` (official legal code), `CITATION.cff`, `CONTRIBUTING.md`, `.gitattributes`. GitHub description and 11 topics were set with `gh repo edit`.
+The public repo `mrandmrsmurphy/Aquatikiverse` is licensed CC BY-NC-SA 4.0 for all text and images (the user made the images). Exception (2026-12-25): `images/Hertzsprung_Russell_ESO.png` is ESO’s Hertzsprung–Russell diagram, used on `Encyclopedia/Stars.md` under CC BY 4.0 with credit to ESO. Root files: `README.md`, `LICENSE.md` (official legal code), `CITATION.cff`, `CONTRIBUTING.md`, `.gitattributes`. GitHub description and 11 topics were set with `gh repo edit`.
 
 **Why:** The user wanted a proper repo; NC-SA keeps the fictional worlds from being sold by others while allowing student and community reuse.
 

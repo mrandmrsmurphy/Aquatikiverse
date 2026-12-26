@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 980" width="1400" height="980" version="1.1">
+<title>Main-sequence lineup of the Sun and Thrírlitir</title>
+<desc>The Sun and Thrírlitir A, B and C drawn to radius scale and colored from their effective temperatures. Luminosity bars are linear. Lifetimes are crude mass-over-luminosity estimates. Separations are not to scale.</desc>
+<rect width="1400" height="980" fill="#000"/>
+<style>text{font-family:Helvetica,Arial,sans-serif;fill:#fff} .s{font-size:16px} .t{font-size:24px;font-weight:700} .h{font-size:17px;font-weight:700} .n{font-size:14px;fill:#ccc}</style>
+<text class="t" x="40" y="46">Main-sequence lineup</text>
+<text class="n" x="40" y="72">Sun and Thrírlitir A, B and C, from Encyclopedia/Stars.md. Disk radii are to scale. Separations are not.</text>
+<text class="h" x="40" y="112">Radius and blackbody colour</text>
+<circle cx="200" cy="280" r="105.3" fill="#fff6f8"/>
+<text class="s" x="200" y="421.3" text-anchor="middle">Thrírlitir A</text>
+<text class="n" x="200" y="443.3" text-anchor="middle">F8 V · 1.35 R☉</text>
+<text class="n" x="200" y="463.3" text-anchor="middle">6,250 K · ~5 Gyr</text>
+<circle cx="520" cy="280" r="78.0" fill="#fff1ea"/>
+<text class="s" x="520" y="421.3" text-anchor="middle">Sun</text>
+<text class="n" x="520" y="443.3" text-anchor="middle">G2 V · 1 R☉</text>
+<text class="n" x="520" y="463.3" text-anchor="middle">5,772 K · ~10 Gyr</text>
+<circle cx="840" cy="280" r="68.6" fill="#ffecdc"/>
+<text class="s" x="840" y="421.3" text-anchor="middle">Thrírlitir B</text>
+<text class="n" x="840" y="443.3" text-anchor="middle">G8 V · 0.88 R☉</text>
+<text class="n" x="840" y="463.3" text-anchor="middle">5,350 K · ~15 Gyr</text>
+<circle cx="1160" cy="280" r="36.2" fill="#ffcf9c"/>
+<text class="s" x="1160" y="421.3" text-anchor="middle">Thrírlitir C</text>
+<text class="n" x="1160" y="443.3" text-anchor="middle">M1 V · 0.464 R☉</text>
+<text class="n" x="1160" y="463.3" text-anchor="middle">3,800 K · ~100 Gyr</text>
+<text class="h" x="40" y="560">Luminosity, linear scale</text>
+<text class="n" x="40" y="584">Bar length follows L/L☉. Thrírlitir C is 0.0405 L☉, about 62 times fainter than A.</text>
+<text class="s" x="40" y="646">Thrírlitir A</text>
+<rect x="280" y="630" width="900.0" height="22" fill="#fff6f8"/>
+<text class="n" x="1192.0" y="646">2.505 L☉</text>
+<text class="s" x="40" y="698">Sun</text>
+<rect x="280" y="682" width="359.3" height="22" fill="#fff1ea"/>
+<text class="n" x="651.3" y="698">1 L☉</text>
+<text class="s" x="40" y="750">Thrírlitir B</text>
+<rect x="280" y="734" width="203.4" height="22" fill="#ffecdc"/>
+<text class="n" x="495.4" y="750">0.566 L☉</text>
+<text class="s" x="40" y="802">Thrírlitir C</text>
+<rect x="280" y="786" width="14.6" height="22" fill="#ffcf9c"/>
+<text class="n" x="306.6" y="802">0.0405 L☉</text>
+<text class="n" x="40" y="900">Colours are peak-normalised blackbody sRGB with no white balance, so the hotter stars read nearly white. Lifetimes are the crude estimates on the Stars page.</text>
+<text class="n" x="40" y="924">A is only modestly larger than the Sun. Most of the range is in luminosity, not radius.</text>
+</svg>

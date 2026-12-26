@@ -7,9 +7,14 @@ tags:
   - "encyclopedia"
   - "physics"
 status: "draft"
+cover: "Hertzsprung_Russell_ESO.png"
 ---
 
 # Stars
+
+![[images/Hertzsprung_Russell_ESO.png]]
+
+*Hertzsprung–Russell diagram: stellar luminosity against surface temperature. The Sun and Thrírlitir’s stars are main-sequence stars. Credit: [ESO](https://www.eso.org/public/images/eso0728c/). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
 ## Summary
 
@@ -47,5 +52,6 @@ A close binary acts as one source of luminosity L₁ + L₂ for distant planets,
 ## References
 
 - [NASA Sun Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html): the Sun's mass, radius, luminosity and effective temperature.
+- [ESO, Hertzsprung–Russell Diagram](https://www.eso.org/public/images/eso0728c/): the chart on this page. Credit ESO, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Kasting, Whitmire & Reynolds 1993, *Icarus* 101, 108, habitable zones around main-sequence stars (cited from memory; not yet checked against the source).
 - The mass–luminosity relation, blackbody laws and main-sequence lifetime scaling are standard textbook results; the M/L lifetimes quoted are order-of-magnitude estimates.
