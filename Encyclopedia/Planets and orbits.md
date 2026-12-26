@@ -8,9 +8,14 @@ tags:
   - "encyclopedia"
   - "physics"
 status: "draft"
+cover: "Orbit_stability_diagram.svg"
 ---
 
 # Planets and orbits
+
+![[images/Orbit_stability_diagram.svg]]
+
+*Where orbits are stable: moon zones around Mot, and planet zones around one or both stars of a pair in the Thrírlitir System*
 
 ## Summary
 

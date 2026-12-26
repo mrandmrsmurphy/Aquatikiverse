@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1240" width="1440" height="1240" version="1.1">
+<title>Where orbits are stable</title>
+<desc>Three panels. Top: zones around the ice giant Mot on a logarithmic distance scale, from the Roche limit through the stable moon zone to the Hill radius. Bottom left: stable zones around Thrírlitir A and around the B+C pair, 7 AU apart. Bottom right: the B+C pair enlarged, with small stable zones around each star, an unstable region, and stable circumbinary orbits holding Valen and Aphrod.</desc>
+<rect width="1440" height="1240" fill="#000"/>
+<style>text{font-family:Helvetica,Arial,sans-serif;fill:#fff} .s{font-size:16px} .t{font-size:24px;font-weight:700} .h{font-size:17px;font-weight:700} .n{font-size:14px;fill:#ccc}</style>
+<text class="t" x="40.0" y="46.0" text-anchor="start">Where orbits are stable</text>
+<text class="n" x="40.0" y="72.0" text-anchor="start">Worked examples from the Thrírlitir System.</text>
+<rect x="400" y="60" width="14" height="14" fill="#1f5a3a"/>
+<text class="n" x="420.0" y="72.0" text-anchor="start">stable</text>
+<rect x="490" y="60" width="14" height="14" fill="#4a1a1e"/>
+<text class="n" x="510.0" y="72.0" text-anchor="start">unstable</text>
+<rect x="595" y="60" width="14" height="14" fill="#7a5a18"/>
+<text class="n" x="615.0" y="72.0" text-anchor="start">stable for retrograde moons only</text>
+<text class="h" x="40.0" y="122.0" text-anchor="start">Around a planet: Mot (log scale)</text>
+<rect x="90.0" y="206" width="86.6" height="56" fill="#4a1a1e"/>
+<rect x="176.6" y="206" width="975.8" height="56" fill="#1f5a3a"/>
+<rect x="1152.4" y="206" width="41.2" height="56" fill="#7a5a18"/>
+<rect x="1193.6" y="206" width="43.7" height="56" fill="#4a1a1e"/>
+<rect x="1237.3" y="206" width="112.7" height="56" fill="#222"/>
+<path d="M 90 206 A 34 28.0 0 0 0 90 262 Z" fill="#6f8fa8"/>
+<text class="n" x="84.0" y="282.0" text-anchor="end">Mot</text>
+<text class="n" x="133.3" y="239.0" text-anchor="middle" style="fill:#ff9a9a">rings</text>
+<text class="s" x="790.0" y="239.0" text-anchor="middle" style="fill:#7fdca4">moons survive, in either direction</text>
+<text class="n" x="1293.6" y="239.0" text-anchor="middle">orbits the stars</text>
+<circle cx="437.4" cy="234.0" r="6.0" fill="#fff" stroke="none" stroke-width="1.5"/>
+<line x1="176.6" y1="198.0" x2="176.6" y2="206.0" stroke="#ccc" stroke-width="1.2"/>
+<line x1="437.4" y1="198.0" x2="437.4" y2="206.0" stroke="#ccc" stroke-width="1.2"/>
+<line x1="1152.4" y1="198.0" x2="1152.4" y2="206.0" stroke="#ccc" stroke-width="1.2"/>
+<line x1="1237.3" y1="198.0" x2="1237.3" y2="206.0" stroke="#ccc" stroke-width="1.2"/>
+<line x1="1193.6" y1="158.0" x2="1193.6" y2="206.0" stroke="#ccc" stroke-width="1.2"/>
+<text class="s" x="176.6" y="174.0" text-anchor="middle">Roche limit</text>
+<text class="n" x="176.6" y="192.0" text-anchor="middle">68,900 km (2.0 R)</text>
+<text class="s" x="437.4" y="174.0" text-anchor="middle">Mot I</text>
+<text class="n" x="437.4" y="192.0" text-anchor="middle">580,000 km (17 R)</text>
+<text class="s" x="1158.4" y="174.0" text-anchor="end">½ Hill radius</text>
+<text class="n" x="1158.4" y="192.0" text-anchor="end">1.33 AU</text>
+<text class="s" x="1193.6" y="134.0" text-anchor="middle">0.7 Hill radius</text>
+<text class="n" x="1193.6" y="152.0" text-anchor="middle">1.86 AU</text>
+<text class="s" x="1231.3" y="174.0" text-anchor="start">Hill radius</text>
+<text class="n" x="1231.3" y="192.0" text-anchor="start">2.66 AU</text>
+<line x1="222.1" y1="262.0" x2="222.1" y2="269.0" stroke="#888" stroke-width="1.2"/>
+<text class="n" x="222.1" y="286.0" text-anchor="middle">10⁵</text>
+<line x1="504.1" y1="262.0" x2="504.1" y2="269.0" stroke="#888" stroke-width="1.2"/>
+<text class="n" x="504.1" y="286.0" text-anchor="middle">10⁶</text>
+<line x1="786.1" y1="262.0" x2="786.1" y2="269.0" stroke="#888" stroke-width="1.2"/>
+<text class="n" x="786.1" y="286.0" text-anchor="middle">10⁷</text>
+<line x1="1068.0" y1="262.0" x2="1068.0" y2="269.0" stroke="#888" stroke-width="1.2"/>
+<text class="n" x="1068.0" y="286.0" text-anchor="middle">10⁸</text>
+<line x1="1350.0" y1="262.0" x2="1350.0" y2="269.0" stroke="#888" stroke-width="1.2"/>
+<text class="n" x="1350.0" y="286.0" text-anchor="middle">10⁹ km</text>
+<text class="h" x="40.0" y="350.0" text-anchor="start">Around one star of a wide pair (S-type)</text>
+<text class="n" x="40.0" y="373.0" text-anchor="start">A and the B+C pair, 7 AU apart, to scale</text>
+<rect x="40" y="440" width="640" height="320" rx="14" fill="#4a1a1e"/>
+<circle cx="165.0" cy="600.0" r="106.2" fill="#1f5a3a" stroke="none" stroke-width="1.5"/>
+<circle cx="557.0" cy="600.0" r="103.4" fill="#1f5a3a" stroke="none" stroke-width="1.5"/>
+<circle cx="165.0" cy="600.0" r="88.5" fill="none" stroke="#9fd0ff" stroke-width="1.5"/>
+<circle cx="165.0" cy="511.5" r="5.0" fill="#9fd0ff" stroke="none" stroke-width="1.5"/>
+<circle cx="165.0" cy="600.0" r="6.0" fill="#fff6f8" stroke="none" stroke-width="1.5"/>
+<text class="s" x="165.0" y="628.0" text-anchor="middle">A</text>
+<text class="n" x="165.0" y="553.5" text-anchor="middle" style="fill:#9fd0ff">Aialon 1.58 AU</text>
+<text class="n" x="165.0" y="728.2" text-anchor="middle">limit 1.896 AU</text>
+<circle cx="557.0" cy="600.0" r="8.4" fill="#ffecdc" stroke="none" stroke-width="1.5"/>
+<text class="s" x="557.0" y="630.0" text-anchor="middle">B+C</text>
+<text class="n" x="557.0" y="725.4" text-anchor="middle">limit 1.846 AU</text>
+<text class="n" x="361.0" y="596.0" text-anchor="middle" style="fill:#ff9a9a">planets here</text>
+<text class="n" x="361.0" y="616.0" text-anchor="middle" style="fill:#ff9a9a">are lost</text>
+<text class="n" x="40.0" y="784.0" text-anchor="start">Beyond about 17 AU, orbits circle all three stars. Mot does, at 117 AU.</text>
+<text class="h" x="770.0" y="350.0" text-anchor="start">Around both stars of a close pair (P-type)</text>
+<text class="n" x="770.0" y="373.0" text-anchor="start">The B+C pair enlarged, 0.3 AU apart, to scale</text>
+<circle cx="557.0" cy="600.0" r="62.7" fill="none" stroke="#ccc" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="565.0" y1="537.3" x2="990.0" y2="439.0" stroke="#777" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="565.0" y1="662.7" x2="880.0" y2="1022.0" stroke="#777" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="1090.0" cy="760.0" r="336.0" fill="#1f5a3a" stroke="none" stroke-width="1.5"/>
+<circle cx="1090.0" cy="760.0" r="219.1" fill="#4a1a1e" stroke="none" stroke-width="1.5"/>
+<circle cx="1090.0" cy="760.0" r="226.8" fill="none" stroke="#ff9a9a" stroke-width="1.5" stroke-dasharray="5 5"/>
+<circle cx="1090.0" cy="760.0" r="240.0" fill="none" stroke="#9fd0ff" stroke-width="2"/>
+<circle cx="1090.0" cy="760.0" r="300.0" fill="none" stroke="#c8b8ff" stroke-width="2"/>
+<circle cx="1090.0" cy="520.0" r="6.0" fill="#9fd0ff" stroke="none" stroke-width="1.5"/>
+<circle cx="1090.0" cy="1060.0" r="6.0" fill="#c8b8ff" stroke="none" stroke-width="1.5"/>
+<text class="s" x="1090.0" y="502.0" text-anchor="middle" style="fill:#9fd0ff">Valen 0.80 AU</text>
+<text class="s" x="1090.0" y="1042.0" text-anchor="middle" style="fill:#c8b8ff">Aphrod 1.00 AU</text>
+<text class="n" x="1090.0" y="576.0" text-anchor="middle">P-type limit 0.730 AU</text>
+<text class="n" x="1090.0" y="598.0" text-anchor="middle" style="fill:#ff9a9a">dashed: 4:1 resonance 0.76 AU</text>
+<text class="s" x="1090.0" y="668.0" text-anchor="middle" style="fill:#ff9a9a">unstable</text>
+<circle cx="1061.2" cy="760.0" r="30.4" fill="#1f5a3a" stroke="none" stroke-width="1.5"/>
+<circle cx="1061.2" cy="760.0" r="15.0" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<circle cx="1071.7" cy="749.5" r="3.0" fill="#fff" stroke="none" stroke-width="1.5"/>
+<circle cx="1061.2" cy="760.0" r="5.0" fill="#ffecdc" stroke="none" stroke-width="1.5"/>
+<circle cx="1151.2" cy="760.0" r="18.3" fill="#1f5a3a" stroke="none" stroke-width="1.5"/>
+<circle cx="1151.2" cy="760.0" r="15.0" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<circle cx="1161.7" cy="749.5" r="3.0" fill="#fff" stroke="none" stroke-width="1.5"/>
+<circle cx="1151.2" cy="760.0" r="5.0" fill="#ffcf9c" stroke="none" stroke-width="1.5"/>
+<text class="n" x="1029.2" y="814.0" text-anchor="middle">B: limit 0.101 AU</text>
+<text class="n" x="1029.2" y="833.0" text-anchor="middle">Barzél at 0.05 AU</text>
+<text class="n" x="1175.2" y="814.0" text-anchor="middle">C: limit 0.061 AU</text>
+<text class="n" x="1175.2" y="833.0" text-anchor="middle">Pekhám at 0.05 AU</text>
+<text class="h" x="40.0" y="850.0" text-anchor="start">How close to the edge?</text>
+<text class="n" x="40.0" y="880.0" text-anchor="start">World</text>
+<text class="n" x="140.0" y="880.0" text-anchor="start">Orbits</text>
+<text class="n" x="270.0" y="880.0" text-anchor="start">Distance</text>
+<text class="n" x="380.0" y="880.0" text-anchor="start">Must stay</text>
+<text class="n" x="540.0" y="880.0" text-anchor="start">Margin</text>
+<line x1="40.0" y1="890.0" x2="680.0" y2="890.0" stroke="#555" stroke-width="1.2"/>
+<text class="s" x="40.0" y="914.0" text-anchor="start">Barzél</text>
+<text class="n" x="140.0" y="914.0" text-anchor="start">B</text>
+<text class="n" x="270.0" y="914.0" text-anchor="start">0.05 AU</text>
+<text class="n" x="380.0" y="914.0" text-anchor="start">inside 0.101 AU</text>
+<text class="n" x="540.0" y="914.0" text-anchor="start">50% of the limit</text>
+<text class="s" x="40.0" y="941.0" text-anchor="start">Pekhám</text>
+<text class="n" x="140.0" y="941.0" text-anchor="start">C</text>
+<text class="n" x="270.0" y="941.0" text-anchor="start">0.05 AU</text>
+<text class="n" x="380.0" y="941.0" text-anchor="start">inside 0.061 AU</text>
+<text class="n" x="540.0" y="941.0" text-anchor="start">82% of the limit</text>
+<text class="s" x="40.0" y="968.0" text-anchor="start">Aialon</text>
+<text class="n" x="140.0" y="968.0" text-anchor="start">A</text>
+<text class="n" x="270.0" y="968.0" text-anchor="start">1.58 AU</text>
+<text class="n" x="380.0" y="968.0" text-anchor="start">inside 1.896 AU</text>
+<text class="n" x="540.0" y="968.0" text-anchor="start">83% of the limit</text>
+<text class="s" x="40.0" y="995.0" text-anchor="start">Valen</text>
+<text class="n" x="140.0" y="995.0" text-anchor="start">B+C</text>
+<text class="n" x="270.0" y="995.0" text-anchor="start">0.80 AU</text>
+<text class="n" x="380.0" y="995.0" text-anchor="start">outside 0.730 AU</text>
+<text class="n" x="540.0" y="995.0" text-anchor="start">1.10 times the limit</text>
+<text class="s" x="40.0" y="1022.0" text-anchor="start">Aphrod</text>
+<text class="n" x="140.0" y="1022.0" text-anchor="start">B+C</text>
+<text class="n" x="270.0" y="1022.0" text-anchor="start">1.00 AU</text>
+<text class="n" x="380.0" y="1022.0" text-anchor="start">outside 0.730 AU</text>
+<text class="n" x="540.0" y="1022.0" text-anchor="start">1.37 times the limit</text>
+<text class="n" x="40.0" y="1066.0" text-anchor="start">Passing the limit is not enough: the 4:1 resonance lies just</text>
+<text class="n" x="40.0" y="1086.0" text-anchor="start">outside it and still destabilizes planets. Valen orbits beyond both.</text>
+<text class="n" x="40.0" y="1156.0" text-anchor="start">Binary limits: Holman &amp; Wiegert 1999 fits, for nearly circular orbits in the plane of the pair. Hill fractions are rules of thumb. The Roche limit is for a fluid moon of 1.9 g/cm³, like Mot I.</text>
+<text class="n" x="40.0" y="1178.0" text-anchor="start">Distances in the lower panels are to scale; star and planet dots are not. Green means allowed by these limits, not proven stable for billions of years.</text>
+</svg>
