@@ -14,3 +14,5 @@ The user said (2026-12-25): "Let's just go in order, one at a time. I'd definite
 **Biosphere prompts (2026-12-25):** the user rejected an Aphrod scene that looked like jellyfish glued onto the existing planet cover. A biosphere prompt must ask for a new composition, not an edit of the existing world image, and must describe the organisms from the page (shape, size, material) while forbidding familiar Earth animals. Do not attach the existing cover as a reference image.
 
 **Formoquen renders (2026-12-25):** after approving the first Formoquen study, the user asked that future Formoquen renders have no head. See [[feedback-formoquen-renders]].
+
+**Skemer images (2026-12-25):** after the Solar System image pass, return to Skemer and replace the old images, keeping only the planet-and-moon picture. See [[feedback-skemer-images]].

@@ -26,9 +26,14 @@ area_km2: 460333000
 volume_km3: 928715000000
 circumference_km: 38028.7
 status: "complete"
+cover: "Venus_cloud_deck.jpg"
 ---
 
 # Venus
+
+![[images/Venus_cloud_deck.jpg]]
+
+*Venus veiled by its reflective sulfuric cloud deck, with no surface visible*
 
 Venus is Earth's near twin in size and mass, but it has a crushing carbon-dioxide atmosphere, a surface hot enough to melt lead, and a slow backward rotation. It shows what a runaway greenhouse does to a rocky planet.
 

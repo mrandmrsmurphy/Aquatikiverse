@@ -26,9 +26,14 @@ area_km2: 144360000
 volume_km3: 163097000000
 circumference_km: 21296.1
 status: "complete"
+cover: "Mars_desert.jpg"
 ---
 
 # Mars
+
+![[images/Mars_desert.jpg]]
+
+*Mars as a cold red desert world, with a polar cap, a large volcano and a long canyon*
 
 Mars is a small, cold, dry desert world with a thin carbon-dioxide atmosphere, polar ice caps and the largest volcano and canyon in the Solar System. It once had liquid water on its surface.
 

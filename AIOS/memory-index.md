@@ -30,4 +30,5 @@ Read this first, every session, before touching vault content. Each line points 
 - [Repo license and metadata](memory/project_repo_license_and_metadata.md) — CC BY-NC-SA 4.0 for text and images; README, LICENSE.md, CITATION.cff, CONTRIBUTING added; GitHub description and topics set.
 - [Preview renders before embedding](memory/feedback_preview_renders_before_embedding.md) — Show each render and wait for approval before embedding; work through the needed-images list in order, one at a time; system and multi-star pages get diagrams, not artistic renders; biosphere prompts need a new composition, not an edit of the existing cover.
 - [Formoquen renders](memory/feedback_formoquen_renders.md) — Future Formoquen renders should be headless modular lattices; the approved first study still has an animal-like head.
+- [Skemer images](memory/feedback_skemer_images.md) — After the Solar System image pass, replace the old Skemer images; keep only `Skemer_and_moon_in_space.png`.
 - [Rendering capability](memory/project_rendering_capability.md) — No numpy/PIL/matplotlib here; star renders use a standard-library script (tested 2026-12-25 on Thrírlitir A).

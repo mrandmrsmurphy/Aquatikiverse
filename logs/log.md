@@ -206,3 +206,16 @@ Append-only. New entries go at the bottom. Never edit or delete a past entry —
 - The user supplied a generated Mercury scene (1024×576). Copied it to `images/Mercury_terminator_draft.jpg` for review. Not embedded pending approval.
 - The user approved the Mercury scene. Renamed it to `images/Mercury_terminator.jpg` and embedded it as the `cover` and top embed on `Sol System/Mercury.md`. Next: Venus.
 - Next: Venus, as an artistic scene of a cloud-veiled world. Image generation failed, so the user was given a prompt for the reflective sulfuric cloud deck with no visible surface. No draft image yet.
+- The user supplied a generated Venus scene. Copied it to `images/Venus_cloud_deck_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Venus scene. Renamed it to `images/Venus_cloud_deck.jpg` and embedded it as the `cover` and top embed on `Sol System/Venus.md`. Next: Earth.
+- Next: Earth, as an artistic scene of the ocean world with its Moon. Image generation failed, so the user was given a prompt. No draft image yet.
+- The user supplied a generated Earth and Moon scene (1024×576). Copied it to `images/Earth_and_Moon_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Earth scene. Renamed it to `images/Earth_and_Moon.jpg` and embedded it as the `cover` and top embed on `Sol System/Earth.md`. The caption notes the Moon is nearby in the frame. Next: Mars.
+- Next: Mars, as an artistic scene of the cold red desert world. Image generation failed, so the user was given a prompt for iron-oxide dust, a polar cap, a thin atmosphere, and the large volcano and canyon. No draft image yet.
+- The user supplied a generated Mars scene (1024×576). Copied it to `images/Mars_desert_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Mars scene. Renamed it to `images/Mars_desert.jpg` and embedded it as the `cover` and top embed on `Sol System/Mars.md`. Next: Jupiter.
+- Next: Jupiter, as an artistic scene of the banded gas giant. Image generation failed, so the user was given a prompt for ammonia-cloud bands and the Great Red Spot. Existing Ceraun and Melchior images were not used as references. No draft image yet.
+- The user supplied a generated Jupiter scene (1024×576). Copied it to `images/Jupiter_bands_draft.jpg` for review. Not embedded pending approval.
+- The user asked to return to Skemer's images after the Solar System pass. Keep `images/Skemer_and_moon_in_space.png`; replace the surface picture, biosphere map, and Skemer-mense couple. Saved as `AIOS/memory/feedback_skemer_images.md`. No Skemer pages changed.
+- The user approved the Jupiter scene. Renamed it to `images/Jupiter_bands.jpg` and embedded it as the `cover` and top embed on `Sol System/Jupiter.md`. Next: Saturn.
+- Next: Saturn, as an artistic scene of the pale ringed giant. Image generation failed, so the user was given a prompt for muted bands and a broad ice-ring system. Existing ringed-world images were not used as references. No draft image yet.

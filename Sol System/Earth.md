@@ -27,9 +27,14 @@ area_km2: 510064000
 volume_km3: 1083210000000
 circumference_km: 40030.2
 status: "complete"
+cover: "Earth_and_Moon.jpg"
 ---
 
 # Earth
+
+![[images/Earth_and_Moon.jpg]]
+
+*Earth with its oceans, clouds and continents, and the smaller Moon nearby in the frame*
 
 Earth is the third planet and the only known world with life. Its liquid-water oceans, nitrogen–oxygen atmosphere, large moon and active interior make it the reference against which every other planet in the vault is measured.
 

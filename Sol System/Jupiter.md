@@ -27,9 +27,14 @@ area_km2: 61415200000
 volume_km3: 1431160000000000.0
 circumference_km: 439251
 status: "complete"
+cover: "Jupiter_bands.jpg"
 ---
 
 # Jupiter
+
+![[images/Jupiter_bands.jpg]]
+
+*Jupiter’s banded ammonia clouds and the Great Red Spot*
 
 Jupiter is the largest planet, a giant ball of hydrogen and helium with more than twice the mass of all the other planets combined. It has a strong magnetic field, a system of 95 known moons (per the NASA fact sheet) and storms that last for centuries.
 
