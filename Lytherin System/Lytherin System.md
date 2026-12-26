@@ -32,12 +32,12 @@ The stars are visibly separated at many phases; a single-source approximation is
 
 | Body | Mass | Radius | Axis | Period | Stellar flux / Earth |
 | --- | --- | --- | --- | --- | --- |
-| [[Pele]] | 4 M⊕ | 1.5.8 R⊕ | 0.400 AU | 50.87 days | 68.75 |
+| [[Pele]] | 4 M⊕ | 1.4 R⊕ | 0.400 AU | 50.87 days | 68.75 |
 | Sunder | Fragment population | Major fragments ~500–1000 km across | 0.8–1.2 AU belt | Distributed | Variable |
 | [[Jaspis]] | 3 M⊕ | 1.5 R⊕ | 2.000 AU | 1.557 yr | 2.750 |
-| [[Freya]] | 300 M⊕ | 10 R⊕ | 3.015 AU | 2.8819 yr | 1.210 |
-| [[Frey]] | 320 M⊕ | 10 R⊕ | 4.205 AU | 4.7467 yr | 0.622 |
-| [[Jötunn]] | ~17 M⊕ | ~4.5.8 R⊕ | 7.400 AU | 11.081 yr | 0.201 |
+| [[Freya]] | 0.94 M♃ (300 M⊕) | 0.89 R♃ (10 R⊕) | 3.015 AU | 2.8819 yr | 1.210 |
+| [[Frey]] | 1.01 M♃ (320 M⊕) | 0.89 R♃ (10 R⊕) | 4.205 AU | 4.7467 yr | 0.622 |
+| [[Jötunn]] | ~17 M⊕ | ~4.4 R⊕ | 7.400 AU | 11.081 yr | 0.201 |
 | [[Zucchero]] | 3.2 M⊕ | 6.8 R⊕ optical; nominal 5.8 R⊕ at 1 bar | 9.800 AU | 16.888 yr | 0.115 |
 | Outer ice field | <0.1 M⊕ total | Minor bodies and 1–2 dwarf planets | ~12–50 AU | Distributed | Variable |
 
@@ -156,8 +156,8 @@ Beyond the orbit of Zucchero, the system's outermost intact gas-rich planet, lie
 | --- | --- | --- | --- | --- |
 | Pele | 0.400 | 50.87 days | 4 M⊕ / 1.4 R⊕ | 68.750 |
 | Jaspis | 2.000 | 1.557 yr | 3 M⊕ / 1.5 R⊕ | 2.750 |
-| Freya | 3.015 | 2.8819 yr (1052.6 days) | 300 M⊕ / 10 R⊕ | 1.210 |
-| Frey | 4.205 | 4.7467 yr (1733.7 days) | 320 M⊕ / 10 R⊕ | 0.622 |
+| Freya | 3.015 | 2.8819 yr (1052.6 days) | 0.94 M♃ (300 M⊕) / 0.89 R♃ (10 R⊕) | 1.210 |
+| Frey | 4.205 | 4.7467 yr (1733.7 days) | 1.01 M♃ (320 M⊕) / 0.89 R♃ (10 R⊕) | 0.622 |
 | Jötunn | 7.400 | 11.081 yr | ~17 M⊕ / ~4.4 R⊕ | 0.201 |
 | Zucchero | 9.800 | 16.888 yr | 3.2 M⊕ / 6.8 R⊕ optical | 0.115 |
 

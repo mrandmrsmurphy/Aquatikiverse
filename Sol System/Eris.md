@@ -49,7 +49,7 @@ Eris is the most massive known dwarf planet. Its discovery in 2005 showed that P
 | Sidereal rotation | 1.079 d |
 | Known moons | 1 |
 | Mass | 0.00278 M⊕ (1.66×10²² kg) |
-| Mean radius | 1200 km (0.188 R⊕) |
+| Mean radius | 0.188 R⊕ (1200 km) |
 | Bulk density | 2.293 g/cm³ |
 | Surface gravity | 0.77 m/s² |
 | Escape velocity | 1.36 km/s |

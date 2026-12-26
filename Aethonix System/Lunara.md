@@ -56,7 +56,7 @@ cover: "Warmer_Lunara.png"
 | eccentricity | 0.1 |
 | period | 9.175 Earth days (finite-mass two-body reference) |
 | inclination | 1.5° |
-| mean radius | 3,200 km |
+| mean radius | 0.50 R⊕ (3,200 km) |
 | surface area | ~1.29 × 10⁸ km² |
 | volume | ~1.37 × 10¹¹ km³ |
 | density | ~3.74 g/cm³ |

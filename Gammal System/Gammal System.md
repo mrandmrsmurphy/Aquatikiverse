@@ -7,17 +7,10 @@ tags:
   - "star-systems"
   - "systems/gammal"
 star: "[[Gammal]], approximately K2V"
-mass_earth: 273023
-radius_earth: 86.2664
+system_mass_sun: 0.82
 luminosity_sun: 0.34
 distance_ly: 9800
 temperature_mean_k: 4960
-density_gcc: 2.34475
-gravity_ms2: 360.28
-escape_kms: 629.303
-area_km2: 3795840000000
-volume_km3: 6.95403e+17
-circumference_km: 3453260
 cover: "Gammal_system_diagram.png"
 ---
 

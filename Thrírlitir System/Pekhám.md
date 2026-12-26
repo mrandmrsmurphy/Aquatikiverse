@@ -45,7 +45,7 @@ cover: "Pekhám_carbon_dwarf.jpg"
 | Period | 6.46 days |
 | Eccentricity | oscillates ~0.05–0.12 (osculating), forced by Thrírlitir B every 53.7 days |
 | Mass | ~0.008 M⊕ (4.8×10²² kg, 0.65 lunar masses) |
-| Mean radius | ~1,760 km |
+| Mean radius | ~0.28 R⊕ (1,760 km) |
 | Density | ~2.1 g/cm³ |
 | Surface gravity | ~1.03 m/s² |
 | Escape velocity | ~1.9 km/s |

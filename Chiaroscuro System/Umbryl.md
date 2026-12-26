@@ -1,5 +1,5 @@
 ---
-type: "planet"
+type: "brown-dwarf"
 aliases:
   - "Chiaroscuro e"
 tags:
@@ -9,8 +9,8 @@ tags:
   - "systems/chiaroscuro"
 system: "[[Chiaroscuro System]]"
 star: "[[Chiaroscuro]]"
-mass_earth: 6451.9
-radius_earth: 11.7825
+mass_sun: 0.0193779
+radius_sun: 0.107901
 semimajor_au: 5.9
 orbital_speed_kms: 18.3
 eccentricity: 0.02
@@ -41,11 +41,11 @@ cover: "Umbryl_during_an_event.png"
 | Eccentricity | ≈0.02 at the reference epoch |
 | Period | ≈9.62 years (≈3,514 days), two-body reference including Umbryl’s mass |
 | Inclination | Near the planetary reference plane |
-| Mean radius | 1.05 R♃ |
+| Mean radius | 1.05 R♃ (11.8 R⊕) |
 | Surface area | 7.08×10¹⁶ m² |
 | Volume | 1.77×10²⁴ m³ |
 | Density | 2.2×10⁴ kg/m³ |
-| Mass | 20.3 M♃ |
+| Mass | 20.3 M♃ (6,452 M⊕) |
 | Surface gravity | 460 m/s² |
 | Escape velocity | 260 km/s |
 | Albedo | <0.01 |

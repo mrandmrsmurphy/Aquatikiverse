@@ -39,8 +39,8 @@ cover: "Dead_Earth.png"
 | Discovery and settlement | In-setting exploration; colonized through the Mohan Initiative |
 | Semimajor axis | 0.94 AU |
 | Period | ~387 days |
-| Mass | 1.1 M🜨 |
-| Radius | 1.12 R🜨 |
+| Mass | 1.1 M⊕ |
+| Radius | 1.12 R⊕ |
 | Surface gravity | ~0.88 g |
 | Mean temperature | ~295 K (22 °C), managed terraforming target and current reference state |
 | Atmosphere composition | N₂, O₂, Ar, variable H₂O, CO₂, noble gases, and managed industrial greenhouse gases |
@@ -57,7 +57,7 @@ In its natural state Prithvi was entirely abiotic: a nitrogen–oxygen world wit
 
 ## Physical and orbital characteristics
 
-Prithvi has a mass of about 1.1 M🜨 and a radius of roughly 1.12 R🜨, giving a surface gravity close to 0.9 g. It orbits BD−08°2823 on a nearly circular orbit with a period of approximately 387 Earth days. At 0.94 AU from a subsolar K-dwarf, Prithvi receives significantly less stellar flux than Earth does from the Sun, but maintains Earthlike mean surface temperatures (~295 K) through an actively maintained engineered greenhouse. This approximately 295 K present reference state is a terraforming achievement; the pre-intervention planet was substantially colder, with seasonal or localized liquid water. It was not a naturally warm Earth analogue.
+Prithvi has a mass of about 1.1 M⊕ and a radius of roughly 1.12 R⊕, giving a surface gravity close to 0.9 g. It orbits BD−08°2823 on a nearly circular orbit with a period of approximately 387 Earth days. At 0.94 AU from a subsolar K-dwarf, Prithvi receives significantly less stellar flux than Earth does from the Sun, but maintains Earthlike mean surface temperatures (~295 K) through an actively maintained engineered greenhouse. This approximately 295 K present reference state is a terraforming achievement; the pre-intervention planet was substantially colder, with seasonal or localized liquid water. It was not a naturally warm Earth analogue.
 
 The planet’s axial tilt is about 21°, slightly less than Earth’s. Seasonal illumination varies with the tilt, while limited ocean buffering permits substantial regional temperature swings. Terraforming management moderates selected climates. A single substantial moon, **Saathi**, orbits at roughly 4.2×10⁵ km and has a mass ~1.2% that of Prithvi. Saathi contributes to axial precession and may reduce obliquity excursions; the long-term spin–orbit behavior remains a dynamical modeling question.
 
@@ -168,6 +168,6 @@ The supplied article contained an empty references list.
 
 ## Model status and remaining work
 
-The planet remains naturally abiotic before intervention and biologically seeded at the current epoch. Approximately 295 K is a setting target maintained by substantial engineered forcing, not a demonstrated outcome of the listed atmosphere. At 0.94 AU, the working stellar flux is about 0.255 F🜨. The climate needs a full spectral model, industrial supply/removal rates, and a chronology for the cold natural state, warming, and settlement. No fluorocarbon concentrations are prescribed before that calculation.
+The planet remains naturally abiotic before intervention and biologically seeded at the current epoch. Approximately 295 K is a setting target maintained by substantial engineered forcing, not a demonstrated outcome of the listed atmosphere. At 0.94 AU, the working stellar flux is about 0.255 F⊕. The climate needs a full spectral model, industrial supply/removal rates, and a chronology for the cold natural state, warming, and settlement. No fluorocarbon concentrations are prescribed before that calculation.
 
 Saathi needs a radius, orbital eccentricity and plane, and tidal parameters. Prithvi’s rotation period and tether design are also unspecified; check synchronous altitude, strength, and satellite clearance before specifying the functioning equatorial elevator’s engineering. The 65% land and 35% water values are current reference coverage, with seasonal changes and substantial ice storage. Original HARPS discovery fields have been corrected to avoid falsely attributing a real detection to the fictional planet. The source references list was empty.

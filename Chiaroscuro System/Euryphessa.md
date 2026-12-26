@@ -43,11 +43,11 @@ cover: "Euryphessa.png"
 | Eccentricity | ≈0.03 at the reference epoch |
 | Period | ≈89.4 years, nominal Keplerian reference |
 | Inclination | 1º |
-| Reference radius | 1.2 R♃ (≈85,800 km using Jupiter’s equatorial reference radius) |
+| Reference radius | 1.2 R♃ (13.5 R⊕, ≈85,800 km using Jupiter’s equatorial reference radius) |
 | Surface area | ≈9.25 × 10¹⁶ m² |
 | Volume | ≈2.64 × 10²⁴ m³ |
 | Density | ≈1.36 g/cm³ |
-| Mass | 1.9 M♃ |
+| Mass | 1.9 M♃ (604 M⊕) |
 | Surface gravity | ≈32.7 m/s² |
 | Escape velocity | ≈74.9 km/s |
 | Albedo | Visible geometric ≈0.9. Working Bond ≈0.66, with a non-Lambertian phase function. |

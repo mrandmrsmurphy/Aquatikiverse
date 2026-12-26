@@ -38,8 +38,8 @@ cover: "Tom_and_Jerry_in_space.png"
 | --- | --- |
 | System | [[Tom and Jerry and Nibbles]] |
 | Spectral type | Warm super-Jovian gas giant (*"wam Jupiter"*) |
-| Mean radius | ~1.1 R♃ |
-| Mass | ~12 M♃ |
+| Mean radius | ~1.1 R♃ (12.3 R⊕) |
+| Mass | ~12 M♃ (~3,800 M⊕) |
 | Orbit period | ~57.75 days / 1,386 hours (around Tom; Newtonian reference) |
 | Semimajor | ~50 AU from Tom |
 | Rotation | ~8 hours, retained rapid spin; not synchronous with Tom |

@@ -38,12 +38,12 @@ cover: "Dark_Twin.png"
 | Semimajor axis | 18.0 AU |
 | Eccentricity | ~0.01 |
 | Orbital period | ~32,425 days (~88.8 years) |
-| Mean radius | ~2.2 R🜨 |
-| Mass | ~6 M🜨 |
+| Mean radius | ~2.2 R⊕ |
+| Mass | ~6 M⊕ |
 | Surface gravity | ~1.2 g (est.) |
 | Temperature | ~40–45 K cold surface reference; local and deep temperatures vary |
 
-**Juṛvā** is the **dark twin** of the [[BD−08°2823 System]]—a cryogenic super-Earth or transition mini-Neptune orbiting at 18 AU. With a mass of ~6 M🜨 and a radius of ~2.2 R🜨, it is believed to be the long-exposed core of a once more volatile-rich world. Its exposed-core interpretation is a hypothesis: an early collision or migration through a more strongly irradiated region could have removed gas, or it may have accreted little gas initially. Its present distant orbit does not establish efficient photostripping. What remains is a chemically oxidized, frozen shell sealed beneath deep cold.
+**Juṛvā** is the **dark twin** of the [[BD−08°2823 System]]—a cryogenic super-Earth or transition mini-Neptune orbiting at 18 AU. With a mass of ~6 M⊕ and a radius of ~2.2 R⊕, it is believed to be the long-exposed core of a once more volatile-rich world. Its exposed-core interpretation is a hypothesis: an early collision or migration through a more strongly irradiated region could have removed gas, or it may have accreted little gas initially. Its present distant orbit does not establish efficient photostripping. What remains is a chemically oxidized, frozen shell sealed beneath deep cold.
 
 Today, Juṛvā’s observable surface is exceptionally quiet and its chemistry is kinetically inhibited by cold. It preserves, in near-perfect stasis, the oxidant-rich strata produced during the violent youth of the BD−08°2823 system—making it the outermost expression of the system’s radial redox gradient.
 
@@ -89,6 +89,6 @@ Juṛvā is not simply cold—it is chemically preserved, a planetary fossil sus
 
 ## Model status and remaining work
 
-Juṛvā is a 6 M🜨 super-Earth or volatile-rich transition body, not classified as a dwarf planet by its small apparent brightness. The adopted mass and radius imply 1.24 g, 3.11 g/cm³, and 18.5 km/s escape speed. The supplied filename Dark Twin.png resolves to images/Dark_Twin.png; its source description was “Faintly glowing cryogenic planet in darkness with oxidant fissures,” and its false-color caption does not imply visible thermal incandescence.
+Juṛvā is a 6 M⊕ super-Earth or volatile-rich transition body, not classified as a dwarf planet by its small apparent brightness. The adopted mass and radius imply 1.24 g, 3.11 g/cm³, and 18.5 km/s escape speed. The supplied filename Dark Twin.png resolves to images/Dark_Twin.png; its source description was “Faintly glowing cryogenic planet in darkness with oxidant fissures,” and its false-color caption does not imply visible thermal incandescence.
 
 A cold surface reference of 40–45 K is consistent with low absorbed stellar input; 50–60 K can describe selected warm regions or layers if supported by an energy model. No measured albedo or solved interior model is adopted. Quantify cooling, volatile retention and vapor pressures, coatings, and the competing envelope-history hypotheses. The visually static archive does not require zero heat or complete chemical equilibrium.

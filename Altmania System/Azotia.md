@@ -44,13 +44,13 @@ cover: "Azotia.png"
 | Eccentricity | 0.10 |
 | Period | 267 days |
 | Inclination | 1° |
-| Mean radius | 1.30 R🜨 |
-| Mass | 2.0 M🜨 |
+| Mean radius | 1.30 R⊕ |
+| Mass | 2.0 M⊕ |
 | Density | 5.0 g/cm³ |
-| Surface grav | 1.18 g🜨 |
+| Surface grav | 1.18 g⊕ |
 | Escape velocity | 14.0 km/s |
 | Sidereal day | 26 hours |
-| Stellar flux | 0.39 F🜨 (0.32–0.48 F🜨 over orbit) |
+| Stellar flux | 0.39 F⊕ (0.32–0.48 F⊕ over orbit) |
 | Single temperature | 260 K (approximately −13 °C) |
 | Surface pressure | 3 atm |
 | Atmosphere composition | 57.5% NH₃, 39% N₂, 2.5% CH₄; minor H₂, trace vapor/CO₂/H₂S; see normalized reference |
@@ -67,17 +67,17 @@ Azotia orbits Altmania B at a semi-major axis of 0.72 AU with an orbital eccentr
 * Periastron distance ≈ 0.648 AU
 * Apastron distance ≈ 0.792 AU
 
-For a 0.70 M☉ star, Kepler’s Third Law gives an orbital period of about 0.73 Earth years, or roughly **267 Earth days**. Over one orbit, the incident stellar flux varies from about 0.48 F🜨 at periastron to 0.32 F🜨 at apastron, with a time-averaged value near 0.39 F🜨.
+For a 0.70 M☉ star, Kepler’s Third Law gives an orbital period of about 0.73 Earth years, or roughly **267 Earth days**. Over one orbit, the incident stellar flux varies from about 0.48 F⊕ at periastron to 0.32 F⊕ at apastron, with a time-averaged value near 0.39 F⊕.
 
 Azotia rotates once every 26 hours and is not tidally locked. The short day length and eccentric orbit together drive active weather patterns, with modest but noticeable seasonal shifts as the planet moves between periastron and apastron. The inclination is about 1° relative to the system reference plane; long-term stability additionally depends on planetary interactions, phases and stellar forcing.
 
 ### Mass, radius, and gravity
 Azotia has:
 
-* Mass: 2.0 M🜨
-* Mean radius: 1.30 R🜨
+* Mass: 2.0 M⊕
+* Mean radius: 1.30 R⊕
 * Mean density: ≈ 5.0 g/cm³
-* Surface gravity: ≈ 1.18 g🜨
+* Surface gravity: ≈ 1.18 g⊕
 
 The density implies a largely rocky composition with a substantial silicate mantle and metallic core, plus moderate volatile enrichment. At fixed temperature and molar mass the enhanced gravity reduces the atmospheric scale height; pressures depend on column mass and structure but remains survivable for robust terrestrial-grade life or human visitors with augmentation.
 

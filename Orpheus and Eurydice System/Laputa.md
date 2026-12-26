@@ -53,14 +53,14 @@ cover: "Laputa's_Floating_Crystal_Mountains.png"
 | Inclination | ~1.3° |
 | Satellite of | Orpheus (K0V) |
 | Q factor | 100 |
-| Mean radius | ~8,300 km |
+| Mean radius | ~1.30 R⊕ (8,300 km) |
 | Equatorial radius | ~8,350 km |
 | Polar radius | ~8,250 km |
 | Flattening | ~0.012 |
 | Circumference | ~52,200 km |
 | Surface area | ~867 million km² |
 | Volume | ~2.4 × 10¹² km³ |
-| Mass | ~1.8 Earth masses |
+| Mass | ~1.8 M⊕ |
 | Density | ~4.5 g/cm³ |
 | Surface grav | ~1.1 g |
 | Escape velocity | ~13.1 km/s |
@@ -140,7 +140,7 @@ Laputa is orbited by a rare binary moon system known as **The Harmonids**. This 
 
 **The Harmonids: Binary Moon Parameters**
 
-| Name | Radius | Mass (Earth = 1) | Composition | Orbital Features |
+| Name | Radius | Mass (M⊕) | Composition | Orbital Features |
 | --- | --- | --- | --- | --- |
 | Ferroa | ~2,500 km | 0.020 | Low-density porous/volatile-rich bulk with a small ferrocrystalline Nd–Fe–Gd core | Induced magnetic field; metallic crust |
 | Halitrax | ~2,200 km | 0.015 | Low-density porous/volatile-rich bulk with rare-earth silicate and salt crust | Electrostatic activity; selenite and borate crusts |

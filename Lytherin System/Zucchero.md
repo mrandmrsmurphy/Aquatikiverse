@@ -48,12 +48,12 @@ Image description: A pale cyan gas planet with faint banding and a soft hydrocar
 | Eccentricity | 0.08 |
 | Period | 16.888 years |
 | Inclination | 4° |
-| Optical/haze radius | 43,323 km (~6.8 R⊕) |
-| Nominal 1-bar radius | ~36,952 km (5.8 R⊕); structural reference, not independently fitted |
+| Optical/haze radius | 6.8 R⊕ (43,323 km) |
+| Nominal 1-bar radius | ~5.8 R⊕ (36,952 km); structural reference, not independently fitted |
 | Surface area | 2.36×10¹⁰ km² |
 | Volume | 3.41×10¹⁴ km³ |
 | Density convention | Apparent ~0.056 g/cm³ at optical radius; ~0.0904 g/cm³ using nominal 1-bar radius |
-| Mass | 1.91×10²⁵ kg |
+| Mass | 3.2 M⊕ (1.91×10²⁵ kg) |
 | Gravity | ~0.68 m/s² at optical radius; ~0.93 m/s² at nominal 1-bar radius |
 | Escape velocity | ~7.7 km/s at optical radius; ~8.3 km/s at nominal 1-bar radius |
 | Albedo | ~0.4 |

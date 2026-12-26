@@ -45,22 +45,22 @@ cover: "Rings_of_Earth_render.png"
 | Eccentricity | 0.06 |
 | Period | 132 days |
 | Inclination | 2° |
-| Satellites | Two moons (0.8 and 0.3 lunar masses) |
-| Mean radius | 1.054 R🜨 |
-| Mass | 1.05 M🜨 |
+| Satellites | Two moons (0.0098 and 0.0037 M⊕; 0.8 and 0.3 lunar masses) |
+| Mean radius | 1.054 R⊕ |
+| Mass | 1.05 M⊕ |
 | Density | 4.9 g/cm³ |
-| Surface grav | 0.95 g🜨 (≈9.3 m/s²) |
+| Surface grav | 0.95 g⊕ (≈9.3 m/s²) |
 | Escape velocity | ≈11.2 km/s |
 | Sidereal day | 25 hours |
 | Axial tilt | 24° |
-| Stellar flux | ≈0.99 F🜨 |
+| Stellar flux | ≈0.99 F⊕ |
 | Single temperature | 288 K (≈15 °C) |
 | Surface pressure | 0.9 atm |
 | Atmosphere composition | ~77% N₂, ~21% O₂, ~1% Ar, trace CO₂ and ethyl formate (C₃H₆O₂) |
 | Named after | Greek δύναμις (*dýnamis*, “force, power”) |
 | Adjectives | Dunamian |
 
-**Dunamas** is a temperate terrestrial exoplanet orbiting the K4V star **Altmania B** at a distance of 0.45 astronomical units. Slightly more massive and larger than Earth, Dunamas has 1.05 M🜨 and 1.054 R🜨, yielding a comfortable surface gravity of about 0.95 g🜨. It lies near the modeled inner water-habitable-zone edge of Altmania B and receives nearly the same time-averaged stellar flux as Earth.
+**Dunamas** is a temperate terrestrial exoplanet orbiting the K4V star **Altmania B** at a distance of 0.45 astronomical units. Slightly more massive and larger than Earth, Dunamas has 1.05 M⊕ and 1.054 R⊕, yielding a comfortable surface gravity of about 0.95 g⊕. It lies near the modeled inner water-habitable-zone edge of Altmania B and receives nearly the same time-averaged stellar flux as Earth.
 
 The planet is distinguished by an Earth-like nitrogen–oxygen atmosphere, extensive shallow seas, two sizeable moons, and a faint rocky ring system that arcs across the skies at low and mid-latitudes. Trace ethyl formate (C₃H₆O₂) produced by native microbiota lends the air a subtle sweet, fruity scent over large regions of the surface.
 
@@ -80,9 +80,9 @@ The orbital inclination of roughly 2° relative to the local system plane is sma
 ### Mass, Size, and Gravity
 Dunamas has:
 
-* Mass: 1.05 M🜨
-* Radius: 1.054 R🜨
-* Surface gravity: ≈0.95 g🜨
+* Mass: 1.05 M⊕
+* Radius: 1.054 R⊕
+* Surface gravity: ≈0.95 g⊕
 
 These values imply a mean density of about 4.9 g/cm³, slightly lower than Earth's but still consistent with a silicate mantle and metallic core. The reduced gravity is generally well tolerated by humans and near-Earth baseline life, making Dunamas a comfortable candidate for colonization.
 
@@ -129,8 +129,8 @@ Dunamas retains two substantial moons. Numerical screens prompted a more shelter
 
 | Moon | Mass | Working axis | Orbit | Reference eccentricity | Radius reference |
 | --- | --- | --- | --- | --- | --- |
-| Major moon | 0.8 lunar masses | **260,000 km** | Prograde, 1° to planetary orbital plane | 0.003 | 1613 km, illustrative lunar density |
-| Minor moon | 0.3 lunar masses | **120,000 km** | **Retrograde, 175°** to planetary orbital plane | 0.003 | 1163 km, illustrative lunar density |
+| Major moon | 0.0098 M⊕ (0.8 lunar masses) | **260,000 km** | Prograde, 1° to planetary orbital plane | 0.003 | 1613 km, illustrative lunar density |
+| Minor moon | 0.0037 M⊕ (0.3 lunar masses) | **120,000 km** | **Retrograde, 175°** to planetary orbital plane | 0.003 | 1163 km, illustrative lunar density |
 
 Opposite orbital directions and greater margin against stellar forcing preserve the two moons, intricate tidal beats and visually busy sky. Their radii are explicit working assumptions, not dimensions inferred uniquely from mass. Wider prograde layouts produced escapes or large excursions in the screens. Periods and the short-screen results are under Physical basis below and on [[Altmania System]].
 
@@ -188,4 +188,4 @@ Early prospective-colonist accounts precede the adopted settled present. Nasia a
 
 ## Physical basis
 
-Dunamas's major moon (0.8 lunar masses, 260,000 km, prograde, 14.833 d) and minor moon (0.3 lunar masses, 120,000 km, retrograde at 175°, 4.665 d) have working radii of 1613 and 1163 km at lunar density, subtending about 0.71° and 1.11°. The major moon's eccentricity reaches about 0.120–0.143 in the 3000-year screens while the inner retrograde moon stays at e ≤ 0.013, and these varying eccentricities belong in the eventual tidal and thermal evolution. The 14,000–20,000-km young, ice-poor rocky ring (2.09–2.98 planetary radii) has unsolved optical depth, mass, spreading and moonlet accretion. The present 25-hour spin rests on a weak-dissipation working history (illustrative $k_2$ ≈ 0.3 and Q of order 10,000). The screens and their limits are described on [[Altmania System]] under Physical basis.
+Dunamas's major moon (0.0098 M⊕, or 0.8 lunar masses, 260,000 km, prograde, 14.833 d) and minor moon (0.0037 M⊕, or 0.3 lunar masses, 120,000 km, retrograde at 175°, 4.665 d) have working radii of 1613 and 1163 km at lunar density, subtending about 0.71° and 1.11°. The major moon's eccentricity reaches about 0.120–0.143 in the 3000-year screens while the inner retrograde moon stays at e ≤ 0.013, and these varying eccentricities belong in the eventual tidal and thermal evolution. The 14,000–20,000-km young, ice-poor rocky ring (2.09–2.98 planetary radii) has unsolved optical depth, mass, spreading and moonlet accretion. The present 25-hour spin rests on a weak-dissipation working history (illustrative $k_2$ ≈ 0.3 and Q of order 10,000). The screens and their limits are described on [[Altmania System]] under Physical basis.

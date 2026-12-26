@@ -60,7 +60,7 @@ Thrírlitir A is an F-type main-sequence star with a mass of about 1.3 M☉ and 
 With a radius near 1.35 R☉, Thrírlitir A has:
 
 - A **conservative habitable zone** extending approximately from 1.5 to 2.7 AU.
-- A **stellar flux** at 1.58 AU of about 1.0 F🜨 from A alone, where [[Aialon]] orbits; B+C make the flux swing between about 0.87 and 1.25 F🜨 over each 53.7-day binary period.
+- A **stellar flux** at 1.58 AU of about 1.0 F⊕ from A alone, where [[Aialon]] orbits; B+C make the flux swing between about 0.87 and 1.25 F⊕ over each 53.7-day binary period.
 - Stronger **UV emission** than the Sun at comparable flux, which has shaped the design of Aialon’s terraformed ozone layer and biosphere.
 
 The planetary architecture around A is:
@@ -120,7 +120,7 @@ Close to C lies the carbon-rich dwarf planet [[Pekhám]], which orbits at 0.05 A
 
 ## Binary Pair B+C
 
-The B+C subsystem behaves as a single effective source of 0.6065 L☉ for circumbinary orbits, with a period of 53.7 days. For [[Valen]] (0.80 AU) the B+C flux ranges from 0.82 to 1.18 F🜨 and recurs every 69.7 days (the beat between the binary phase and Valen's orbit); with A's ~0.05 and the orbit's own breathing the total spans about 0.82–1.48 F🜨 (mean about 1.0). For [[Aphrod]] (1.0 AU) the B+C flux ranges 0.535–0.721 F🜨, plus 0.051 from A (mean about 0.66). These are top-of-atmosphere fluxes perpendicular to the incoming light, for circular coplanar orbits and point-source stars.
+The B+C subsystem behaves as a single effective source of 0.6065 L☉ for circumbinary orbits, with a period of 53.7 days. For [[Valen]] (0.80 AU) the B+C flux ranges from 0.82 to 1.18 F⊕ and recurs every 69.7 days (the beat between the binary phase and Valen's orbit); with A's ~0.05 and the orbit's own breathing the total spans about 0.82–1.48 F⊕ (mean about 1.0). For [[Aphrod]] (1.0 AU) the B+C flux ranges 0.535–0.721 F⊕, plus 0.051 from A (mean about 0.66). These are top-of-atmosphere fluxes perpendicular to the incoming light, for circular coplanar orbits and point-source stars.
 
 The B+C circumbinary critical radius (Holman–Wiegert, e = 0.01) is 0.730 AU, so Valen at 0.80 AU lies at 1.10 times it and Aphrod at 1.37 times it. Valen's semimajor axis keeps clear of the binary's 4:1 resonance at 0.757 AU. See [[Thrírlitir System#Stability]].
 
@@ -132,8 +132,8 @@ From the viewpoint of planets:
 
 - Worlds around A (e.g. [[Aialon]]) see B+C as a bright double star, slowly moving against the background over an 11.60-year cycle.
 - Worlds around B+C (e.g. [[Valen]] and [[Aphrod]]) see A as a distant, bright F-type sun contributing a small but non-negligible fraction of their total flux:
-  - At Valen, A adds ~0.05 F🜨 (about 5% of the B+C flux) to the total insolation.
-  - At Aphrod, A contributes on the order of ~0.05 F🜨, enough to slightly warm its climate and influence its upper-atmosphere photochemistry.
+  - At Valen, A adds ~0.05 F⊕ (about 5% of the B+C flux) to the total insolation.
+  - At Aphrod, A contributes on the order of ~0.05 F⊕, enough to slightly warm its climate and influence its upper-atmosphere photochemistry.
 
 This architecture allows the Thrírlitir system to host multiple habitable or potentially habitable planets in distinct orbital regimes.
 

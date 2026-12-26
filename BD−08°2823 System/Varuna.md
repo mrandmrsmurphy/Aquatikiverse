@@ -34,12 +34,12 @@ cover: "Icy_Peroxide_Neptune.png"
 | Semimajor axis | 6.0 AU |
 | Eccentricity | ~0.01 |
 | Orbital period | ~6,240 days (~17.1 years) |
-| Mean radius | ~3.7 R🜨 |
-| Mass | ~17 M🜨 |
+| Mean radius | ~3.7 R⊕ |
+| Mass | ~17 M⊕ |
 | Density | ~1.85 g/cm³ |
 | Temperature | ~95 K total effective reference; internal contribution provisional |
 
-**Varuna** is a cold giant planet in the [[BD−08°2823 System]], orbiting at about 6 AU, well beyond the system’s frost line. With a mass of ~17 M🜨 and a radius of ~3.7 R🜨, it is broadly comparable to Neptune in bulk properties but differs in composition and atmospheric behavior. Its extended envelope is dominated by hydrogen and helium, with methane, ammonia, water, and sulfur-bearing species. Peroxide is concentrated in irradiated deposits and replenished trace particles, not adopted as an abundant constituent of the reducing envelope.
+**Varuna** is a cold giant planet in the [[BD−08°2823 System]], orbiting at about 6 AU, well beyond the system’s frost line. With a mass of ~17 M⊕ and a radius of ~3.7 R⊕, it is broadly comparable to Neptune in bulk properties but differs in composition and atmospheric behavior. Its extended envelope is dominated by hydrogen and helium, with methane, ammonia, water, and sulfur-bearing species. Peroxide is concentrated in irradiated deposits and replenished trace particles, not adopted as an abundant constituent of the reducing envelope.
 
 Illuminated weakly by its K-dwarf primary, Varuna’s upper atmosphere is optically complex. Multiple cloud layers and hazes separate into pale yellow, off-white, and bluish-gray bands. Volatile ice clouds and hazes reflect light; trace peroxide-bearing particles may add spectral structure and phase-dependent scattering, giving the planet a variable high-albedo pattern across latitudes.
 
@@ -110,7 +110,7 @@ Varuna’s environment is defined by slow but ongoing chemical processing. Its a
 
 ## Working satellite architecture and chemical supply
 
-The inherited table is a provisional orbital snapshot, not a demonstrated resonant solution. For a 3.7 R🜨 planet, the five listed axes are approximately 94,300, 141,400, 212,200, 306,400, and 471,500 km, with periods near 0.81, 1.48, 2.72, 4.74, and 9.04 days. No exact resonance is assigned to these rounded values. Persistent strong heating requires a modeled source of eccentricity excitation, and the tabulated eccentricities may need revision.
+The inherited table is a provisional orbital snapshot, not a demonstrated resonant solution. For a 3.7 R⊕ planet, the five listed axes are approximately 94,300, 141,400, 212,200, 306,400, and 471,500 km, with periods near 0.81, 1.48, 2.72, 4.74, and 9.04 days. No exact resonance is assigned to these rounded values. Persistent strong heating requires a modeled source of eccentricity excitation, and the tabulated eccentricities may need revision.
 
 The moons' irradiated water ice can generate H₂O₂, stored chiefly in cold surface layers. Fresh H₂O ice, energy from particles or ultraviolet radiation, and replacement of sputtered or decomposed H₂O₂ are required. Sulfur plasma needs continuing SO₂/H₂S or sulfur-bearing ejecta, predominantly from Venshal, plus ionization. Torus losses to escape, recombination, and deposition require replacement. Dust rings need continuing ice–silicate ejecta from impacts and vents.
 

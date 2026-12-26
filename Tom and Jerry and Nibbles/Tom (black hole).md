@@ -7,7 +7,7 @@ tags:
   - "black-holes"
   - "systems/tom-and-jerry-and-nibbles"
 system: "[[Tom and Jerry and Nibbles]]"
-mass_earth: 1664770000000
+mass_sun: 5000000
 ra_hours: 21.4
 dec_deg: -64
 cover: "HLX-1_black_hole.png"

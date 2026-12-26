@@ -67,13 +67,13 @@ Eirda’s reference orbit is 2.90 AU at eccentricity 0.03, receiving about 0.71 
 | Companion | Type | Reference semimajor axis (AU) | Radius | Mass | Reflectivity | Defining features |
 | --- | --- | --- | --- | --- | --- | --- |
 | [[Phothinos]] | Reflective terrestrial | 0.20 | 1.3 R⊕ | 2.5 M⊕ | Working Bond ≈0.80, geometric ≈0.85 | Bright white aerosol deck, near-binary forcing |
-| [[Kharon]] | Dark super-Jovian | 1.91 | 1.1 R♃ | 3.8 M♃ | Working Bond and visible geometric of order 0.001 | Very dark disk, partial stellar transits |
+| [[Kharon]] | Dark super-Jovian | 1.91 | 1.1 R♃ (12.3 R⊕) | 3.8 M♃ (1,208 M⊕) | Working Bond and visible geometric of order 0.001 | Very dark disk, partial stellar transits |
 | [[Eirda]] | Habitable super-Earth | 2.90 | 1.05 R⊕ | 1.2 M⊕ | Atmospheric model dependent | 38° tilt, strong seasons, recently captured Nyx |
-| [[Umbryl]] | Brown dwarf | 5.90 | 1.05 R♃ | 20.3 M♃ | Bond <0.01 | Strong infrared emission and rare impact bursts |
+| [[Umbryl]] | Brown dwarf | 5.90 | 1.05 R♃ (11.8 R⊕) | 20.3 M♃ (6,452 M⊕) | Bond <0.01 | Strong infrared emission and rare impact bursts |
 | Comet population | Perturbed icy bodies | Approximately 8–10 | 0.1–700 km body sizes | Unspecified | Variable, some fresh ice near 0.5 | Resonant pockets, crossing visitors, finite impact supply |
 | [[Skotos]] | Dark mega-terrestrial | 11.0 | 1.9 R⊕ | 19.1 M⊕ | Geometric ≈0.02, working Bond ≈0.03 | Carbonaceous surface, bright tilted rings and two moons |
 | [[Ereba]] | Dark methane-rich ice giant | 17.0 | 5.0 R⊕ | 23 M⊕ | Bond ≈0.05, geometric 0.05–0.15 | Haze-masked disk and over two dozen icy moons |
-| [[Euryphessa]] | Reflective gas giant | 26.0 | 1.2 R♃ | 1.9 M♃ | Geometric ≈0.9, working Bond ≈0.66 | Bright clouds, dark rings, proposed past ingestion event |
+| [[Euryphessa]] | Reflective gas giant | 26.0 | 1.2 R♃ (13.5 R⊕) | 1.9 M♃ (604 M⊕) | Geometric ≈0.9, working Bond ≈0.66 | Bright clouds, dark rings, proposed past ingestion event |
 
 The radii, masses, and broad visual identities are preserved. The nominal two-body periods are about 22 days, 650 days, 3.33 years, 9.62 years, 24.6 years, 47.3 years, and 89.4 years respectively. These are reference values, with measurable perturbations in a complete system.
 

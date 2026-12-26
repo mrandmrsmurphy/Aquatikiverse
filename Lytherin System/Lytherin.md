@@ -91,12 +91,12 @@ Lytherin possesses six intact planets and several debris populations:
 
 | Planet / Feature | Name | Type | Mass | Radius | Semi-Major Axis | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| Inner Lava World | [[Pele]] | Rocky, Kepler-10b type | 4 M⊕ | 1.5.8 R⊕ | 0.4 AU | Surface: molten Fe, extreme temperatures |
+| Inner Lava World | [[Pele]] | Rocky, Kepler-10b type | 4 M⊕ | 1.4 R⊕ | 0.4 AU | Surface: molten Fe, extreme temperatures |
 | Pulverized Planetoid | Sunder | Debris field with major fragments | N/A | N/A | 0.8–1.2 AU | Several major fragments (~500–1000 km), dusty belt |
 | Carbon Planet | [[Jaspis]] | Rocky, carbon-rich | 3 M⊕ | 1.5 R⊕ | 2.0 AU | Graphite/diamond surface, low albedo, exotic atmosphere |
-| Gas Giant A | [[Freya]] | Gas giant | 300 M⊕ | 10 R⊕ | 3.015 AU | Stable orbit; 4 major moons |
-| Gas Giant B | [[Frey]] | Gas giant | 320 M⊕ | 10 R⊕ | 4.205 AU | Slightly colder; 5 major moons |
-| Cold Ice Giant | [[Jötunn]] | Ice giant | 17 M⊕ | 4.5.8 R⊕ | 7.4 AU | Methane, ammonia, water ice content; no extreme tilt |
+| Gas Giant A | [[Freya]] | Gas giant | 0.94 M♃ (300 M⊕) | 0.89 R♃ (10 R⊕) | 3.015 AU | Stable orbit; 4 major moons |
+| Gas Giant B | [[Frey]] | Gas giant | 1.01 M♃ (320 M⊕) | 0.89 R♃ (10 R⊕) | 4.205 AU | Slightly colder; 5 major moons |
+| Cold Ice Giant | [[Jötunn]] | Ice giant | 17 M⊕ | 4.4 R⊕ | 7.4 AU | Methane, ammonia, water ice content; no extreme tilt |
 | Superpuff Planet | [[Zucchero]] | Very low-density gas world | 3.2 M⊕ | 6.8 R⊕ optical; ~5.8 R⊕ at 1 bar | 9.8 AU | Apparent density ~0.056 g/cm³ at the optical radius |
 | Outer Debris Field | — | Icy debris and minor planets | N/A | N/A | Starting at ~12 AU | Scattered disk farther out |
 

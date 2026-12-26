@@ -40,17 +40,17 @@ cover: "Ṭanḍī_and_Sarkon.png"
 | Semimajor axis | 1.9 AU |
 | Eccentricity | ~0.0 |
 | Orbital period | ~1,112 days |
-| Mean radius | 1.2 R🜨 |
+| Mean radius | 1.2 R⊕ |
 | Surface area | 735 million km² |
 | Volume | 1.87×10²¹ m³ |
 | Density | 8.0 g/cm³ |
-| Mass | 2.5 M🜨 |
+| Mass | 2.5 M⊕ |
 | Surface gravity | ~1.74 g |
 | Escape velocity | 16.1 km/s |
 | Albedo | ~0.4 |
 | Temperature | ~122 K global stellar equilibrium; local sunlit or active regions can be warmer |
 
-**Ṭanḍī** is a frozen, oxidant-rich terrestrial planet orbiting [[BD−08°2823]] at 1.9 AU, lying just outside the system’s Peroxide Belt. With a mass of 2.5 M🜨 and a radius of roughly 1.2 R🜨, Ṭanḍī is a compact, metal-heavy world whose surface is dominated by periclase, oxidized olivines, and magnesium peroxide crusts. The planet lacks a substantial atmosphere and shows no widespread sustained tectonic activity, presenting a bright, desiccated exterior shaped by billions of years of oxidative weathering and micrometeoroid polishing.
+**Ṭanḍī** is a frozen, oxidant-rich terrestrial planet orbiting [[BD−08°2823]] at 1.9 AU, lying just outside the system’s Peroxide Belt. With a mass of 2.5 M⊕ and a radius of roughly 1.2 R⊕, Ṭanḍī is a compact, metal-heavy world whose surface is dominated by periclase, oxidized olivines, and magnesium peroxide crusts. The planet lacks a substantial atmosphere and shows no widespread sustained tectonic activity, presenting a bright, desiccated exterior shaped by billions of years of oxidative weathering and micrometeoroid polishing.
 
 Despite its still surface, Ṭanḍī is not entirely inert. Deep radiogenic heating maintains localized reservoirs; possible moon-driven stress may help fracture metastable pockets of sulfur-bearing volatiles in the crust. When these pockets fracture, the planet experiences brief episodes of sulfur-driven cryovolcanism, momentarily interrupting its long silence.
 

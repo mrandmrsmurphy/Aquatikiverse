@@ -45,14 +45,14 @@ cover: "Gigafusc_brown_dwarf.jpg"
 | Eccentricity | ~0 |
 | Period | 37.80 days |
 | Inclination | ~0° |
-| Mean radius | 1.1 R♃ (78,641.2 km) |
+| Mean radius | 1.1 R♃ (12.3 R⊕, 78,641.2 km) |
 | Equatorial radius | ~80,000 km |
 | Polar radius | ~76,500 km |
 | Flattening | ~0.04 |
 | Circumference | ~502,700 km (equatorial) |
 | Surface area | ~7.90×10¹⁰ km² |
 | Volume | ~2.05×10¹⁵ km³ |
-| Mass | 14.0 M♃ (≈4,450 M🜨) |
+| Mass | 14.0 M♃ (≈4,450 M⊕) |
 | Density | ~13.0 g/cm³ |
 | Surface grav | ~286.8 m/s² (≈29.2 g at 1-bar level) |
 | Escape velocity | ~212.4 km/s |
@@ -60,7 +60,7 @@ cover: "Gigafusc_brown_dwarf.jpg"
 | Axial tilt | ~0° |
 | Rot velocity | ~34.9 km/s (equatorial) |
 | Orbital velocity | 28.8 km/s relative to Stellula |
-| Stellar flux | 0.0145 F🜨 |
+| Stellar flux | 0.0145 F⊕ |
 | Single temperature | ~700 K (photospheric; 650–750 K) |
 | Luminosity | ~1.1×10²¹ W (about 2% of Stellula's) |
 | Surface pressure | n/a (no solid surface) |

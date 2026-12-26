@@ -49,7 +49,7 @@ Ceres is the largest object in the asteroid belt and the only dwarf planet in th
 | Sidereal rotation | 0.3781 d |
 | Known moons | 0 |
 | Mass | 0.0001571 M⊕ (9.384×10²⁰ kg) |
-| Mean radius | 469.7 km (0.074 R⊕) |
+| Mean radius | 0.074 R⊕ (469.7 km) |
 | Bulk density | 2.162 g/cm³ |
 | Surface gravity | 0.28 m/s² |
 | Escape velocity | 0.52 km/s |

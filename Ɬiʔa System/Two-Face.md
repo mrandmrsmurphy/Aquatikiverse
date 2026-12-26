@@ -187,7 +187,7 @@ The calculations use the shared stellar reference and declared planet and event 
 
 | Quantity | Reference result |
 | --- | --- |
-| Radius | 7,008 km |
+| Radius | 1.1 R⊕ (7,008 km) |
 | Density | 8.699 g/cm³ |
 | Gravity / escape speed | 17.04 m/s² / 15.46 km/s |
 | Equatorial rotation speed | 43.94 m/s |

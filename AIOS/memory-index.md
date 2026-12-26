@@ -32,4 +32,5 @@ Read this first, every session, before touching vault content. Each line points 
 - [Formoquen renders](memory/feedback_formoquen_renders.md) — Future Formoquen renders should be headless modular lattices; the approved first study still has an animal-like head.
 - [Skemer images](memory/feedback_skemer_images.md) — Skemer image replacements done; keep `Skemer_and_moon_in_space.png`; surface, biosphere and Skemer-mense images replaced.
 - [Rendering capability](memory/project_rendering_capability.md) — No numpy/PIL/matplotlib here; star renders use a standard-library script (tested 2026-12-25 on Thrírlitir A).
+- [Mass and radius units](memory/feedback_mass_radius_units.md) — Gas giants (about 60 M⊕ and up) and brown dwarfs lead with M♃/R♃, Earth units in parentheses; everything smaller leads with M⊕/R⊕; the Earth symbol is ⊕.
 - [LaTeX for formulas](memory/feedback_latex_for_formulas.md) — Formulas are written as `$...$` or `$$...$$`; chemistry and plain values stay as text.

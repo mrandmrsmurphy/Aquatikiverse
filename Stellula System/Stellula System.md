@@ -53,10 +53,10 @@ Stellula is a hydrogen-burning red dwarf at the bottom of the main sequence, wit
 
 **Major orbits of the Stellula System**
 
-| Name | Orbit (AU) | Period (days) | Mass (M🜨) | Radius (R🜨) | Type | Notes |
+| Name | Orbit (AU) | Period (days) | Mass (M⊕) | Radius (R⊕) | Type | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | [[Tito]] | 0.009184 | 1.1366 | 10.2 | 2.8 | Water-rich super-Earth | Tidally locked; casts total eclipses on Harth; near a 3:2 ratio of mean motions |
-| [[Harth]] | 0.012034 | 1.7048 | 1 | 1 | Earth analog | Tidally locked; habitable zone center; receives ~1 F🜨 |
+| [[Harth]] | 0.012034 | 1.7048 | 1 | 1 | Earth analog | Tidally locked; habitable zone center; receives ~1 F⊕ |
 | [[Virans]] | 0.0330 | 7.7414 | 13 | 3.84 | Mini-Neptune | Methane-rich, green; tidally locked; past frost line |
 | [[Gigafusc]] | 0.1000 | 37.80 | ~4,450 (14 M♃) | 12.3 (1.1 R♃) | Warm T-type brown dwarf | ~700 K, optically dark, internally heated; physically larger than the star |
 
@@ -102,7 +102,7 @@ Virans has a nominal Hill radius near 270,000 km, placing Thalure and Obrum clos
 
 Main article: [[Tito]]
 
-Tito is a synchronous, water-rich 10.2 M🜨 super-Earth of radius 2.8 R🜨 (density 2.56 g/cm³) with a global ocean and a thick nightside ice sheet. At 0.009184 AU it receives ~1.719 Earth flux. Its equilibrium estimate is ~286 K at Bond albedo 0.35 with uniform redistribution. The 320 K global surface mean includes atmospheric warming. Human settlements on the nightside ice sheet use conditioned air and a network of illuminated infrastructure.
+Tito is a synchronous, water-rich 10.2 M⊕ super-Earth of radius 2.8 R⊕ (density 2.56 g/cm³) with a global ocean and a thick nightside ice sheet. At 0.009184 AU it receives ~1.719 Earth flux. Its equilibrium estimate is ~286 K at Bond albedo 0.35 with uniform redistribution. The 320 K global surface mean includes atmospheric warming. Human settlements on the nightside ice sheet use conditioned air and a network of illuminated infrastructure.
 
 ### Harth
 
@@ -114,7 +114,7 @@ Harth is an Earth-sized synchronous terrestrial planet at 0.012034 AU, receiving
 
 Main article: [[Virans]]
 
-Virans is a methane-rich mini-Neptune of 13 M🜨 at 0.0330 AU. It receives 0.1331 Earth flux, giving a reference equilibrium temperature of ~145 K at Bond albedo 0.45 with uniform redistribution. Its five moons include three in the adopted 1:2:4 period chain. Their recurring configurations provide a basis for calendars.
+Virans is a methane-rich mini-Neptune of 13 M⊕ at 0.0330 AU. It receives 0.1331 Earth flux, giving a reference equilibrium temperature of ~145 K at Bond albedo 0.45 with uniform redistribution. Its five moons include three in the adopted 1:2:4 period chain. Their recurring configurations provide a basis for calendars.
 
 ### Gigafusc
 

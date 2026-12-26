@@ -1,5 +1,5 @@
 ---
-type: "star"
+type: "brown-dwarf"
 tags:
   - "aquatikiverse"
   - "brown-dwarfs"
@@ -29,8 +29,8 @@ cover: "Ghulheim_seen_from_Ferruva.png"
 | Property | Adopted reference |
 | --- | --- |
 | Age | About 7 Gyr |
-| Mass | **0.058 M☉**, about **60.8 M♃** |
-| Radius | About **0.0808 R☉ / 0.79 R♃**; R♃ uses 71,492 km |
+| Mass | **60.8 M♃** (19,300 M⊕; adopted as 0.058 M☉) |
+| Radius | **0.79 R♃** (8.8 R⊕; adopted as 0.0808 R☉) |
 | Effective temperature | About **1,050 K** |
 | Bolometric luminosity | About **7.2 ×10⁻⁶ L☉** |
 | Surface gravity | log g ≈5.39 (cgs); about 2,430 m/s² |

@@ -50,7 +50,7 @@ Venus is Earth's near twin in size and mass, but it has a crushing carbon-dioxid
 | Sidereal rotation | 243 d (retrograde) |
 | Known moons | 0 |
 | Mass | 0.815 M⊕ (4.867×10²⁴ kg) |
-| Mean radius | 6051.8 km (0.950 R⊕) |
+| Mean radius | 0.950 R⊕ (6051.8 km) |
 | Bulk density | 5.243 g/cm³ |
 | Surface gravity | 8.87 m/s² |
 | Escape velocity | 10.36 km/s |

@@ -7,7 +7,6 @@ tags:
   - "systems/tom-and-jerry-and-nibbles"
 system: "[[Tom and Jerry and Nibbles]]"
 planet: "Jerry, ~12 M♃ and 1.1 R♃"
-radius_earth: 0.7
 cover: "Black_hole's_accretion_disk.jpg"
 ---
 
@@ -31,7 +30,7 @@ Nibbles’ habitability governs the revised architecture. The original eight-hou
 | Central mass | Tom, ~5×10⁶ M☉ |
 | Tom luminosity | ~2,000 L☉ / 7.66×10²⁹ W, bolometric target |
 | Eddington luminosity ratio | ~1.2×10⁻⁸ |
-| Planet | Jerry, ~12 M♃ and 1.1 R♃ |
+| Planet | Jerry, ~12 M♃ (~3,800 M⊕) and 1.1 R♃ (12.3 R⊕) |
 | Jerry orbit | ~50 AU, low-eccentricity working model |
 | Jerry orbital period / speed | ~57.75 days / 1,386 hours; ~0.0314c, Newtonian reference |
 | Jerry spin | ~8 hours; not synchronous with Tom |

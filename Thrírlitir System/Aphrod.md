@@ -49,12 +49,12 @@ cover: "Aphrod_veiled_ocean.jpg"
 | Eccentricity | ~0.03 |
 | Period | ~0.89 years |
 | Inclination | ~1° |
-| Mass | 1.7 M🜨 |
-| Mean radius | 1.15 R🜨 |
+| Mass | 1.7 M⊕ |
+| Mean radius | 1.15 R⊕ |
 | Density | 6.10 g/cm³ |
-| Surface grav | ~1.3 g🜨 |
+| Surface grav | ~1.3 g⊕ |
 | Surface pressure | 10–20 bar |
-| Stellar flux | ~0.66 F🜨 mean (0.61 from B+C, 0.05 from A); 0.59–0.77 F🜨 over the binary cycle |
+| Stellar flux | ~0.66 F⊕ mean (0.61 from B+C, 0.05 from A); 0.59–0.77 F⊕ over the binary cycle |
 | Bond albedo | ~0.30–0.35 (bright cloud deck) |
 | Single temperature | ~280 K (mean) |
 | Atmosphere composition | N₂ (dominant), NH₃ (about 0.7–1.3 bar of vapor), CH₄, a small CO₂ fraction buffered by the ocean, trace H₂, HCN, HCONH₂ |
@@ -63,19 +63,19 @@ cover: "Aphrod_veiled_ocean.jpg"
 | Named after | TBD |
 | Adjectives | Aphrodian |
 
-**Aphrod** is a mildly warm, ocean-covered circumbinary planet in the [[Thrírlitir System]], orbiting the G+M binary pair [[Thrírlitir]] B and Thrírlitir C at a distance of 1.0 AU. It receives about 0.61 times Earth’s insolation from the B+C pair, plus an additional ~0.05 Earth flux from the distant F-type primary Thrírlitir A, for a total stellar flux of roughly 0.66 F🜨. A dense nitrogen–ammonia–methane atmosphere and extensive cloud cover maintain a mean surface temperature near 280 K despite the relatively low incident light. Numbers are mostly scaling arithmetic; see the physical basis at the end. Once considered an uninhabitable “Venus analog”, it has surprised observers with its temperate ocean and living biosphere.
+**Aphrod** is a mildly warm, ocean-covered circumbinary planet in the [[Thrírlitir System]], orbiting the G+M binary pair [[Thrírlitir]] B and Thrírlitir C at a distance of 1.0 AU. It receives about 0.61 times Earth’s insolation from the B+C pair, plus an additional ~0.05 Earth flux from the distant F-type primary Thrírlitir A, for a total stellar flux of roughly 0.66 F⊕. A dense nitrogen–ammonia–methane atmosphere and extensive cloud cover maintain a mean surface temperature near 280 K despite the relatively low incident light. Numbers are mostly scaling arithmetic; see the physical basis at the end. Once considered an uninhabitable “Venus analog”, it has surprised observers with its temperate ocean and living biosphere.
 
-With a mass of 1.7 M🜨 and a radius of 1.15 R🜨, Aphrod is a slightly larger and denser terrestrial world (ρ ≈ 6.1 g/cm³) with surface gravity about 1.3 times Earth’s. Around 85% of the surface is covered by deep ammonia–water oceans buffered at high pH, overlying iron-rich crustal rocks. The combination of cold upper atmosphere, warm lower troposphere, and alkaline oceans supports a chemically complex biosphere, including iron-based microbial mats and an aerial ecosystem of methane-oxidizing and phototrophic organisms.
+With a mass of 1.7 M⊕ and a radius of 1.15 R⊕, Aphrod is a slightly larger and denser terrestrial world (ρ ≈ 6.1 g/cm³) with surface gravity about 1.3 times Earth’s. Around 85% of the surface is covered by deep ammonia–water oceans buffered at high pH, overlying iron-rich crustal rocks. The combination of cold upper atmosphere, warm lower troposphere, and alkaline oceans supports a chemically complex biosphere, including iron-based microbial mats and an aerial ecosystem of methane-oxidizing and phototrophic organisms.
 
 Main article: [[Life on Aphrod]]
 
 ## Orbital and Physical Characteristics
 
-Aphrod orbits the common barycenter of Thrírlitir B and Thrírlitir C at 1.0 AU, in a nearly circular, low-inclination circumbinary orbit. The central binary has a combined luminosity of 0.6065 L☉, giving Aphrod a baseline insolation of ~0.61 F🜨 from B and C. The more distant primary star Thrírlitir A, at ~7 AU from the B+C pair, contributes an additional ~0.05 F🜨 on average, so Aphrod experiences a total radiative input of about 0.66 times that of Earth.
+Aphrod orbits the common barycenter of Thrírlitir B and Thrírlitir C at 1.0 AU, in a nearly circular, low-inclination circumbinary orbit. The central binary has a combined luminosity of 0.6065 L☉, giving Aphrod a baseline insolation of ~0.61 F⊕ from B and C. The more distant primary star Thrírlitir A, at ~7 AU from the B+C pair, contributes an additional ~0.05 F⊕ on average, so Aphrod experiences a total radiative input of about 0.66 times that of Earth.
 
-The mixed G+M illumination leads to a dual-band optical environment. At 1 AU the mean photon flux at the top of the atmosphere is about 535 μmol m⁻² s⁻¹ in 600–700 nm and 1,385 in 800–1,100 nm. Thrírlitir B supplies most of the photons in both windows (88% and 86%), A adds about 8% and 6%, and the M-type star C adds only about 4.5% and 7%, so the near-infrared band is mostly B's red tail with a small extra shoulder from C. Aphrod’s dominant phototrophs are tuned to these two windows, with pigment systems analogous to ammonia-modified tetrapyrroles. The 53.7-day binary cycle makes the B+C flux swing between 0.54 and 0.72 F🜨 (0.59–0.77 with A) every 64 days (the binary–planet beat), damped by the dense atmosphere and ocean. At 1.37 times the binary's circumbinary critical radius (0.730 AU), the orbit sits well outside the unstable zone, near the 6:1 resonance with the binary's period, and was stable in all N-body screens.
+The mixed G+M illumination leads to a dual-band optical environment. At 1 AU the mean photon flux at the top of the atmosphere is about 535 μmol m⁻² s⁻¹ in 600–700 nm and 1,385 in 800–1,100 nm. Thrírlitir B supplies most of the photons in both windows (88% and 86%), A adds about 8% and 6%, and the M-type star C adds only about 4.5% and 7%, so the near-infrared band is mostly B's red tail with a small extra shoulder from C. Aphrod’s dominant phototrophs are tuned to these two windows, with pigment systems analogous to ammonia-modified tetrapyrroles. The 53.7-day binary cycle makes the B+C flux swing between 0.54 and 0.72 F⊕ (0.59–0.77 with A) every 64 days (the binary–planet beat), damped by the dense atmosphere and ocean. At 1.37 times the binary's circumbinary critical radius (0.730 AU), the orbit sits well outside the unstable zone, near the 6:1 resonance with the binary's period, and was stable in all N-body screens.
 
-With 1.7 Earth masses and 1.15 Earth radii, Aphrod’s mean density (6.10 g/cm³) implies a rocky, iron-enriched interior. Surface gravity is ~1.3 g🜨, high enough to support a thick atmosphere (>10 bar) while still allowing vigorous convection and cloud dynamics. Rotation is slow but non-synchronous with the circumbinary orbit, producing long days and complex tides driven by the three suns and the planet’s oceanic mass distribution.
+With 1.7 Earth masses and 1.15 Earth radii, Aphrod’s mean density (6.10 g/cm³) implies a rocky, iron-enriched interior. Surface gravity is ~1.3 g⊕, high enough to support a thick atmosphere (>10 bar) while still allowing vigorous convection and cloud dynamics. Rotation is slow but non-synchronous with the circumbinary orbit, producing long days and complex tides driven by the three suns and the planet’s oceanic mass distribution.
 
 ## Atmosphere and Climate
 

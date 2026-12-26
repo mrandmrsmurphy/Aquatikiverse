@@ -50,14 +50,14 @@ cover: "Harth_terminator_belt.jpg"
 | Eccentricity | ~0 |
 | Period | 1.7048 days |
 | Inclination | ~0° |
-| Mean radius | 1.0 R🜨 (6,371 km) |
+| Mean radius | 1.0 R⊕ (6,371 km) |
 | Equatorial radius | 6,378.1 km |
 | Polar radius | 6,356.8 km |
 | Flattening | 0.0033 |
 | Circumference | 40,075 km (equatorial) |
 | Surface area | 5.10×10⁸ km² |
 | Volume | 1.083×10¹² km³ |
-| Mass | 1.0 M🜨 (5.97×10²⁴ kg) |
+| Mass | 1.0 M⊕ (5.97×10²⁴ kg) |
 | Density | 5.51 g/cm³ |
 | Surface gravity | 9.81 m/s² (1.00 g) |
 | Escape velocity | 11.19 km/s |
@@ -65,7 +65,7 @@ cover: "Harth_terminator_belt.jpg"
 | Axial tilt | ~0° (tidally locked) |
 | Rotation velocity | 272.1 m/s (equatorial) |
 | Orbital velocity | 76.7962 km/s |
-| Stellar flux | 1.0013 F🜨 |
+| Stellar flux | 1.0013 F⊕ |
 | Surface temperature | ~288 K (global mean) |
 | Tidal heat flux | ~0.1–1 W/m² (adopted premise; see Tidal heating) |
 | Surface pressure | ~1.0 atm |
@@ -75,7 +75,7 @@ cover: "Harth_terminator_belt.jpg"
 | Named after | Earth |
 | Adjectives | Harthian |
 
-**Harth** is an Earth-sized, Earth-mass, tidally locked terrestrial planet orbiting the ultracool red dwarf [[Stellula]] at a distance of 0.012034 AU. It receives essentially the same stellar flux as Earth (≈1.0013 F🜨) and lies near the center of Stellula's habitable zone. Harth completes one orbit every 1.7048 days and keeps the same hemisphere permanently facing the star.
+**Harth** is an Earth-sized, Earth-mass, tidally locked terrestrial planet orbiting the ultracool red dwarf [[Stellula]] at a distance of 0.012034 AU. It receives essentially the same stellar flux as Earth (≈1.0013 F⊕) and lies near the center of Stellula's habitable zone. Harth completes one orbit every 1.7048 days and keeps the same hemisphere permanently facing the star.
 
 At the time of first human contact, Harth's native biosphere was in a late pre-Cambrian state, with only simple multicellular life in its oceans and little to no complex life on land. The first and only human expedition, a profit-driven corporate venture, judged the world too biologically primitive to exploit. As it departed for permanent settlement on the anti-stellar side of [[Tito]], the expedition deliberately used Harth as a biological dumping ground, seeding dozens of sites along the terminator with waste, surplus livestock, crops and engineered microorganisms.
 
@@ -91,7 +91,7 @@ The synodic period between Tito and Harth is approximately 3.4102 days. At a cen
 
 ## Physical characteristics
 
-Harth is close to a physical twin of Earth, with a mass of 1.0 M🜨 and a mean radius of 6,371 km. Its mean density is 5.51 g/cm³, consistent with a differentiated structure consisting of a metallic core and silicate mantle. Surface gravity is 9.81 m/s², and the escape velocity is 11.19 km/s.
+Harth is close to a physical twin of Earth, with a mass of 1.0 M⊕ and a mean radius of 6,371 km. Its mean density is 5.51 g/cm³, consistent with a differentiated structure consisting of a metallic core and silicate mantle. Surface gravity is 9.81 m/s², and the escape velocity is 11.19 km/s.
 
 The planet's surface area (5.10×10⁸ km²) and volume (1.083×10¹² km³) match Earth's within measurement precision. Slight oblateness (flattening ≈0.0033) arises from rotation, though the tidal lock and short day length mean Harth does not experience seasonal cycles in the way that tilted, rotating planets do.
 

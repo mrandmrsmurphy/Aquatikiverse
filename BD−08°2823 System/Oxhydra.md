@@ -40,9 +40,9 @@ cover: "Oxhydra.png"
 | Eccentricity | ~0.01 |
 | Orbital period | 178 days |
 | Inclination | Unknown |
-| Mean radius | 0.96 R🜨 |
+| Mean radius | 0.96 R⊕ |
 | Density | 5.37 g/cm³ |
-| Mass | 0.86 M🜨 |
+| Mass | 0.86 M⊕ |
 | Surface gravity | 9.2 m/s² |
 | Albedo | ~0.65 |
 | Mean surface temperature | ~260 K |
@@ -53,9 +53,9 @@ The planet presents a stark, high-albedo surface marked by pale oxidant crusts a
 
 ## Physical and orbital characteristics
 
-Oxhydra has a mass of about 0.86 M🜨 and a radius of 0.96 R🜨, giving it a mean density of 5.37 g/cm³. These values imply an Fe–Mg silicate interior with a relatively thin, chemically distinctive crust enriched in oxidized magnesium phases. Surface gravity is approximately 9.2 m/s², slightly lower than Earth’s but within a similar range.
+Oxhydra has a mass of about 0.86 M⊕ and a radius of 0.96 R⊕, giving it a mean density of 5.37 g/cm³. These values imply an Fe–Mg silicate interior with a relatively thin, chemically distinctive crust enriched in oxidized magnesium phases. Surface gravity is approximately 9.2 m/s², slightly lower than Earth’s but within a similar range.
 
-The planet orbits BD−08°2823 on a nearly circular path with an orbital period of roughly 178 Earth days. Its semimajor axis of 0.56 AU gives about 0.717 F🜨 at the working stellar luminosity; habitability depends on its specialized atmosphere. A rotation period of about 27 hours produces moderate day–night cycles without tidal locking. Insolation at the top of the atmosphere is lower than modern Earth’s, but this is offset by a substantial greenhouse contribution from hydrogen collision-induced absorption and methane, maintaining a global mean surface temperature near 260 K.
+The planet orbits BD−08°2823 on a nearly circular path with an orbital period of roughly 178 Earth days. Its semimajor axis of 0.56 AU gives about 0.717 F⊕ at the working stellar luminosity; habitability depends on its specialized atmosphere. A rotation period of about 27 hours produces moderate day–night cycles without tidal locking. Insolation at the top of the atmosphere is lower than modern Earth’s, but this is offset by a substantial greenhouse contribution from hydrogen collision-induced absorption and methane, maintaining a global mean surface temperature near 260 K.
 
 Oxhydra’s high Bond albedo (≈0.65) is set by reflective oxidant crusts, intermittent high-altitude hazes, and thin cloud decks over active volcanic and hydration zones. The combination of low insolation, high reflectivity, and substantial greenhouse forcing helps keep water activity episodic and spatially patchy.
 

@@ -46,11 +46,11 @@ cover: "Kharon.png"
 | Eccentricity | ≈0.005 at the reference epoch |
 | Period | 1.78 years (650 days) |
 | Inclination | Approximately coplanar with the low-inclination planetary reference model. Eclipse geometry remains to be specified. |
-| Mean radius | 1.1 R♃ |
+| Mean radius | 1.1 R♃ (12.3 R⊕) |
 | Surface area | 7.77 × 10¹⁶ m² |
 | Volume | 2.03 × 10²⁴ m³ |
 | Density | 3.6 g/cm³ |
-| Mass | 3.8 M♃ |
+| Mass | 3.8 M♃ (1,208 M⊕) |
 | Surface gravity | 77.7 m/s² |
 | Escape velocity | 110 km/s |
 | Albedo | Working Bond albedo ≈0.001 and visible geometric albedo of the same order, pending an atmosphere model |

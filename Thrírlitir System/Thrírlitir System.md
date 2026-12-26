@@ -58,7 +58,7 @@ The system has five planets: two around A ([[Ceraun]] and [[Aialon]]), two aroun
 
 Main article: [[Ceraun]]
 
-Ceraun is a tidally locked hot Jupiter (150 M⊕, 1.1 R♃) orbiting A at 0.1 AU in 10.13 days, receiving about 250 times Earth's flux. It has a dark, hot, absorptive dayside (Bond albedo ~0.1) with bright silicate and iron clouds on the cooler limb and nightside. Moderate atmospheric escape (~9×10⁶ kg/s) feeds a telescopic glow tail of ultraviolet, hydrogen-alpha and sodium emission bent back ~15° from the anti-stellar direction. It has no moons, and from Valen it is lost in A's glare except when it transits.
+Ceraun is a tidally locked hot Jupiter (0.47 M♃, 150 M⊕; 1.1 R♃) orbiting A at 0.1 AU in 10.13 days, receiving about 250 times Earth's flux. It has a dark, hot, absorptive dayside (Bond albedo ~0.1) with bright silicate and iron clouds on the cooler limb and nightside. Moderate atmospheric escape (~9×10⁶ kg/s) feeds a telescopic glow tail of ultraviolet, hydrogen-alpha and sodium emission bent back ~15° from the anti-stellar direction. It has no moons, and from Valen it is lost in A's glare except when it transits.
 
 ### Aialon
 

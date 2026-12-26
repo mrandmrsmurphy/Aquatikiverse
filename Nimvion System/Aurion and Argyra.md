@@ -35,7 +35,7 @@ cover: "Aurion.png"
 **Aurion and Argyra** are a pair of co-orbital gas giants sharing the same nearly circular orbit at 4.1 AU around the star [[Nimvion 3421]]. They occupy a proposed Trojan configuration with *Aurion* leading *Argyra* by about 60°. Relative to the star–Argyra pair, Aurion librates around the leading triangular equilibrium. Relative to the star–Aurion pair, Argyra occupies the trailing equilibrium. The two planets differ in mass, radius, and cloud chemistry, producing contrasting visual appearances: Aurion is a golden, moderately reflective giant with a faint dark ring, whereas Argyra is a silvery, high-albedo ringed world with prominent icy rings.
 
 ## Co-orbital Configuration
-Together Aurion and Argyra have a combined mass of 350 M🜨 (≈1.1 M♃). Around a 0.93 M☉ star, this total is well within the classical Gascheau stability limit for Trojan configurations, supporting the plausibility of the triangular configuration. Finite libration amplitude and perturbations from the other planets require separate assessment.
+Together Aurion and Argyra have a combined mass of ≈1.1 M♃ (350 M⊕). Around a 0.93 M☉ star, this total is well within the classical Gascheau stability limit for Trojan configurations, supporting the plausibility of the triangular configuration. Finite libration amplitude and perturbations from the other planets require separate assessment.
 
 The nominal orbital parameters of the co-orbital pair are:
 
@@ -64,19 +64,19 @@ At 4.1 AU from a 0.80 L☉ star, the incident stellar flux is about 4.8% of Eart
 | Semimajor axis | 4.1 AU |
 | Eccentricity | ≈0.02 |
 | Period | ≈8.6 years |
-| Mean radius | ≈10.6 R🜨 (≈0.95 R♃) |
-| Mass | 200 M🜨 (≈0.63 M♃) |
+| Mean radius | ≈0.95 R♃ (≈10.6 R⊕) |
+| Mass | 0.63 M♃ (200 M⊕) |
 | Density | ≈0.9 g/cm³ |
-| Surface gravity | ≈1.8 g🜨 |
+| Surface gravity | ≈1.8 g⊕ |
 | Sidereal day | ≈11 h |
-| Stellar flux | ≈0.048 F🜨 |
+| Stellar flux | ≈0.048 F⊕ |
 | Temperature | ≈120 K (equilibrium, Bond albedo ≈0.28) |
 | Atmosphere composition | H₂, He; NH₃, CH₄, H₂S; sulfur aerosols and tholin-like hazes |
 | Albedo | Bond ≈0.28; geometric ≈0.32 |
 | Satellites | ≥3 large inner moons; faint dark ring |
 
 ### General Properties
-Aurion is the more massive of the two co-orbital giants, with a mass of about 200 M🜨 (≈0.63 M♃) and a radius of ≈0.95 R♃. Its mean density is roughly 0.9 g/cm³, intermediate between Saturn and Jupiter. Surface gravity at the visible cloud decks is about 1.8 times Earth’s.
+Aurion is the more massive of the two co-orbital giants, with a mass of about 0.63 M♃ (200 M⊕) and a radius of ≈0.95 R♃. Its mean density is roughly 0.9 g/cm³, intermediate between Saturn and Jupiter. Surface gravity at the visible cloud decks is about 1.8 times Earth’s.
 
 The planet rotates in roughly 11 hours, producing strong equatorial bulging and a system of zonal jets and banded cloud structures. Aurion’s Bond albedo of about 0.28 sets the fraction of incident starlight reflected. Residual interior heat adds to its thermal emission, which can be observed in the mid-infrared.
 
@@ -120,19 +120,19 @@ Micrometeoroid impacts and sputtering from these moons are thought to replenish 
 | Semimajor axis | 4.1 AU |
 | Eccentricity | ≈0.02 |
 | Period | ≈8.6 years |
-| Mean radius | ≈10.1 R🜨 (≈0.90 R♃) |
-| Mass | 150 M🜨 (≈0.47 M♃) |
+| Mean radius | ≈0.90 R♃ (≈10.1 R⊕) |
+| Mass | 0.47 M♃ (150 M⊕) |
 | Density | ≈0.8 g/cm³ |
-| Surface gravity | ≈1.5 g🜨 |
+| Surface gravity | ≈1.5 g⊕ |
 | Sidereal day | ≈12 h |
-| Stellar flux | ≈0.048 F🜨 |
+| Stellar flux | ≈0.048 F⊕ |
 | Temperature | ≈117 K (equilibrium, Bond albedo ≈0.35) |
 | Atmosphere composition | H₂ and He with reflective ammonia clouds and deeper water-bearing condensates. Minor bright particles remain to be identified. |
 | Albedo | Bond ≈0.35; geometric ≈0.45 |
 | Satellites | ≥4 icy moons; bright extended ring system |
 
 ### General Properties
-Argyra is the trailing member of the Trojan pair, with a mass of about 150 M🜨 (≈0.47 M♃) and a radius of ≈0.90 R♃. The resulting mean density is ~0.8 g/cm³, with a cloud-top gravity of about 1.5 g🜨. It rotates in roughly 12 hours, producing an oblate figure and broad, high-latitude jets.
+Argyra is the trailing member of the Trojan pair, with a mass of about 0.47 M♃ (150 M⊕) and a radius of ≈0.90 R♃. The resulting mean density is ~0.8 g/cm³, with a cloud-top gravity of about 1.5 g⊕. It rotates in roughly 12 hours, producing an oblate figure and broad, high-latitude jets.
 
 Argyra’s higher Bond albedo (≈0.35) reflects more of the incident starlight than Aurion, yielding a slightly cooler equilibrium temperature despite the shared orbital distance.
 

@@ -49,7 +49,7 @@ Haumea is a fast-spinning, egg-shaped dwarf planet in the Kuiper belt with a rin
 | Sidereal rotation | 0.1631 d |
 | Known moons | 2 |
 | Mass | 0.0006708 M⊕ (4.006×10²¹ kg) |
-| Mean radius | 715 km (0.112 R⊕) |
+| Mean radius | 0.112 R⊕ (715 km) |
 | Bulk density | 2.616 g/cm³ |
 | Surface gravity | 0.52 m/s² |
 | Escape velocity | 0.86 km/s |

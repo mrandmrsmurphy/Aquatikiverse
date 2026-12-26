@@ -50,7 +50,7 @@ Mercury is the smallest planet and the closest to the Sun, with a year of only 8
 | Sidereal rotation | 58.65 d |
 | Known moons | 0 |
 | Mass | 0.05527 M⊕ (3.301×10²³ kg) |
-| Mean radius | 2439.4 km (0.383 R⊕) |
+| Mean radius | 0.383 R⊕ (2439.4 km) |
 | Bulk density | 5.429 g/cm³ |
 | Surface gravity | 3.70 m/s² |
 | Escape velocity | 4.25 km/s |

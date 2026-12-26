@@ -41,22 +41,22 @@ cover: "Melchior_gas_giant.jpg"
 | System | [[Methuselan System]] |
 | Period | ~118 Earth days |
 | Inclination | ~1° |
-| Mean radius | ~71,500 km (11.2 R⊕) |
+| Mean radius | ~1.00 R♃ (11.2 R⊕, ~71,500 km) |
 | Surface area | ~6.4×10¹⁰ km² |
 | Volume | ~1.53×10¹⁵ km³ |
 | Density | ~1.33 g/cm³ |
-| Mass | ~340 M⊕ (≈ 1.07 M♃) |
+| Mass | ~1.07 M♃ (340 M⊕) |
 | Surface gravity | ~26.5 m/s² |
 | Escape velocity | ~61.6 km/s |
 | Albedo | ~0.4 (in BD phase) |
 | Temperature | ~184 K (BD phase, stellar equilibrium) |
 | Intrinsic heat | negligible (~12 K intrinsic temperature, ~0.001 W/m²) |
 
-**Melchior** is a massive gas giant orbiting the star [[Methuselah]] at a distance of 0.25 AU. With an estimated mass of ~340 M⊕ (≈ 1.07 M♃), Melchior plays a central role in the orbital and biospheric stability of its moon system, particularly the habitable super-Earth moon [[Magnum]].
+**Melchior** is a massive gas giant orbiting the star [[Methuselah]] at a distance of 0.25 AU. With an estimated mass of ~1.07 M♃ (340 M⊕), Melchior plays a central role in the orbital and biospheric stability of its moon system, particularly the habitable super-Earth moon [[Magnum]].
 
 ## Physical characteristics
 
-Melchior’s radius is approximately 71,500 km (1.02 R♃), at the upper end of what a cold, ~1 M♃ giant with a ~30 M⊕ core has (about 0.95–1.0 R♃). Its mean density is about 1.33 g/cm³ from its stated mass and radius. Interior models suggest a ~30 M⊕ heavy-element core.
+Melchior’s radius is approximately 71,500 km (1.00 R♃), at the upper end of what a cold, ~1 M♃ giant with a ~30 M⊕ core has (about 0.95–1.0 R♃). Its mean density is about 1.33 g/cm³ from its stated mass and radius. Interior models suggest a ~30 M⊕ heavy-element core.
 
 The atmosphere is primarily composed of molecular hydrogen (H₂) and helium (He), with trace constituents such as methane (CH₄), ammonia (NH₃), water vapor (H₂O), and a suite of photochemical products. Deep layers contain cloud decks of various condensates (e.g., water, sulfides, alkali salts), while the upper atmosphere hosts hazes produced by photolysis of methane and other hydrocarbons.
 

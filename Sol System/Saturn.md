@@ -50,7 +50,7 @@ Saturn is the second-largest planet, a hydrogen–helium giant so light that it 
 | Sidereal rotation | 0.444 d |
 | Known moons | 274 |
 | Mass | 95.16 M⊕ (5.683×10²⁶ kg) |
-| Mean radius | 58232 km (9.140 R⊕) |
+| Mean radius | 9.140 R⊕ (58232 km) |
 | Bulk density | 0.687 g/cm³ |
 | Surface gravity | 11.19 m/s² |
 | Escape velocity | 36.09 km/s |

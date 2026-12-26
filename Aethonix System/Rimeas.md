@@ -102,7 +102,7 @@ Navy noon skies, yellow-orange twilight and blue-tinted shadows remain the visua
 Approximately 40–50% of the surface is covered by liquid or frozen water, often trapped in subglacial lakes, briny fissures, or permafrost. Open water bodies exist primarily near equatorial rift basins during seasonal thaws. Precipitation takes the form of freezing rain, brine fog, or low-density snow. Terraforming initiatives have seeded several valley lakes with microbial biomass to test biosphere retention under native conditions.
 
 ## Moons
-Rimeas has two natural satellites: **Esau**, a large moon roughly 1 lunar mass, and **Jacob**, a smaller companion at ~0.2 lunar mass. Both moons are inert and uninhabited. Their torques and tides contribute to the spin–orbit environment, without proving long-term obliquity stabilization solely from their masses. Esau is tidally locked and visible from the surface as a pale, cratered disk.
+Rimeas has two natural satellites: **Esau**, a large moon of 0.0123 M⊕ (1 lunar mass), and **Jacob**, a smaller companion of ~0.0025 M⊕ (0.2 lunar masses). Both moons are inert and uninhabited. Their torques and tides contribute to the spin–orbit environment, without proving long-term obliquity stabilization solely from their masses. Esau is tidally locked and visible from the surface as a pale, cratered disk.
 
 ## Glaciumite
 Main article: [[Glaciumite]].
@@ -138,8 +138,8 @@ The supplied reference is **Aethonix Planetary Survey, 2294**. No external publi
 
 Axes and periods are nominal initial reference elements, not invariant osculating values. Masses and radii not otherwise specified are declared model inputs, described under Physical basis on [[Aethonix System]]. Short orbital screens omit tides, spin and oblateness and do not establish four-billion-year stability or resonant-angle libration.
 
-Jacob is the inner 0.2-lunar-mass moon at 140,000 km; Esau is the 1-lunar-mass moon at 300,000 km. Axes are new nominal architecture inputs. The adopted reference census remains approximately 250,000 people; no later growth is invented. Mid-24th-century industrial settlement under the Aethonix Colonial Development Accord follows discovery in 2294. The contemporary shared setting epoch is year 3000 where a present date is needed.
+Jacob is the inner 0.0025-M⊕ (0.2-lunar-mass) moon at 140,000 km; Esau is the 0.0123-M⊕ (1-lunar-mass) moon at 300,000 km. Axes are new nominal architecture inputs. The adopted reference census remains approximately 250,000 people; no later growth is invented. Mid-24th-century industrial settlement under the Aethonix Colonial Development Accord follows discovery in 2294. The contemporary shared setting epoch is year 3000 where a present date is needed.
 
 ## Physical basis
 
-Rimeas's moons are Jacob (0.2 lunar masses, 140,000 km) and Esau (1 lunar mass, 300,000 km). A near-Earth oxygen partial pressure (about 0.208 atm) does not remove the 4-atm total pressure, nitrogen and CO₂ loading, dust or local chemical hazards, so the field systems and sealed vehicles are fictional infrastructure design, not an exposure or decompression protocol. The 2–7 °C target is a greenhouse target under about 0.569 Earth flux. The atmosphere table and screens are on [[Aethonix System]] under Physical basis.
+Rimeas's moons are Jacob (0.0025 M⊕, or 0.2 lunar masses, 140,000 km) and Esau (0.0123 M⊕, or 1 lunar mass, 300,000 km). A near-Earth oxygen partial pressure (about 0.208 atm) does not remove the 4-atm total pressure, nitrogen and CO₂ loading, dust or local chemical hazards, so the field systems and sealed vehicles are fictional infrastructure design, not an exposure or decompression protocol. The 2–7 °C target is a greenhouse target under about 0.569 Earth flux. The atmosphere table and screens are on [[Aethonix System]] under Physical basis.

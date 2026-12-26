@@ -50,7 +50,7 @@ Pluto is the best-known dwarf planet, a world of nitrogen, methane and water ice
 | Sidereal rotation | 6.387 d (retrograde) |
 | Known moons | 5 |
 | Mass | 0.002181 M⊕ (1.302×10²² kg) |
-| Mean radius | 1188.3 km (0.187 R⊕) |
+| Mean radius | 0.187 R⊕ (1188.3 km) |
 | Bulk density | 1.853 g/cm³ |
 | Surface gravity | 0.62 m/s² |
 | Escape velocity | 1.21 km/s |

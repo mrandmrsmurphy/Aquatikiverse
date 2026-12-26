@@ -48,14 +48,14 @@ cover: "Virans_green_mini-neptune.png"
 | Eccentricity | ~0 |
 | Period | 7.7414 days |
 | Inclination | ~0° |
-| Mean radius | 3.84 R🜨 (24,464.6 km) |
+| Mean radius | 3.84 R⊕ (24,464.6 km) |
 | Equatorial radius | 24,464.6 km |
 | Polar radius | ~24,200 km |
 | Flattening | ~0.011 |
 | Circumference | ~153,700 km (equatorial) |
 | Surface area | ~7.52×10⁹ km² |
 | Volume | ~6.15×10¹³ km³ |
-| Mass | 13.0 M🜨 (7.76×10²⁵ kg) |
+| Mass | 13.0 M⊕ (7.76×10²⁵ kg) |
 | Density | ~1.26 g/cm³ |
 | Gravity at 1 bar | 8.66 m/s² (0.88 g at 1 bar level) |
 | Escape velocity | 20.58 km/s |
@@ -63,14 +63,14 @@ cover: "Virans_green_mini-neptune.png"
 | Axial tilt | ~0° (tidally locked) |
 | Rotation velocity | 0.2298 km/s (equatorial) |
 | Orbital velocity | 46.3754 km/s |
-| Stellar flux | 0.1331 F🜨 |
+| Stellar flux | 0.1331 F⊕ |
 | Equilibrium temperature | ~145 K (equilibrium) |
 | Atmosphere composition | H₂, He, CH₄, N₂, hydrocarbons, hazes |
 | Albedo | ~0.45 |
 | Named after | Viridian |
 | Adjectives | Viranian |
 
-**Virans** is a green, methane-rich mini-Neptune orbiting the ultracool red dwarf [[Stellula]] at a distance of 0.0330 AU. With a mass of 13.0 M🜨 and a radius of 3.84 R🜨, it lies just beyond the system's frost line and receives about 0.1331 F🜨 from Stellula. Virans is tidally locked to its star and completes one orbit every 7.7414 days.
+**Virans** is a green, methane-rich mini-Neptune orbiting the ultracool red dwarf [[Stellula]] at a distance of 0.0330 AU. With a mass of 13.0 M⊕ and a radius of 3.84 R⊕, it lies just beyond the system's frost line and receives about 0.1331 F⊕ from Stellula. Virans is tidally locked to its star and completes one orbit every 7.7414 days.
 
 The planet is encircled by a compact system of five moons. Three of these – Eirene, Pelagis and Thalure – form a 1:2:4 Laplace resonance chain whose repeating conjunctions provide a natural timekeeping system for observers elsewhere in the [[Stellula System]]. From the surfaces of [[Tito]] and [[Harth]], Virans appears as a pale green disk in the sky, sometimes accompanied by its largest moon Thalure as a faint companion.
 
@@ -88,7 +88,7 @@ Virans orbits just beyond the system's frost line at ≈0.0325 AU (where the equ
 
 ## Physical characteristics
 
-With 13.0 M🜨 and radius 3.84 R🜨, Virans has a mean density of ~1.26 g/cm³, consistent with a rock–ice core enveloped by a thick hydrogen–helium atmosphere enriched in heavier volatiles. A Neptune-like composition of this mass would be about 3.3 R⊕, so the larger radius needs a hydrogen–helium envelope of roughly 5–10% of the mass (an estimate from published mass–radius relations, not recomputed). The surface gravity at the reference 1-bar level is 8.66 m/s² (~0.88 g), and the escape velocity from that level is about 20.58 km/s.
+With 13.0 M⊕ and radius 3.84 R⊕, Virans has a mean density of ~1.26 g/cm³, consistent with a rock–ice core enveloped by a thick hydrogen–helium atmosphere enriched in heavier volatiles. A Neptune-like composition of this mass would be about 3.3 R⊕, so the larger radius needs a hydrogen–helium envelope of roughly 5–10% of the mass (an estimate from published mass–radius relations, not recomputed). The surface gravity at the reference 1-bar level is 8.66 m/s² (~0.88 g), and the escape velocity from that level is about 20.58 km/s.
 
 Virans's equilibrium temperature, given its stellar flux and assumed Bond albedo ~0.45, is ~145 K. Internal heat and atmospheric circulation raise temperatures in the lower atmosphere above this value, particularly on the permanent dayside, while the nightside upper atmosphere cools efficiently to space.
 

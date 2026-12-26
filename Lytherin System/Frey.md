@@ -47,11 +47,11 @@ cover: "View_from_the_moon_of_B_or_Frey.png"
 | Eccentricity | 0.005 |
 | Period | 1733.7 days (orbital), ~10 hours (rotation) |
 | Inclination | ~1.2° |
-| Mean radius | 10 R⊕ |
+| Mean radius | 0.89 R♃ (10 R⊕) |
 | Surface area | 5.10×10¹⁶ m² |
 | Volume | 1.08×10²⁴ m³ |
 | Density | 1,764 kg/m³ |
-| Mass | 320 M⊕ |
+| Mass | 1.01 M♃ (320 M⊕) |
 | Surface grav | 31.5 m/s² |
 | Escape velocity | 63.28 km/s |
 | Albedo | ~0.41 |
@@ -59,10 +59,10 @@ cover: "View_from_the_moon_of_B_or_Frey.png"
 
 The inhabited moons form part of Lytherin’s manufactured architecture. The stellar components are Lytherin A and B; the giants are Freya and Frey.
 
-Frey is the outer of the two dominant gas giants in the Lytherin System, orbiting the twin F-type stars that define the system’s high-luminosity but short-lived character. Slightly more massive than its inner counterpart Freya, Frey occupies a colder, more subdued position within the circumbinary architecture. With a mass of approximately 320 Earth masses, it hosts five habitable moons (Frey 1 through Frey 5), each of which contributes to the cultural, religious, and political structure of the Lytherin Empire. These moons form the outer half of the imperial duality, producing half of the royal lineage and serving as the counterpart in the system's rotating capital cycle.
+Frey is the outer of the two dominant gas giants in the Lytherin System, orbiting the twin F-type stars that define the system’s high-luminosity but short-lived character. Slightly more massive than its inner counterpart Freya, Frey occupies a colder, more subdued position within the circumbinary architecture. With a mass of approximately 1.01 Jupiter masses (320 Earth masses), it hosts five habitable moons (Frey 1 through Frey 5), each of which contributes to the cultural, religious, and political structure of the Lytherin Empire. These moons form the outer half of the imperial duality, producing half of the royal lineage and serving as the counterpart in the system's rotating capital cycle.
 
 ## Physical Characteristics
-Frey has an equatorial radius of approximately 63,700 km (10 R⊕) and a mass of 320 M⊕. Its nearly circular orbit at 4.205 AU places it beyond Freya but within a dynamically stable circumbinary zone. Its orbital eccentricity is minimal (0.005), and it completes one revolution approximately every 4.7467 Earth-years. Like Freya, Frey rotates rapidly—approximately every 10 hours.
+Frey has an equatorial radius of approximately 63,700 km (0.89 R♃, 10 R⊕) and a mass of 1.01 M♃ (320 M⊕). Its nearly circular orbit at 4.205 AU places it beyond Freya but within a dynamically stable circumbinary zone. Its orbital eccentricity is minimal (0.005), and it completes one revolution approximately every 4.7467 Earth-years. Like Freya, Frey rotates rapidly—approximately every 10 hours.
 
 ## Atmosphere and Meteorology
 Frey’s visual and meteorological features are more muted than those of Freya. Its atmosphere contains:
@@ -129,4 +129,4 @@ All moons in a cluster receive nearly the same mean direct stellar flux: 1.210 E
 
 ## Physical basis
 
-Frey orbits at 4.205 AU with a period of 4.7467 yr (1733.7 days), a mass of 320 M⊕ and a radius of 10 R⊕, and receives 0.622 Earth flux; e = 0.005 gives apsides of 4.183975 and 4.226025 AU. Each adjacent pair of its five moons targets a 5:2 period ratio, and the outermost moon at 8,058,819 km lies at about 0.278 of the cluster's roughly 29.01-million-km Hill radius, a less crowded layout that keeps all five inhabited worlds. Nominal initial eccentricities in the screens are 0.003 and are not claimed to stay constant. With $k_2/Q$ = 0.003 and e = 0.02 the inner moon receives about 5.30 W/m² of tidal heat, which scales as $e^2$; the wider 700,000-km inner moon eases this compared with a closer candidate. The system-wide screens, resonance limits and tidal sensitivity are under Physical basis on [[Lytherin System]].
+Frey orbits at 4.205 AU with a period of 4.7467 yr (1733.7 days), a mass of 1.01 M♃ (320 M⊕) and a radius of 0.89 R♃ (10 R⊕), and receives 0.622 Earth flux; e = 0.005 gives apsides of 4.183975 and 4.226025 AU. Each adjacent pair of its five moons targets a 5:2 period ratio, and the outermost moon at 8,058,819 km lies at about 0.278 of the cluster's roughly 29.01-million-km Hill radius, a less crowded layout that keeps all five inhabited worlds. Nominal initial eccentricities in the screens are 0.003 and are not claimed to stay constant. With $k_2/Q$ = 0.003 and e = 0.02 the inner moon receives about 5.30 W/m² of tidal heat, which scales as $e^2$; the wider 700,000-km inner moon eases this compared with a closer candidate. The system-wide screens, resonance limits and tidal sensitivity are under Physical basis on [[Lytherin System]].

@@ -51,7 +51,7 @@ Jupiter is the largest planet, a giant ball of hydrogen and helium with more tha
 | Sidereal rotation | 0.4135 d |
 | Known moons | 95 |
 | Mass | 317.8 M⊕ (1.898×10²⁷ kg) |
-| Mean radius | 69911 km (10.973 R⊕) |
+| Mean radius | 10.973 R⊕ (69911 km) |
 | Bulk density | 1.326 g/cm³ |
 | Surface gravity | 25.92 m/s² |
 | Escape velocity | 60.20 km/s |

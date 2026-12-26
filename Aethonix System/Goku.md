@@ -75,7 +75,7 @@ Image description: Flying amphibians and semi-aquatic lifeforms on a shallow sho
 | axial tilt | ~11° |
 | atmosphere | N₂74.9%, O₂24%, Ar1.029%, CO₂0.07%, Kr/other 0.001%; CH₄ below survey reporting threshold |
 | surface water | ~84% |
-| moons | 2 (0.7 and 0.4 lunar masses) |
+| moons | 2 (0.0086 and 0.0049 M⊕; 0.7 and 0.4 lunar masses) |
 
 **Goku** is the third planet in the [[Aethonix System]], located at 1.345 AU from its central binary stars. With surface conditions remarkably close to those of Earth, Goku is widely considered one of the most naturally habitable exoplanets yet discovered. It features a dense, oxygen-rich atmosphere, shallow sunlit seas, and a stable global climate — all of which contribute to its extraordinary biological productivity. The planet’s surface is ~84% ocean, dominated by estuarine shallows, reef islands, and archipelagos that support dense, trophically layered ecosystems. Total insolation is slightly below Earth’s (≈0.94 S⊕), but high ocean coverage and shallow seafloors more than compensate in biological output.
 
@@ -126,8 +126,8 @@ Total pressure: 1.3 atm. Fractions are a normalized reference dry mixture; varia
 
 Axes and periods are nominal initial reference elements, not invariant osculating values. Masses and radii not otherwise specified are declared model inputs, described under Physical basis on [[Aethonix System]]. Short orbital screens omit tides, spin and oblateness and do not establish four-billion-year stability or resonant-angle libration.
 
-Gohan is assigned the larger 0.7-lunar mass and inner orbit; Goten the 0.4-lunar mass and outer orbit. That name-to-mass mapping is an explicit new reference choice. The wider near 3:1 spacing replaces the unsolved source 3:2 arrangement; an actual librating resonance is not established by the period ratio. Local tidal phases, salinity, basin resonances and spawning clocks need not be identical across the planet. Shallow-light productivity also requires nutrient delivery, recycling and carbon/oxygen budgets.
+Gohan is assigned the larger mass (0.0086 M⊕, 0.7 lunar masses) and inner orbit; Goten the smaller mass (0.0049 M⊕, 0.4 lunar masses) and outer orbit. That name-to-mass mapping is an explicit new reference choice. The wider near 3:1 spacing replaces the unsolved source 3:2 arrangement; an actual librating resonance is not established by the period ratio. Local tidal phases, salinity, basin resonances and spawning clocks need not be identical across the planet. Shallow-light productivity also requires nutrient delivery, recycling and carbon/oxygen budgets.
 
 ## Physical basis
 
-Goku's two moons, Gohan (0.7 lunar masses, 180,000 km) and Goten (0.4 lunar masses, about 374,415 km), have a period ratio near 3:1 with no libration claim, and a compact source-sized 3:2 hypothesis was unstable in the screens. The 1.3-atm reference has a pO₂ of about 0.312 atm. The atmosphere table and screens are on [[Aethonix System]] under Physical basis.
+Goku's two moons, Gohan (0.0086 M⊕, or 0.7 lunar masses, 180,000 km) and Goten (0.0049 M⊕, or 0.4 lunar masses, about 374,415 km), have a period ratio near 3:1 with no libration claim, and a compact source-sized 3:2 hypothesis was unstable in the screens. The 1.3-atm reference has a pO₂ of about 0.312 atm. The atmosphere table and screens are on [[Aethonix System]] under Physical basis.

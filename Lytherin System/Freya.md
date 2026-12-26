@@ -54,15 +54,15 @@ cover: "Gas_Giant_Called_Freya.png"
 | Inclination | ~1° |
 | Albedo | ~0.48 |
 | Temperature | Irradiation equilibrium ~238 K at Bond albedo 0.48; cloud-layer temperatures vary |
-| Mean radius | 10 R⊕ |
-| Mass | 300 M⊕ |
+| Mean radius | 0.89 R♃ (10 R⊕) |
+| Mass | 0.94 M♃ (300 M⊕) |
 
 The four inhabited moons retain their distinct cultures within Lytherin’s manufactured architecture. Stellar names Lytherin A/B refer to the stars; the giant is Freya.
 
-Freya is a massive gas giant in the Lytherin star system, orbiting the circumbinary pair of F-type stars that define the system’s luminous and short-lived main-sequence nature. As one of the two great planetary anchors of the Lytherin Empire, Freya serves as both a physical and cultural fulcrum. With a mass of approximately 300 Earth masses and a radius of 10 Earth radii, Freya supports an intricate system of moons, four of which are habitable and densely colonized. These moons—Freya 1 through Freya 4—form the heart of the Empire’s ceremonial half, supplying half the imperial lineage and sharing rotational custody of the migrating capital.
+Freya is a massive gas giant in the Lytherin star system, orbiting the circumbinary pair of F-type stars that define the system’s luminous and short-lived main-sequence nature. As one of the two great planetary anchors of the Lytherin Empire, Freya serves as both a physical and cultural fulcrum. With a mass of approximately 0.94 Jupiter masses (300 Earth masses) and a radius of 0.89 Jupiter radii (10 Earth radii), Freya supports an intricate system of moons, four of which are habitable and densely colonized. These moons—Freya 1 through Freya 4—form the heart of the Empire’s ceremonial half, supplying half the imperial lineage and sharing rotational custody of the migrating capital.
 
 ## Physical Characteristics
-Freya is a high-mass gas giant with an equatorial radius of approximately 63,700 kilometers and an estimated mass of 300 Earth masses. Its orbit at 3.015 AU places it well within the circumbinary stable zone of the Lytherin system. Its orbital eccentricity is low (~0.004), and the planet completes one orbit every 1052.6 Earth days. Freya rotates rapidly, completing a full rotation approximately every 10 hours.
+Freya is a high-mass gas giant with an equatorial radius of approximately 63,700 kilometers and an estimated mass of 0.94 Jupiter masses. Its orbit at 3.015 AU places it well within the circumbinary stable zone of the Lytherin system. Its orbital eccentricity is low (~0.004), and the planet completes one orbit every 1052.6 Earth days. Freya rotates rapidly, completing a full rotation approximately every 10 hours.
 
 ## Atmosphere and Meteorology
 Freya’s atmosphere is stratified, with relatively transparent upper viewing windows and thin photochemical haze. Deeper ammonium-hydrosulfide and water-cloud layers depend on the atmospheric temperature–pressure profile. Ammonia is present chemically but is not presumed to condense into an upper cloud at every temperature. The planet’s coloration is marked by vivid banding: 14 distinct atmospheric bands of reddish, tan, and bluish hues—caused by complex sulfur and hydrocarbon chemistry.
@@ -129,4 +129,4 @@ All moons in a cluster receive nearly the same mean direct stellar flux: 1.210 E
 
 ## Physical basis
 
-Freya orbits at 3.015 AU with a period of 2.8819 yr (1052.6 days), a mass of 300 M⊕ and a radius of 10 R⊕, and receives 1.210 Earth flux; e = 0.004 gives apsides of 3.00294 and 3.02706 AU. Each adjacent pair of its four moons targets a 5:2 period ratio, and the outermost moon at 5,000,000 km lies at about 0.246 of the cluster's roughly 20.35-million-km Hill radius, a less crowded layout that keeps all four inhabited worlds. Nominal initial eccentricities in the screens are 0.003 and are not claimed to stay constant. With $k_2/Q$ = 0.003 and e = 0.02 the inner moon receives about 1.66 W/m² of tidal heat, which scales as $e^2$. The system-wide screens, resonance limits and tidal sensitivity are under Physical basis on [[Lytherin System]].
+Freya orbits at 3.015 AU with a period of 2.8819 yr (1052.6 days), a mass of 0.94 M♃ (300 M⊕) and a radius of 0.89 R♃ (10 R⊕), and receives 1.210 Earth flux; e = 0.004 gives apsides of 3.00294 and 3.02706 AU. Each adjacent pair of its four moons targets a 5:2 period ratio, and the outermost moon at 5,000,000 km lies at about 0.246 of the cluster's roughly 20.35-million-km Hill radius, a less crowded layout that keeps all four inhabited worlds. Nominal initial eccentricities in the screens are 0.003 and are not claimed to stay constant. With $k_2/Q$ = 0.003 and e = 0.02 the inner moon receives about 1.66 W/m² of tidal heat, which scales as $e^2$. The system-wide screens, resonance limits and tidal sensitivity are under Physical basis on [[Lytherin System]].

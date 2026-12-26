@@ -5,10 +5,9 @@ tags:
   - "planetary-systems"
   - "binary-stars"
   - "systems/altmania"
-star: "Two: [[Altmania"
-radius_earth: 67.7027
+star: "[[Altmania]]"
 system_mass_sun: 1.3
-luminosity_sun: 0.1
+luminosity_sun: 0.3
 age_gyr: 3
 semimajor_au: 15
 eccentricity: 0.04
@@ -95,8 +94,8 @@ Overall, the Altmania system represents a dynamically quiet, long-lived environm
 | Nasia | Stephanie | 2.6×10⁻⁴ M⊕ | 50,000 km | 20°, prograde | 0.003 | 1.263 d |
 | Nasia | Natia | 0.015 M⊕ | 150,000 km | 5°, prograde | 0.003 | 6.515 d |
 | Nasia | Kathy | 1.5×10⁻⁵ M⊕ | 330,000 km | 175°, retrograde | 0.003 | 21.412 d |
-| Dunamas | Minor moon | 0.3 lunar masses | 120,000 km | 175°, retrograde | 0.003 | 4.665 d |
-| Dunamas | Major moon | 0.8 lunar masses | 260,000 km | 1°, prograde | 0.003 | 14.833 d |
+| Dunamas | Minor moon | 0.0037 M⊕ (0.3 lunar masses) | 120,000 km | 175°, retrograde | 0.003 | 4.665 d |
+| Dunamas | Major moon | 0.0098 M⊕ (0.8 lunar masses) | 260,000 km | 1°, prograde | 0.003 | 14.833 d |
 
 A both-prograde Dunamian layout and a wider Nasian outer layout produced escapes, close approaches or large excursions in the screens, which is why the tighter, counter-orbiting arrangements are used; they are working references, not stability proofs. Iodulon's small moon has a working 160-km radius (density about 3.48 g/cm³), a newly specified parameter, not a measured object; its observatory and foundry need confined life support, managed volatile stocks and cold storage, and tidal stress modulation is distinct from an uncalculated dominant vent heat source. Dunamas's working moon radii at lunar density are 1613 and 1163 km, subtending about 0.71° (major) and 1.11° (minor); eclipse opportunities follow real conjunctions, planes and local visibility, and all six moon periods are sidereal Kepler comparisons, with stellar forcing producing osculating variations. The 14,000–20,000-km ring (2.09–2.98 planetary radii, young, ice-poor and rocky) keeps an inclined ringed appearance in a near-equatorial reference plane with latitude-dependent surface visibility; optical depth, particle size, mass, strength, spreading and drag, and outer moonlet accretion are unsolved, and no perpetual ring lifetime is assumed. The present 25-hour Nasia and Dunamas spins and the 20-hour Thionis spin rest on weak-dissipation working histories ($k_2$ ≈ 0.3 and an effective Q of order 10,000 are illustrative, not measured); retrograde tidal decay, stellar spin torques, moon migration and obliquity resonances need a full coupled evolution, and nothing in a short point-mass screen certifies a 3-Gyr moon system.
 

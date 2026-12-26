@@ -44,13 +44,13 @@ cover: "Francescan_Fog.png"
 | Eccentricity | ≈0.01 |
 | Period | ≈320 days |
 | Inclination | ≈0.01° to the system reference plane (provisional) |
-| Mean radius | ≈1.06 R🜨 |
-| Mass | ≈1.07 M🜨 |
+| Mean radius | ≈1.06 R⊕ |
+| Mass | ≈1.07 M⊕ |
 | Density | ≈4.95 g/cm³ |
-| Surface gravity | ≈0.95 g🜨 |
+| Surface gravity | ≈0.95 g⊕ |
 | Sidereal day | 51 h |
 | Axial tilt | Low, provisionally ≈5° |
-| Stellar flux | ≈1.0 F🜨 |
+| Stellar flux | ≈1.0 F⊕ |
 | Temperature | 275–290 K |
 | Surface pressure | 1.2 atm |
 | Atmosphere composition | Dry air approximately 78.8% N₂, 19.5% O₂, 600 ppm CO₂, 10 ppm CH₄, balance Ar and other trace gases. H₂O varies with temperature and humidity. |

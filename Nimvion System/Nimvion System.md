@@ -95,7 +95,7 @@ The **Saphon Ring** is an inner circumstellar debris structure between 0.12 and 
 - Radial extent: 0.12–0.22 AU
 - Mean Bond albedo: >0.6
 - Dominant grain sizes: sub-micron to ~10 μm
-- Estimated solid mass: ≳0.03 M🜨 (with uncertainty depending on unseen large bodies)
+- Estimated solid mass: ≳0.03 M⊕ (with uncertainty depending on unseen large bodies)
 
 The persistent dust is dominated by crystalline silicates and other refractory minerals. Incoming bodies can briefly supply water ice, ammonia hydrates, CO₂, and CH₃OH, which sublime as they enter the warm inner system. Collisions supply refractory fragments after volatile coatings are lost.
 
@@ -130,7 +130,7 @@ Bodies in the Silver Fringe span a range of albedos and compositions, from dark 
 
 Main article: [[Aurion and Argyra]]
 
-At 4.1 AU, the gas giants [[Aurion and Argyra]] share a common semimajor axis in a Trojan configuration with Aurion leading Argyra by about 60°. Aurion (leading) has a mass of ~200 M🜨 and exhibits golden, sulfur-influenced cloud decks and a faint dark ring. Argyra (trailing) has a mass of ~150 M🜨, a silvery high-albedo atmosphere, and a prominent icy ring system.
+At 4.1 AU, the gas giants [[Aurion and Argyra]] share a common semimajor axis in a Trojan configuration with Aurion leading Argyra by about 60°. Aurion (leading) has a mass of ~0.63 M♃ (200 M⊕) and exhibits golden, sulfur-influenced cloud decks and a faint dark ring. Argyra (trailing) has a mass of ~0.47 M♃ (150 M⊕), a silvery high-albedo atmosphere, and a prominent icy ring system.
 
 Their combined gravity shapes the proposed Silver Fringe and modifies the inward flux from the Mirrorband.
 

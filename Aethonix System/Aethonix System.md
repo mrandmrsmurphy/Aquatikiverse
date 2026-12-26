@@ -65,7 +65,7 @@ Thalor and Rimeas use lower reference eccentricities 0.02, preserving their axes
 
 *A temperate deciduous forest scene on Velora*
 
-[[Velora]] follows the fuller **62% land/38% water** account. It retains 80° tilt, 22-hour day, 0.91 atm and ~291 K mean target, reflective clouds/terrain and a1.1-lunar-mass satellite. Seasonal ocean/land contrasts, forests/grasslands, moving rain belts, polar summer melt-seas, dark winters and geothermal refugia remain. Annual-mean insolation can favor the poles rather than impose Earthlike warm-equator/cold-pole zoning. The revised lunar model and precession calculation do not establish automatic permanent tilt stabilization.
+[[Velora]] follows the fuller **62% land/38% water** account. It retains 80° tilt, 22-hour day, 0.91 atm and ~291 K mean target, reflective clouds/terrain and a 0.0135-M⊕ (1.1-lunar-mass) satellite. Seasonal ocean/land contrasts, forests/grasslands, moving rain belts, polar summer melt-seas, dark winters and geothermal refugia remain. Annual-mean insolation can favor the poles rather than impose Earthlike warm-equator/cold-pole zoning. The revised lunar model and precession calculation do not establish automatic permanent tilt stabilization.
 
 ### Goku and its biosphere
 
@@ -234,10 +234,10 @@ Goku's pO₂ of about 0.312 atm keeps its fire and physiology significance, whil
 
 **Satellites.** All named moons remain. The masses, radii and axes below are declared modeling choices, not measurements, and the multi-moon screens required wider spacing for Goku, Noctilux and Thalor.
 
-- Velora: the unnamed 1.1-lunar-mass moon at 300,000 km, radius unspecified.
-- Goku: Gohan (0.7 lunar masses) at 180,000 km and Goten (0.4 lunar masses) at about 374,415 km; the name-to-mass assignment is an adoption choice, and the period ratio is near 3:1 with no libration claim.
+- Velora: the unnamed 0.0135-M⊕ (1.1-lunar-mass) moon at 300,000 km, radius unspecified.
+- Goku: Gohan (0.0086 M⊕, or 0.7 lunar masses) at 180,000 km and Goten (0.0049 M⊕, or 0.4 lunar masses) at about 374,415 km; the name-to-mass assignment is an adoption choice, and the period ratio is near 3:1 with no libration claim.
 - Thalor: Caelis, Tamar and Nerith near 3:1 and 3:1, with Nerith's 20-local-day (18.33 Earth-day) orbit preserved; Caelis's radius is chosen for an apparent diameter of about 1°, and Velka stays outer, smallest in volume and inclined and eccentric, though not automatically the largest instantaneous eccentricity under perturbations.
-- Rimeas: Jacob (0.2 lunar masses) at 140,000 km and Esau (1 lunar mass) at 300,000 km.
+- Rimeas: Jacob (0.0025 M⊕, or 0.2 lunar masses) at 140,000 km and Esau (0.0123 M⊕, or 1 lunar mass) at 300,000 km.
 - Noctilux: Narela at 180,000 km, Lunara at 400,000 km, Thyxis at 1,200,000 km and Boril at 3,000,000 km. Narela (0.03 M⊕) and Lunara (0.086 M⊕) have source masses, and Thyxis (0.003 M⊕) and Boril (0.001 M⊕) have nominal masses with radii unspecified.
 - Cryodon: the listed major sizes are radii, with model mean densities of 1.8–2.5 g/cm³: Evara 350,000 km, Halix 700,000 km, Vesca 1.3 million km, Zhenya 2.3 million km, Myrrh 4 million km and the eccentric retrograde Roqan 7 million km.
 - Tsurai: the listed major sizes are radii, with model mean densities of 1.5–2.5 g/cm³: Aurenne 0.5 million km, Halego 0.8 million km, Mizari 1.3 million km, Keltra 2.2 million km, Iphrix 3.8 million km at about 30° and the eccentric retrograde Droven 8 million km. A literal 0.1–0.5 AU-equivalent axis would partly exceed the roughly 0.289 AU Hill scale.

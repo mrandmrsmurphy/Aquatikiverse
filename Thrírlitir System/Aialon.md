@@ -134,7 +134,7 @@ Once the atmosphere reached near-breathable conditions and liquid water became w
 
 ## Moon and tides
 
-Aialon has a single small natural satellite on a prograde orbit at 250,000 km, about 12% of the planet's Hill radius and well outside its Roche limit (about 18,200 km for a rocky body). It is a small rocky body of about 1.0×10²² kg (0.19% of Aialon's mass, 0.14 lunar masses) with a radius of about 930 km (rocky density 3.0 g/cm³) and a surface gravity of about 0.78 m/s². It orbits in 15.4 days and appears 0.43° across (about 80% of the Moon's apparent size from Earth). It provides:
+Aialon has a single small natural satellite on a prograde orbit at 250,000 km, about 12% of the planet's Hill radius and well outside its Roche limit (about 18,200 km for a rocky body). It is a small rocky body of about 0.0017 M⊕ (0.14 lunar masses, 1.0×10²² kg; 0.19% of Aialon's mass) with a radius of about 930 km (rocky density 3.0 g/cm³) and a surface gravity of about 0.78 m/s². It orbits in 15.4 days and appears 0.43° across (about 80% of the Moon's apparent size from Earth). It provides:
 
 - Regular, moderate **ocean tides**: about 0.17 m of equilibrium lunar tide (roughly half Earth's lunar tide), with the star adding about 0.05 m, which aids coastal nutrient mixing.
 - Weak but non-negligible **tidal heating** in shallow seas and estuaries.

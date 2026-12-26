@@ -53,11 +53,11 @@ Image description: A blue-green ice giant with faint pastel bands and a large st
 | Eccentricity | 0.02 |
 | Period | 11.081 years |
 | Inclination | 2° |
-| Mean radius | 28,000 km |
+| Mean radius | 4.4 R⊕ (28,000 km) |
 | Surface area | 9.85×10⁹ km² |
 | Volume | 9.2×10¹³ km³ |
 | Density | 1.10 g/cm³ |
-| Mass | 1.015×10²⁶ kg |
+| Mass | 17 M⊕ (1.015×10²⁶ kg) |
 | Surface grav | 8.6 m/s² |
 | Escape velocity | 22.0 km/s |
 | Albedo | 0.4 |

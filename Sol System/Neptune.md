@@ -50,7 +50,7 @@ Neptune is the outermost planet, a deep-blue ice giant with the fastest winds in
 | Sidereal rotation | 0.6713 d |
 | Known moons | 16 |
 | Mass | 17.15 M⊕ (1.024×10²⁶ kg) |
-| Mean radius | 24622 km (3.865 R⊕) |
+| Mean radius | 3.865 R⊕ (24622 km) |
 | Bulk density | 1.638 g/cm³ |
 | Surface gravity | 11.27 m/s² |
 | Escape velocity | 23.56 km/s |

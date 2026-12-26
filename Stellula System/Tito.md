@@ -51,14 +51,14 @@ cover: "Tito_water_world.jpg"
 | Period | 1.1366 days |
 | Inclination | ~0° |
 | Classification | Water-rich super-Earth (ocean world), tidally locked |
-| Mean radius | 2.8 R🜨 (17,838.8 km) |
+| Mean radius | 2.8 R⊕ (17,838.8 km) |
 | Equatorial radius | 17,838.8 km |
 | Polar radius | ~17,732 km |
 | Flattening | ~0.006 |
 | Circumference | ~112,084 km |
 | Surface area | ~4.00×10⁹ km² |
 | Volume | ~2.38×10¹³ km³ |
-| Mass | 10.2 M🜨 (6.09×10²⁵ kg) |
+| Mass | 10.2 M⊕ (6.09×10²⁵ kg) |
 | Density | 2.56 g/cm³ |
 | Surface gravity | 12.78 m/s² (1.30 g) |
 | Escape velocity | 21.35 km/s |
@@ -66,7 +66,7 @@ cover: "Tito_water_world.jpg"
 | Axial tilt | ~0° (tidally locked) |
 | Rotation velocity | ~1.141 km/s (equatorial) |
 | Orbital velocity | 87.906 km/s |
-| Stellar flux | 1.719 F🜨 |
+| Stellar flux | 1.719 F⊕ |
 | Surface temperature | ~320 K (global mean; ~334 K substellar) |
 | Surface pressure | 1.7 atm (at the ocean and ice surface) |
 | Water inventory | tens of percent of the mass; global ocean ~100–200 km deep over high-pressure ice |
@@ -76,7 +76,7 @@ cover: "Tito_water_world.jpg"
 | Named after | Titan |
 | Adjectives | Titonian |
 
-**Tito** is a tidally locked, water-rich super-Earth orbiting the ultracool red dwarf [[Stellula]] at a distance of 0.009184 AU. With a mass of 10.2 M🜨 and a radius 2.8 times that of Earth, Tito is one of the most massive rocky worlds in the [[Stellula System]]. It completes an orbit every 1.1366 days and always presents the same hemisphere to its star.
+**Tito** is a tidally locked, water-rich super-Earth orbiting the ultracool red dwarf [[Stellula]] at a distance of 0.009184 AU. With a mass of 10.2 M⊕ and a radius 2.8 times that of Earth, Tito is one of the most massive rocky worlds in the [[Stellula System]]. It completes an orbit every 1.1366 days and always presents the same hemisphere to its star.
 
 At some point in its history, human colonists arrived and established large-scale settlements on the thick ice sheet that covers Tito's permanent nightside, engineering breathable air in settlements within a dense atmosphere and building a planet-spanning network of power lines, transport arcs and illuminated infrastructure along the terminator and dark hemisphere. The glow of these installations is visible from orbit and from the neighboring planet [[Harth]], where developing cultures eventually interpret Tito's night-side lights as evidence of distant sky spirits, giving rise to an "Airplane Cult" focused on the bright, patterned world overhead.
 
@@ -86,13 +86,13 @@ Tito orbits Stellula at 0.009184 AU with a nearly circular orbit (eccentricity �
 
 Tidal forces from Stellula have synchronized Tito's rotation with its orbital motion, so its sidereal day equals its year. The same hemisphere always faces the star, creating a permanent dayside centered on the substellar point and a permanent nightside centered on the anti-stellar point. The equatorial rotation speed at the surface is ~1.141 km/s, modest compared to the planet's high surface gravity and producing only a small reduction in effective gravity at the equator.
 
-From Tito's surface, Stellula subtends an angular diameter of about 5.80°, more than ten times the angular size of the Sun as seen from Earth. The planet receives a stellar flux of ≈1.719 F🜨, giving an equilibrium temperature of ~286 K for Bond albedo 0.35 and uniform heat redistribution. Greenhouse gases, water vapor and the thick atmosphere raise the global-mean surface temperature to around 320 K, with the substellar ocean reaching ~334 K (~61 °C).
+From Tito's surface, Stellula subtends an angular diameter of about 5.80°, more than ten times the angular size of the Sun as seen from Earth. The planet receives a stellar flux of ≈1.719 F⊕, giving an equilibrium temperature of ~286 K for Bond albedo 0.35 and uniform heat redistribution. Greenhouse gases, water vapor and the thick atmosphere raise the global-mean surface temperature to around 320 K, with the substellar ocean reaching ~334 K (~61 °C).
 
 Tito's Hill radius around Stellula is approximately 0.00047 AU (~70,000 km), only about four planetary radii. Natural satellites beyond a few radii would be unstable over long timescales; any surviving moons or large orbital habitats are likely to occupy tight, close-in orbits well inside this limit.
 
 ## Physical characteristics
 
-With a mean radius of 17,838.8 km (2.8 R🜨) and a mass of 10.2 M🜨, Tito has a mean density of 2.56 g/cm³, less than half of Earth's 5.51 g/cm³. A rocky planet of 10.2 M⊕ would have a radius of only about 1.9 R⊕ and 3 g of surface gravity, so Tito must be rich in water: an interior of rock and iron under a very thick mantle of water in its liquid, high-pressure ice and supercritical states, which makes up tens of percent of the planet's mass. The exact fraction depends on the interior model and is not computed here; the density is the adopted constraint. Surface gravity is 12.78 m/s² (1.30 g) and the escape velocity is 21.35 km/s.
+With a mean radius of 17,838.8 km (2.8 R⊕) and a mass of 10.2 M⊕, Tito has a mean density of 2.56 g/cm³, less than half of Earth's 5.51 g/cm³. A rocky planet of 10.2 M⊕ would have a radius of only about 1.9 R⊕ and 3 g of surface gravity, so Tito must be rich in water: an interior of rock and iron under a very thick mantle of water in its liquid, high-pressure ice and supercritical states, which makes up tens of percent of the planet's mass. The exact fraction depends on the interior model and is not computed here; the density is the adopted constraint. Surface gravity is 12.78 m/s² (1.30 g) and the escape velocity is 21.35 km/s.
 
 **Ocean.** Liquid water cannot be deeper than the pressure at which it freezes into dense ice phases (about 1–2 GPa), which at Tito's gravity corresponds to a depth of roughly 100–200 km. Below that lies a mantle of high-pressure ice and then the rock–iron core. The surface of Tito is therefore a global ocean, not continents: land exists only as floating or ice-anchored structures and the thick nightside ice sheet.
 
@@ -129,7 +129,7 @@ Phosphine, methane and the other reduced gases are destroyed within days to year
 
 Tito's tidally locked state divides its climate into three broad regimes:
 
-- **Dayside hemisphere** – Centered on the substellar point, continuously illuminated by Stellula and receiving the full 1.719 F🜨 flux. A warm ocean (up to ~61 °C at the substellar point) feeds deep convective towers and a thick water-vapor cloud deck. With a global albedo of 0.35 the planet absorbs about 1.1 Earth-equivalents of flux, close to the onset of a moist greenhouse; the dayside cloud deck must reach an albedo of roughly 0.45–0.5 to keep the ocean from running away, which is adopted (the threshold comes from published climate models, cited from memory). Most human activity avoids the central dayside outside of robotic and energy-collection facilities.
+- **Dayside hemisphere** – Centered on the substellar point, continuously illuminated by Stellula and receiving the full 1.719 F⊕ flux. A warm ocean (up to ~61 °C at the substellar point) feeds deep convective towers and a thick water-vapor cloud deck. With a global albedo of 0.35 the planet absorbs about 1.1 Earth-equivalents of flux, close to the onset of a moist greenhouse; the dayside cloud deck must reach an albedo of roughly 0.45–0.5 to keep the ocean from running away, which is adopted (the threshold comes from published climate models, cited from memory). Most human activity avoids the central dayside outside of robotic and energy-collection facilities.
 
 - **Terminator band** – The ring of permanent dawn and dusk surrounding the dayside. Strong pressure gradients drive fierce winds from the substellar region into the cooler terminator and on toward the nightside. The terminator hosts dynamic cloud decks, frequent storms and powerful jet streams. Much of the planet's engineered infrastructure is concentrated here to capture sunlight, tap wind power and shuttle heat and materials toward the dark hemisphere.
 

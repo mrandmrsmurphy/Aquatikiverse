@@ -56,15 +56,15 @@ The later detailed articles govern this overview. [[Oxhydra]] supports a roughly
 
 The real star is moderately active, with Ca II H and K emission and a rotation period near 26–27 days. Its slightly subsolar iron abundance does not establish magnesium enrichment or explain the fictional planets’ oxidation states. Stellar ultraviolet and particle histories must be modeled separately from bolometric luminosity.
 
-The discovery paper reports b at 5.60 days with minimum mass 14.4 M🜨 and c at 237.6 days with minimum mass approximately 0.33 M♃. The study does not determine their radii, cloud compositions, metallic tails, or the fictional planets. [Hébrard et al., discovery study](https://arxiv.org/abs/0912.3202).
+The discovery paper reports b at 5.60 days with minimum mass 14.4 M⊕ and c at 237.6 days with minimum mass approximately 0.33 M♃. The study does not determine their radii, cloud compositions, metallic tails, or the fictional planets. [Hébrard et al., discovery study](https://arxiv.org/abs/0912.3202).
 
-By explicit setting choice, c’s working orbit departs modestly from the discovery estimate, accompanied by a small inward movement of Oxhydra. This is a fictional refit, not a reinterpretation established by real observations. A 105 M🜨 true mass is adopted for c in the working dynamical model, close to its reported minimum; a substantially higher true mass would require renewed screening.
+By explicit setting choice, c’s working orbit departs modestly from the discovery estimate, accompanied by a small inward movement of Oxhydra. This is a fictional refit, not a reinterpretation established by real observations. A true mass of 0.33 M♃ (105 M⊕) is adopted for c in the working dynamical model, close to its reported minimum; a substantially higher true mass would require renewed screening.
 
 ## Reconciled orbital architecture
 
 Orbital periods for fictional bodies and the refitted c are calculated from the 0.74 M☉ star. The observed 5.60-day period of b is retained; its quoted 0.056 AU semimajor axis is approximate.
 
-| Body | Semimajor axis | Reference eccentricity | Period | Stellar flux, F🜨 | Role |
+| Body | Semimajor axis | Reference eccentricity | Period | Stellar flux, F⊕ | Role |
 | --- | --- | --- | --- | --- | --- |
 | [[BD−08°2823 b]] | 0.056 AU | ≈0 present working model | 5.60 days, observed | ~71.75 | Compact eroded Neptune-mass body; possible mineral exosphere |
 | [[Oxhydra]] | 0.56 AU | 0.01 | ~178 days | ~0.717 | Dry oxidant crusts, regional brines, native biosphere |
@@ -83,7 +83,7 @@ The inherited nearly circular figures are initial reference elements, not immuta
 
 *Main article: [[BD−08°2823 b]]*
 
-The close-in planet retains its observed Neptune-scale minimum mass and short period. The setting adopts an eroded, compact body with a speculative 2.2 R🜨 radius. Its strong irradiation gives a zero-albedo equilibrium temperature near 810 K and an ideal substellar temperature near 1,150 K. A permanent global lava surface and 1,800–2,000 K equilibrium are not assumed.
+The close-in planet retains its observed Neptune-scale minimum mass and short period. The setting adopts an eroded, compact body with a speculative 2.2 R⊕ radius. Its strong irradiation gives a zero-albedo equilibrium temperature near 810 K and an ideal substellar temperature near 1,150 K. A permanent global lava surface and 1,800–2,000 K equilibrium are not assumed.
 
 Possible Na-, Mg-, SiO-, and O-bearing exospheric material and a faint ion tail remain hypotheses. Neutral and ionic lines are distinguished. Early migration and atmospheric loss are candidate histories, not results of the radial-velocity detection. No moons are adopted.
 
@@ -91,7 +91,7 @@ Possible Na-, Mg-, SiO-, and O-bearing exospheric material and a faint ion tail 
 
 *Main articles: [[Oxhydra]], [[Life on Oxhydra]], [[Pumper Beetles]]*
 
-Oxhydra retains 0.86 M🜨, 0.96 R🜨, approximately 9.2 m/s² gravity, a bright oxidant-bearing surface, 27-hour rotation, and a dark captured retrograde moon, Umbra. At its revised 0.56 AU orbit, a high Bond albedo near 0.65 gives stellar equilibrium near 197 K. The approximately 260 K mean surface target requires a substantial H₂–CH₄ greenhouse; several bars are the working regime, with an illustrative 5-bar reference pending a climate and escape model.
+Oxhydra retains 0.86 M⊕, 0.96 R⊕, approximately 9.2 m/s² gravity, a bright oxidant-bearing surface, 27-hour rotation, and a dark captured retrograde moon, Umbra. At its revised 0.56 AU orbit, a high Bond albedo near 0.65 gives stellar equilibrium near 197 K. The approximately 260 K mean surface target requires a substantial H₂–CH₄ greenhouse; several bars are the working regime, with an illustrative 5-bar reference pending a climate and escape model.
 
 The bulk atmosphere is reducing. Irradiated coatings, deposited peroxide, dry mineral stores, and isolated wet habitats retain localized oxidizing chemistry. H₂O₂ is a replenished terminal oxidant; MgO₂ is a storage phase. Hydration controls its release rather than creating a renewable energy source.
 
@@ -101,7 +101,7 @@ Bastions are brine-based carbon–organosilicon organisms with silica-rich struc
 
 *Main article: [[BD−08°2823 c]]*
 
-The setting adopts approximately 105 M🜨 and a speculative compact radius of 5.7 R🜨, giving density near 3.13 g/cm³. At 0.72 AU, c lies outside Oxhydra and inside Prithvi. Its pale yellow-gray cloud tops have H₂–He bulk gas, methane, ammonia, water, sulfide chemistry, and variable hazes. The former 800–900 K dayside claim is retired; stellar equilibrium is only approximately 226 K before reflectivity and internal heat are included.
+The setting adopts approximately 0.33 M♃ (105 M⊕) and a speculative compact radius of 0.51 R♃ (5.7 R⊕), giving density near 3.13 g/cm³. At 0.72 AU, c lies outside Oxhydra and inside Prithvi. Its pale yellow-gray cloud tops have H₂–He bulk gas, methane, ammonia, water, sulfide chemistry, and variable hazes. The former 800–900 K dayside claim is retired; stellar equilibrium is only approximately 226 K before reflectivity and internal heat are included.
 
 A very faint sulfur/oxygen ion nimbus and externally supplied mineral traces remain candidate features needing mass and transport budgets. No regular moons are adopted. The approximately 250 km candidate co-orbital asteroid Phaethon lies near L₄; it is far outside the compact planetary plasma environment and needs its own stability assessment.
 
@@ -109,7 +109,7 @@ A very faint sulfur/oxygen ion nimbus and externally supplied mineral traces rem
 
 *Main article: [[Prithvi]]*
 
-Prithvi retains 1.1 M🜨, 1.12 R🜨, approximately 0.88 g gravity, 21° obliquity, and the moon Saathi. Current reference coverage is approximately 65% land and 35% standing water, with seasonal variation and substantial polar ice. The Maw of Fire remains a highly active tectonic exclusion zone; managed steppe provinces are early settlement and agricultural centers.
+Prithvi retains 1.1 M⊕, 1.12 R⊕, approximately 0.88 g gravity, 21° obliquity, and the moon Saathi. Current reference coverage is approximately 65% land and 35% standing water, with seasonal variation and substantial polar ice. The Maw of Fire remains a highly active tectonic exclusion zone; managed steppe provinces are early settlement and agricultural centers.
 
 Prithvi is canonically without indigenous life before intervention. Its abiotic oxygen is attributed to earlier water loss followed by survival of a residual inventory after crustal and volcanic consumption. Surveys found no native life but could not observationally exhaust every habitat.
 
@@ -127,7 +127,7 @@ The belt’s survival, resonant gaps, dust lifetimes, accessible peroxide invent
 
 *Main article: [[Ṭanḍī]]*
 
-The 2.5 M🜨, 1.2 R🜨 body has approximately 1.74 g gravity, density near 8.0 g/cm³, and escape speed near 16.1 km/s. Its thick cold lid preserves sharp terrain and patchy SO₂ frost. A representative Bond albedo of 0.4 gives approximately 122 K global stellar equilibrium; sunlit and active regions can be warmer.
+The 2.5 M⊕, 1.2 R⊕ body has approximately 1.74 g gravity, density near 8.0 g/cm³, and escape speed near 16.1 km/s. Its thick cold lid preserves sharp terrain and patchy SO₂ frost. A representative Bond albedo of 0.4 gives approximately 122 K global stellar equilibrium; sunlit and active regions can be warmer.
 
 Rare fractures release SO₂-rich gas and sulfate-bearing dust from localized warmed, pressurized pockets. Background radiogenic heat and stress provide reservoir support; local chemistry may contribute energy. SO₂ frost deposition, sulfate formation, ballistic fallback, and escape are separate processes. The planet has no substantial atmosphere or known biosphere, without requiring zero deep convection.
 
@@ -137,7 +137,7 @@ Sarkon is a sulfur-rich retrograde moon with a working diameter near 1,400 km; B
 
 *Main article: [[Varuna]]*
 
-Varuna retains approximately 17 M🜨 and 3.7 R🜨, implying a mean density near 1.85 g/cm³. A conducting water–ammonia-rich interior is a candidate dynamo source. Its tilted multipolar field interacts with sulfur-rich moon ejecta and stellar wind. The 30–40 Rₚ magnetospheric size is a variable working scale.
+Varuna retains approximately 17 M⊕ and 3.7 R⊕, implying a mean density near 1.85 g/cm³. A conducting water–ammonia-rich interior is a candidate dynamo source. Its tilted multipolar field interacts with sulfur-rich moon ejecta and stellar wind. The 30–40 Rₚ magnetospheric size is a variable working scale.
 
 Peroxide is concentrated primarily in irradiated ice deposits, trace replenished aerosols, and dust, rather than an assumed abundant deep ammonia–peroxide fluid. Pale yellow, off-white, and bluish-gray cloud patterns, faint ice–silicate/peroxide-bearing dust arcs, and intermittent aurorae remain.
 
@@ -155,7 +155,7 @@ The inherited moon axes and eccentricities are provisional; no exact resonant ch
 
 *Main article: [[Juṛvā]]*
 
-Juṛvā is a 6 M🜨, 2.2 R🜨 ice–rock super-Earth with approximately 1.24 g gravity. Its dark coatings cover pale oxidant exposures and frost facets, producing a muted charcoal disk with occasional glints. Surface temperatures near 40–45 K preserve ancient interfaces by slow reaction kinetics.
+Juṛvā is a 6 M⊕, 2.2 R⊕ ice–rock super-Earth with approximately 1.24 g gravity. Its dark coatings cover pale oxidant exposures and frost facets, producing a muted charcoal disk with occasional glints. Surface temperatures near 40–45 K preserve ancient interfaces by slow reaction kinetics.
 
 Its interior can retain residual heat or slow circulation while the observable surface remains quiet. Atmospheric absence is a volatile-inventory and phase-retention question, not automatic escape from a massive cold world. A former sub-Neptune envelope is one hypothesis; early impacts, closer-in migration, or limited original gas accretion remain alternative histories. The planet is a chemical archive in disequilibrium, not a state of complete thermodynamic equilibrium. The false-color illustration is embedded on [[Juṛvā]] using images/Dark_Twin.png.
 
@@ -184,7 +184,7 @@ To minimize changes, a compact compromise was screened at **Oxhydra 0.56 AU and 
 
 The adopted initial Oxhydra–c separation is about 4.78 mutual Hill radii; their initial radial clearance is about 4.18. The c–Prithvi figures are approximately 5.06 and 4.62. These geometric checks are supplemented by direct integration rather than treated as standalone stability guarantees.
 
-A planar Newtonian point-mass screening used a 0.74 M☉ star and the six planets Oxhydra, c, Prithvi, Ṭanḍī, Varuna, and Juṛvā. Masses were [0.86, 105, 1.1, 2.5, 17, 6] M🜨, axes [0.56, 0.72, 0.94, 1.9, 6, 18] AU, and initial eccentricities [0.01, 0.02, 0.005, 0, 0.01, 0.01]. The conversion was 1 M🜨 = 3.0034896×10⁻⁶ M☉, and G = 4π² in AU–year–solar-mass units. All initial periapses were aligned. For zero-based planet index i and phase seed k, the initial mean anomaly was ((i+1)×2.3999632297 + k×0.734×(i+1)) modulo 2π. Kepler’s equation supplied initial positions and velocities, followed by a barycentric transformation.
+A planar Newtonian point-mass screening used a 0.74 M☉ star and the six planets Oxhydra, c, Prithvi, Ṭanḍī, Varuna, and Juṛvā. Masses were [0.86, 105, 1.1, 2.5, 17, 6] M⊕, axes [0.56, 0.72, 0.94, 1.9, 6, 18] AU, and initial eccentricities [0.01, 0.02, 0.005, 0, 0.01, 0.01]. The conversion was 1 M⊕ = 3.0034896×10⁻⁶ M☉, and G = 4π² in AU–year–solar-mass units. All initial periapses were aligned. For zero-based planet index i and phase seed k, the initial mean anomaly was ((i+1)×2.3999632297 + k×0.734×(i+1)) modulo 2π. Kepler’s equation supplied initial positions and velocities, followed by a barycentric transformation.
 
 A direct pairwise velocity-Verlet integrator used a 0.002-year step, sampled orbital elements and separations every 20 steps, and sampled energy error every 2,000 steps. Termination conditions were a separation below one mutual Hill radius, a negative semimajor axis, eccentricity above 0.8, or a semimajor-axis change above 50%.
 

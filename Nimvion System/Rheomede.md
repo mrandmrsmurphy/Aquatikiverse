@@ -40,21 +40,21 @@ cover: "Rheomede's_Rings.png"
 | Semimajor axis | 0.68 AU |
 | Period | ≈212 days |
 | Satellites | Inner ring-shepherd moonlets (unnamed) |
-| Mean radius | ≈11.15 R🜨 (volume-mean, oblate) |
-| Equatorial radius | 11.64 R🜨 (≈74,200 km) |
-| Polar radius | 10.22 R🜨 (≈65,100 km) |
+| Mean radius | ≈0.99 R♃ (11.15 R⊕; volume-mean, oblate) |
+| Equatorial radius | 1.04 R♃ (11.64 R⊕, ≈74,200 km) |
+| Polar radius | 0.91 R♃ (10.22 R⊕, ≈65,100 km) |
 | Flattening | 0.122 |
-| Mass | 70.42 M🜨 (≈0.22 M♃) |
+| Mass | 0.22 M♃ (70.42 M⊕) |
 | Density | ≈0.28 g/cm³ |
 | Surface gravity | ≈5.1 m/s² spherical gravitational estimate at the equatorial radius. Effective gravity varies with latitude, rotation, and the gravity harmonics. |
 | Sidereal day | ≈16 h |
-| Stellar flux | ≈1.73 F🜨 |
+| Stellar flux | ≈1.73 F⊕ |
 | Temperature | ≈294 K (stellar equilibrium, uniform redistribution) |
 | Albedo | Bond ≈0.28; geometric ≈0.17 |
 
 **Rheomede** is a warm Saturn-like gas giant located at 0.68 astronomical units from its host star [[Nimvion 3421]], a G–K borderline dwarf with a luminosity of 0.80 L☉ and a photospheric temperature of 5400 K. Rheomede is the innermost gas giant of the system, interior to the Earth-analog [[Francesca]] (0.894 AU) and the CO₂–arsenic world [[Stygium]] (1.206 AU).
 
-With a mass of about 70.4 Earth masses and a strongly oblate shape, Rheomede is dominated by a low-density hydrogen–helium envelope, an estimated rotation period near 16 hours, and a dark, asymmetric ring complex.
+With a mass of about 0.22 Jupiter masses (70.4 Earth masses) and a strongly oblate shape, Rheomede is dominated by a low-density hydrogen–helium envelope, an estimated rotation period near 16 hours, and a dark, asymmetric ring complex.
 
 ## Orbital and Physical Characteristics
 Rheomede completes an orbit in about 212 Earth days. Although tidal forces at 0.68 AU act on the planet, its rotation remains rapid and far from synchronous.
@@ -65,9 +65,9 @@ The incident stellar flux is about 1.7 times that received by Earth. With a Bond
 | --- | --- |
 | Semimajor axis | 0.68 AU |
 | Orbital period | about 212 Earth days |
-| Mass | 70.42 M⊕ |
-| Equatorial radius | 11.64 R⊕ (≈74,200 km) |
-| Polar radius | 10.22 R⊕ (≈65,100 km) |
+| Mass | 0.22 M♃ (70.42 M⊕) |
+| Equatorial radius | 1.04 R♃ (11.64 R⊕, ≈74,200 km) |
+| Polar radius | 0.91 R♃ (10.22 R⊕, ≈65,100 km) |
 | Flattening ratio | 0.122 ($R_\text{eq}/R_\text{pol}$ ≈ 1.14) |
 | Rotation period | ≈16 hours |
 | Substellar radiative limit | ≈416 K with no redistribution |

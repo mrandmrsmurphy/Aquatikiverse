@@ -50,7 +50,7 @@ Uranus is an ice giant rolled onto its side, orbiting the Sun with its axis tilt
 | Sidereal rotation | 0.7183 d (retrograde) |
 | Known moons | 28 |
 | Mass | 14.54 M⊕ (8.681×10²⁵ kg) |
-| Mean radius | 25362 km (3.981 R⊕) |
+| Mean radius | 3.981 R⊕ (25362 km) |
 | Bulk density | 1.270 g/cm³ |
 | Surface gravity | 9.01 m/s² |
 | Escape velocity | 21.38 km/s |

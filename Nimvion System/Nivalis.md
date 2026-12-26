@@ -40,12 +40,12 @@ cover: "Nivalis_from_space.png"
 | Semimajor axis | 1.90 AU |
 | Eccentricity | ≈0.03 |
 | Period | ≈992 days |
-| Mean radius | 0.645 R🜨 |
-| Mass | 0.20 M🜨 |
+| Mean radius | 0.645 R⊕ |
+| Mass | 0.20 M⊕ |
 | Density | ≈4.11 g/cm³ |
-| Surface gravity | ≈0.48 g🜨 |
+| Surface gravity | ≈0.48 g⊕ |
 | Sidereal day | ≈28 h |
-| Stellar flux | ≈0.22 F🜨 |
+| Stellar flux | ≈0.22 F⊕ |
 | Temperature | ≈171 K stellar equilibrium. ≈215 K proposed mean surface temperature with greenhouse warming. |
 | Surface pressure | ≈0.30 atm |
 | Atmosphere composition | CO₂ (dominant), N₂ (minor), NH₃ (trace–1%), CH₄ (trace–0.5%), nitriles (ppm–ppb) |

@@ -45,8 +45,8 @@ cover: "Ceraun_dark_giant.jpg"
 | Eccentricity | 0.001 (nearly circular) |
 | Orbital period | 10.13 days (orbital speed 107.4 km/s) |
 | Inclination | ~0° (coplanar) |
-| Mean radius | ~1.1 R♃ |
-| Mass | 150 M🜨 (~0.47 M♃) |
+| Mean radius | ~1.1 R♃ (12.3 R⊕) |
+| Mass | ~0.47 M♃ (150 M⊕) |
 | Cloud-top gravity | ~9.7 m/s² |
 | Bulk density | ~0.44 g/cm³ (inflated hot Jupiter) |
 | Escape velocity | ~39 km/s |
@@ -65,7 +65,7 @@ cover: "Ceraun_dark_giant.jpg"
 | Pronunciation | /ˈsɛr.ɔːn/ |
 | Adjective | Ceraunian |
 
-**Ceraun** is a close-in gas giant orbiting the F-type primary star [[Thrírlitir#Thrírlitir A|Thrírlitir A]] in the [[Thrírlitir System]]. With a mass of about 150 Earth masses (~0.47 M♃) and a radius slightly larger than Jupiter’s, Ceraun is a strongly inflated hot Jupiter. It orbits at 0.1 AU with a period of roughly 10.1 days and is tidally locked, presenting the same hemisphere to its star at all times.
+**Ceraun** is a close-in gas giant orbiting the F-type primary star [[Thrírlitir#Thrírlitir A|Thrírlitir A]] in the [[Thrírlitir System]]. With a mass of about 0.47 M♃ (150 Earth masses) and a radius slightly larger than Jupiter’s, Ceraun is a strongly inflated hot Jupiter. It orbits at 0.1 AU with a period of roughly 10.1 days and is tidally locked, presenting the same hemisphere to its star at all times.
 
 At this distance Ceraun receives about 250 times the stellar flux that Earth receives from the Sun. The resulting equilibrium temperature is around 1080 K under uniform redistribution and Bond albedo 0.1, with the dayside likely reaching 1300–1500 K while the nightside cools to below ~800 K. These extremes drive supersonic jet streams, extensive chemical disequilibrium, and continuous atmospheric escape that feeds a helium-rich, partially ionized tail, mostly anti-stellar and swept back about 15° along the orbit, glowing in ultraviolet, hydrogen-alpha and sodium emission for telescopes. Numbers are mostly scaling arithmetic; see the physical basis at the end.
 
@@ -75,7 +75,7 @@ Though not a candidate for habitability, Ceraun is an important laboratory for u
 
 Ceraun follows a nearly circular, low-inclination orbit around [[Thrírlitir#Thrírlitir A|Thrírlitir A]] at a semi-major axis of 0.1 AU. Keplerian dynamics around the 1.3 M☉ host star give an orbital period of about 10.1 days. At this proximity, the combined gravitational and tidal forces have synchronized Ceraun’s rotation with its orbit, locking one hemisphere into perpetual starlight and the other into permanent night with respect to A.
 
-The planet’s mass of ~150 M🜨 and radius of ~1.1 R♃ correspond to a bulk density of ~0.44 g/cm³, significantly lower than that of Jupiter. This low density indicates a large, heated envelope of hydrogen and helium with internal inflation driven by intense irradiation and residual formation heat. Surface gravity at the visible “cloud top” level is ~9.7 m/s², comparable to Earth’s despite the much larger size, and the escape velocity is about 39 km/s.
+The planet’s mass of ~0.47 M♃ (150 M⊕) and radius of ~1.1 R♃ correspond to a bulk density of ~0.44 g/cm³, significantly lower than that of Jupiter. This low density indicates a large, heated envelope of hydrogen and helium with internal inflation driven by intense irradiation and residual formation heat. Surface gravity at the visible “cloud top” level is ~9.7 m/s², comparable to Earth’s despite the much larger size, and the escape velocity is about 39 km/s.
 
 Ceraun’s orbit lies well within the stable S-type orbital zone around the primary star and far interior to the orbit of the B+C binary pair. The combined luminosity of [[Thrírlitir#Thrírlitir B|Thrírlitir B]] and [[Thrírlitir#Thrírlitir C|Thrírlitir C]] adds far below 0.1% to the total flux at Ceraun’s location under the described hierarchy; their main effect is to provide secondary, shifting points of light in the planet’s sky during conjunctions, a bright pair that lights its “night” side with about 0.0124 Earth flux (about 1,240 lux) whenever it is above the horizon, thermally negligible against the 250-times-Earth dayside flux.
 
@@ -128,7 +128,7 @@ Ceraun serves as a benchmark for comparative planetary climatology within the Aq
 
 ## Physical basis
 
-**Bulk and orbit.** 150 M⊕ at 1.1 R♃ gives 0.44 g/cm³, 9.67 m/s² at the cloud tops and a 39 km/s escape speed; the period is 10.13 days and the orbital speed 107.4 km/s. Tidal locking takes about 7 Myr (Q = 10⁵, 10-hour initial spin). The Roche lobe is 485,000 km (6.2 planetary radii; the planet fills 16% of it), the Hill radius 728,000 km, and the synchronous-orbit radius (1.05 million km) lies outside the Hill sphere, so no moon survives.
+**Bulk and orbit.** 0.47 M♃ (150 M⊕) at 1.1 R♃ gives 0.44 g/cm³, 9.67 m/s² at the cloud tops and a 39 km/s escape speed; the period is 10.13 days and the orbital speed 107.4 km/s. Tidal locking takes about 7 Myr (Q = 10⁵, 10-hour initial spin). The Roche lobe is 485,000 km (6.2 planetary radii; the planet fills 16% of it), the Hill radius 728,000 km, and the synchronous-orbit radius (1.05 million km) lies outside the Hill sphere, so no moon survives.
 
 **Temperature and clouds.** With $T = 1108 \text{ K} \times [4f(1 - A)]^{1/4}$ ($f$ = ¼ uniform, ½ dayside, ⅔ none, 1 substellar), a Bond albedo of 0.1 gives 1,079, 1,283, 1,379 and 1,526 K. The dayside is dark, hot and absorptive (Bond albedo about 0.1, TiO and VO, a thermal inversion), with silicate and iron clouds condensing at about 1,700–1,900 K below the dayside photosphere and bright cloud tops on the cooler limb, at high latitudes and across the nightside. B+C light the planet with 0.0124 Earth flux (about 1,240 lux), 0.005% of the dayside flux.
 

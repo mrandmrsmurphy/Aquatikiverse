@@ -50,7 +50,7 @@ Image description: Twin stars over a dark volcanic landscape. Source display wid
 | Eccentricity | 0.02 |
 | Period | 1.56 yr |
 | Inclination | 1.5° |
-| Mean radius | 9,557 km (1.5 R⊕) |
+| Mean radius | 1.5 R⊕ (9,557 km) |
 | Surface area | 1.148×10⁹ km² |
 | Volume | 3.656×10¹² km³ |
 | Density | 4.90 g/cm³ |

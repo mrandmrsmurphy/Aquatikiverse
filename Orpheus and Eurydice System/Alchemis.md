@@ -44,11 +44,11 @@ cover: "Alchemis.png"
 | Orbital period | ~104 Earth days |
 | Orbital inclination | 2° |
 | Tidal Q factor | 80 |
-| Mean radius | 8,300 km |
+| Mean radius | 1.30 R⊕ (8,300 km) |
 | Circumference | ~52,200 km |
 | Surface area | ~866 million km² |
 | Volume | ~2.4 × 10¹² km³ |
-| Mass | 3.5 M🜨 |
+| Mass | 3.5 M⊕ |
 | Density | ~8.7 g/cm³ |
 | Surface gravity | 20.34 m/s² |
 | Escape velocity | 18.35 km/s |
@@ -56,7 +56,7 @@ cover: "Alchemis.png"
 | Mean solar day | ~265.5 hours (~11.06 Earth days) |
 | Axial tilt | 12° |
 | Flattening | Present value unspecified; 0.0034 describes the early rapid-rotation figure |
-| Stellar flux | 2.5 F🜨 |
+| Stellar flux | 2.5 F⊕ |
 | Surface temperatures | ~321 K (day), ~214 K (night) |
 | Surface pressure | 8 bar |
 | Atmospheric scale height | ~4.5 km |

@@ -51,7 +51,7 @@ Earth is the third planet and the only known world with life. Its liquid-water o
 | Sidereal rotation | 0.9973 d |
 | Known moons | 1 |
 | Mass | 1 M⊕ (5.972×10²⁴ kg) |
-| Mean radius | 6371 km (1.000 R⊕) |
+| Mean radius | 1.000 R⊕ (6371 km) |
 | Bulk density | 5.513 g/cm³ |
 | Surface gravity | 9.82 m/s² |
 | Escape velocity | 11.19 km/s |

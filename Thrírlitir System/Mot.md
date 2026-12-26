@@ -48,7 +48,7 @@ cover: "Mot_ice_giant.jpg"
 | Inclination | 1.6° |
 | Satellites | Mot I plus at least 11 minor moons |
 | Hill radius | ~2.7 AU (2.4 AU at periastron) |
-| Mean radius | ~34,000 km (~5.3 R⊕) |
+| Mean radius | ~5.3 R⊕ (34,000 km) |
 | Mass | ~30 M⊕ (~0.094 M♃) |
 | Density | ~1.09 g/cm³ |
 | Gravity (1-bar level) | ~10.3 m/s² |

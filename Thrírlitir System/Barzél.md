@@ -44,7 +44,7 @@ cover: "Barzél_iron_dwarf.jpg"
 | Period | 4.43 days |
 | Eccentricity | ~0.01–0.02 (osculating) |
 | Mass | ~0.010 M⊕ (6.0×10²² kg, 0.81 lunar masses) |
-| Mean radius | ~1,220 km |
+| Mean radius | ~0.19 R⊕ (1,220 km) |
 | Density | ~7.8 g/cm³ |
 | Surface gravity | ~2.67 m/s² |
 | Escape velocity | ~2.55 km/s |

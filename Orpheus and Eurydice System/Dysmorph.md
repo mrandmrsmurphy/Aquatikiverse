@@ -52,14 +52,14 @@ cover: "Dysmorph_render.png"
 | Q factor | Not specified |
 | Hill radius | Not specified |
 | Roche limit | Not specified |
-| Mean radius | ~6,050 km |
+| Mean radius | ~0.95 R⊕ (6,050 km) |
 | Equatorial radius | ~6,060 km |
 | Polar radius | ~6,045 km |
 | Flattening | ~0.0025 |
 | Circumference | ~38,000 km |
 | Surface area | ~460 million km² |
 | Volume | ~9.3 × 10¹¹ km³ |
-| Mass | ~1.4 Earth masses |
+| Mass | ~1.4 M⊕ |
 | Density | ~9.0 g/cm³ |
 | Surface grav | ~1.6 g (mean; highly variable locally) |
 | Escape velocity | ~13.6 km/s |
@@ -67,7 +67,7 @@ cover: "Dysmorph_render.png"
 | Axial tilt | Not specified |
 | Rot velocity | Not specified |
 | Moment of inertia factor | Not specified |
-| Stellar flux | ~0.15 F🜨 |
+| Stellar flux | ~0.15 F⊕ |
 | Single temperature | ~260 K (highly variable; 200–450 K regionally) |
 | Surface pressure | 2.5–4.0 atm |
 | Scale height | ~2 km (heavy Xe–halide atmosphere) |

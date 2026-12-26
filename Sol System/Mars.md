@@ -50,7 +50,7 @@ Mars is a small, cold, dry desert world with a thin carbon-dioxide atmosphere, p
 | Sidereal rotation | 1.026 d |
 | Known moons | 2 |
 | Mass | 0.1074 M⊕ (6.417×10²³ kg) |
-| Mean radius | 3389.5 km (0.532 R⊕) |
+| Mean radius | 0.532 R⊕ (3389.5 km) |
 | Bulk density | 3.934 g/cm³ |
 | Surface gravity | 3.73 m/s² |
 | Escape velocity | 5.03 km/s |

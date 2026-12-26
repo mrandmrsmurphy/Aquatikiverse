@@ -41,7 +41,7 @@ cover: "Storebror_render.png"
 
 | Property | Reference |
 | --- | --- |
-| Mass / mean radius | **2.2 M♃ / 1.1 R♃** |
+| Mass / mean radius | **2.2 M♃ (699 M⊕) / 1.1 R♃ (12.3 R⊕)** |
 | Mean density | About **2.05 g/cm³** |
 | Spherical reference area / volume | **7.77×10¹⁰ km² / 2.04×10¹⁵ km³** |
 | Gravity / escape speed | About **45.1 m/s² / 84.2 km/s** at reference radius |

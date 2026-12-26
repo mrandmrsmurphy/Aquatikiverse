@@ -52,7 +52,7 @@ cover: "Stygium_so2_basins.jpg"
 | Mass | 1.7 M⊕ |
 | Mean radius | 1.22 R⊕ (≈7770 km) |
 | Density | 5.2 g/cm³ |
-| Surface gravity | 1.14 g🜨 |
+| Surface gravity | 1.14 g⊕ |
 | Escape velocity | 13.2 km/s |
 | Stellar flux | 0.55 F⊕ |
 | Albedo | 0.40 |
@@ -64,7 +64,7 @@ cover: "Stygium_so2_basins.jpg"
 | Sidereal day | 10 h |
 
 ## Overview
-**Stygium** is a dense superterrestrial planet in the [[Nimvion System]], orbiting [[Nimvion 3421]] at 1.206 AU. With a mass of about 1.7 M🜨 and a radius of 1.22 R🜨, it has surface gravity ≈1.14 g🜨 and a compact, metal-rich interior. The surface environment is dominated by a dense **CO₂–SO₂–H₂S atmosphere** at ≈2 atm, scant water, and widespread arsenic–sulfur minerals.
+**Stygium** is a dense superterrestrial planet in the [[Nimvion System]], orbiting [[Nimvion 3421]] at 1.206 AU. With a mass of about 1.7 M⊕ and a radius of 1.22 R⊕, it has surface gravity ≈1.14 g⊕ and a compact, metal-rich interior. The surface environment is dominated by a dense **CO₂–SO₂–H₂S atmosphere** at ≈2 atm, scant water, and widespread arsenic–sulfur minerals.
 
 Despite its hostile chemistry by Earth standards, Stygium hosts a mature, non-water biosphere based on arsenic redox chemistry and liquid sulfur dioxide as the primary solvent. The details of this biosphere are covered in [[Life on Stygium]].
 
@@ -74,7 +74,7 @@ Stygium orbits within the outer part of Nimvion 3421’s nominal habitable zone:
 - Semimajor axis: 1.206 AU
 - Orbital period: ≈502 Earth days
 - Eccentricity: 0.03 (mild seasons)
-- Stellar flux: ≈0.55 F🜨 from a 0.80 L☉ star
+- Stellar flux: ≈0.55 F⊕ from a 0.80 L☉ star
 
 With Bond albedo ≈0.40, a bare-rock equilibrium temperature would be ≈210 K. The dense CO₂/SO₂/H₂S atmosphere adds ≈50 K of greenhouse warming, giving mean surface temperatures around **260 K**, with local variation between cold uplands and warmer SO₂ basins.
 

@@ -13,8 +13,9 @@ Terms, symbols and conventions used across the pages. For fuller treatments see 
 
 ## Units and symbols
 
-- **M⊕, R⊕**: Earth mass and Earth mean radius. Planets, moons and dwarf planets are given in these.
-- **M☉, R☉, L☉**: solar mass, radius and luminosity. Stars and brown dwarfs are given in these.
+- **M⊕, R⊕**: Earth mass and Earth mean radius (6,371 km). Rocky planets, ice giants, moons and dwarf planets are given in these, with kilograms, kilometers or lunar masses in parentheses where useful. Moon tables give radii in kilometers.
+- **M♃, R♃**: Jupiter mass (317.8 M⊕) and Jupiter equatorial radius (71,492 km, 11.22 R⊕). Gas giants of about 60 M⊕ and up and brown dwarfs are given in these, with Earth units in parentheses. Page properties, [[List of Planets]] and tables with an Earth-unit column stay in Earth units so worlds can be compared, as do the [[Sol System]] pages.
+- **M☉, R☉, L☉**: solar mass, radius and luminosity. Stars and black holes are given in these; brown dwarfs use them only in their page properties.
 - **AU**: astronomical unit, the mean Earth–Sun distance.
 - **ly, pc**: light-year and parsec; 1 pc is about 3.26 ly.
 - **F⊕ (or S⊕)**: stellar flux received by Earth; a world at 1 F⊕ receives as much light as Earth.

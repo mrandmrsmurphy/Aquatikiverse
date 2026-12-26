@@ -94,8 +94,8 @@ With a surface area of about 617 million km² and a volume of about 1.44×10¹²
 
 Valen hosts a distinctive binary-moon system: two major satellites orbiting a common barycenter that in turn orbits Valen at 250,000 km (21% of the planet's Hill radius) in a near-equatorial orbit with a period of about 12.5 days.
 
-- **Valen I** is the larger and rockier body, about 0.6 lunar masses (4.4×10²² kg) with a radius of about 1,470 km.
-- **Valen II** is smaller and more ice-rich, about 0.3 lunar masses (2.2×10²² kg) with a radius of about 1,380 km (density about 2.0 g/cm³).
+- **Valen I** is the larger and rockier body, about 0.0074 M⊕ (0.6 lunar masses, 4.4×10²² kg) with a radius of about 1,470 km.
+- **Valen II** is smaller and more ice-rich, about 0.0037 M⊕ (0.3 lunar masses, 2.2×10²² kg) with a radius of about 1,380 km (density about 2.0 g/cm³).
 
 The two are 12,000 km apart and circle each other every 1.44 days. That is 34% of the pair's mutual Hill radius (35,100 km; stable below about half of it) and well outside the Roche limit between them (about 4,250 km). Seen from Valen they are two Moon-sized discs up to 2.75° apart. This configuration produces:
 
@@ -195,7 +195,7 @@ Philosophical debates over how quickly and how completely to seed Valen have bec
 
 **Terraforming.** One bar of Valen's air is 5.71×10¹⁸ kg (1.97×10²⁰ mol). The O₂ built so far (0.15 bar, 2.96×10¹⁹ mol) took 1.4×10²⁵ J (about 700 years at Aialon's 6.4×10¹⁴ W); the remaining 0.06 bar to reach 0.21 needs 5.7×10²⁴ J (about 280 years), so the work is about 70% done with roughly 300 years left. The original CO₂ (0.1 bar, 1.97×10¹⁹ mol) cannot supply 0.15 bar of O₂ by reduction alone, so at least 0.09 bar-equivalent (2.1×10¹⁷ kg) of extra carbon came from carbonates, ocean inorganic carbon and delivered organics.
 
-**Moons, tides and tilt.** Two major moons orbit their barycenter at 250,000 km (21% of Valen's 1.22-million-km Hill radius; 12.5 days): Valen I, 0.6 lunar masses (rocky, radius about 1,470 km) and Valen II, 0.3 lunar masses (ice-rich, about 1,380 km). They are 12,000 km apart with a 1.44-day mutual period and up to 2.75° apart in the sky; the separation is 34% of the pair's 35,100-km mutual Hill radius (stable below about half) and well outside the 4,250-km Roche limit between them. Equilibrium tides are about 1.3 m from the pair and 0.43 m from the stars (about 1.7 m, 3.4 times Earth's). Spin precession is about 158 arcsec/yr (40 from the stars, 117 from the pair) while the orbit plane precesses around the binary axis every 27.9 years (12.9° per year), so the 20° tilt stays steady to about ±1°.
+**Moons, tides and tilt.** Two major moons orbit their barycenter at 250,000 km (21% of Valen's 1.22-million-km Hill radius; 12.5 days): Valen I, 0.0074 M⊕ (0.6 lunar masses; rocky, radius about 1,470 km) and Valen II, 0.0037 M⊕ (0.3 lunar masses; ice-rich, about 1,380 km). They are 12,000 km apart with a 1.44-day mutual period and up to 2.75° apart in the sky; the separation is 34% of the pair's 35,100-km mutual Hill radius (stable below about half) and well outside the 4,250-km Roche limit between them. Equilibrium tides are about 1.3 m from the pair and 0.43 m from the stars (about 1.7 m, 3.4 times Earth's). Spin precession is about 158 arcsec/yr (40 from the stars, 117 from the pair) while the orbit plane precesses around the binary axis every 27.9 years (12.9° per year), so the 20° tilt stays steady to about ±1°.
 
 **Cycles.** Named cycles are Valen's year (0.640 years), the 53.7-day binary cycle and the 11.60-year stellar cycle; the 69.7-day beat and the Aialon–Valen conjunction every 1.012 years are record-keeping.
 

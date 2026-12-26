@@ -49,7 +49,7 @@ Makemake is a bright, reddish dwarf planet in the Kuiper belt, covered in methan
 | Sidereal rotation | 0.937 d |
 | Known moons | 1 |
 | Mass | 0.0005191 M⊕ (3.1×10²¹ kg) |
-| Mean radius | 714 km (0.112 R⊕) |
+| Mean radius | 0.112 R⊕ (714 km) |
 | Bulk density | 2.033 g/cm³ |
 | Surface gravity | 0.41 m/s² |
 | Escape velocity | 0.76 km/s |
