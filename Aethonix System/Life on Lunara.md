@@ -61,7 +61,7 @@ Source display width: 250 px.
 | dominant redox couples | H₂/SO₄²⁻, CH₄/CO₂, Fe²⁺/Fe³⁺, Radiolytic OH•/organics |
 | membrane chemistry | Mixed lipids and cryostable ether derivatives |
 | photosynthesis wavelength | No photosynthetic primary-production pathway specified; optical signaling/sensing is separate |
-| atmosphere composition | 20-bar dry reference: N₂64.9499%, H₂30%, CO₂5%, CH₄0.05%, NH₃/other traces0.0001%; local oxidants, no uniform0.05-atm O₂ |
+| atmosphere composition | 20-bar dry reference: N₂64.9499%, H₂30%, CO₂5%, CH₄0.05%, NH₃/other traces 0.0001%; local oxidants, no uniform 0.05-atm O₂ |
 | surface coverage | Cryobrine seas, ammonia lakes, tholin plains, geothermal basins |
 | biosphere age | ~1.0 Gyr |
 | dominant lifeforms | Towers, Scorchers, Zeppeliforms, Janusthropes |
@@ -152,7 +152,7 @@ Further evolution of symbolic thought, abstract memory, or permanent tool infras
 
 Total pressure: 20 bar. Fractions are a normalized reference dry mixture; variable water vapor and local/vertical chemistry require wet-gas renormalization. These are adopted climate inputs, not the output of a radiative-transfer calculation or a human exposure certification.
 
-The warm278 K mean remains a climate target of the 20-bar reference, with local cold brines and pressurized hot vents. A planetwide 0.05 atm of free O₂ is not assumed; hydrogen/oxygen production, rapid recombination, mineral sinks and biological transport must support separate local oxidant inventories. OH•is an extremely reactive intermediate, not a long-distance stored food source. Sulfate, iron and carbon pairs need complementary reactants and a balanced fixation/waste budget. 
+The warm 278 K mean remains a climate target of the 20-bar reference, with local cold brines and pressurized hot vents. A planetwide 0.05 atm of free O₂ is not assumed; hydrogen/oxygen production, rapid recombination, mineral sinks and biological transport must support separate local oxidant inventories. OH•is an extremely reactive intermediate, not a long-distance stored food source. Sulfate, iron and carbon pairs need complementary reactants and a balanced fixation/waste budget. 
 
 Towers/Planters and vent mats anchor dependable food webs. Bloomers and their predators exploit ephemeral access to stored geochemical/radiolytic resources. High biomass is concentrated in vents, caverns and bloom fields; extensive drifting regions between them are sparse and low-activity. Radionuclide amounts, absorbed dose, conversion efficiency, damage repair and mass transport must sustain the full trophic budget. Radiation shielding is an adaptation with material/energy costs, not a guarantee of arbitrarily high safe energy uptake.
 
@@ -160,7 +160,7 @@ Dense air and low gravity are favorable to flotation, but lifting gas, tissue/en
 
 Janusthropes retain six limbs, dome bodies, manipulators, float bladders, independently orienting eye stalks and six specialized eyes: two forward high-resolution trackers, two dorsal radiation-associated detectors and two ventral substrate trackers. They tend chemical gardens, harvest bloomers, navigate/remember space and use simple tools. “No intelligent species” is replaced by **no demonstrated sapient civilization**; their animal cognition and early tool use are retained. The early-mammal analogy describes behavior rather than a necessary ladder toward humanlike civilization. Future symbolism, abstract cognition and permanent tool infrastructure remain open.
 
-Panspermia1 Gyr ago, the 250 Myr microbial interval and the 750 Myr Radiogenic Cambrian remain distinct milestones. This is a fictional evolutionary reconstruction; no donor star or new native abiogenesis is invented.
+Panspermia 1 Gyr ago, the 250 Myr microbial interval and the 750 Myr Radiogenic Cambrian remain distinct milestones. This is a fictional evolutionary reconstruction; no donor star or new native abiogenesis is invented.
 
 ## Physical basis
 

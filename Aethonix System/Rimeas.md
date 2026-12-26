@@ -138,7 +138,7 @@ The supplied reference is **Aethonix Planetary Survey, 2294**. No external publi
 
 Axes and periods are nominal initial reference elements, not invariant osculating values. Masses and radii not otherwise specified are declared model inputs, described under Physical basis on [[Aethonix System]]. Short orbital screens omit tides, spin and oblateness and do not establish four-billion-year stability or resonant-angle libration.
 
-Jacob is the inner0.2-lunar-mass moon at 140,000 km; Esau is the 1-lunar-mass moon at 300,000 km. Axes are new nominal architecture inputs. The adopted reference census remains approximately250,000 people; no later growth is invented. Mid-24th-century industrial settlement under the Aethonix Colonial Development Accord follows discovery in 2294. The contemporary shared setting epoch is year 3000 where a present date is needed.
+Jacob is the inner 0.2-lunar-mass moon at 140,000 km; Esau is the 1-lunar-mass moon at 300,000 km. Axes are new nominal architecture inputs. The adopted reference census remains approximately 250,000 people; no later growth is invented. Mid-24th-century industrial settlement under the Aethonix Colonial Development Accord follows discovery in 2294. The contemporary shared setting epoch is year 3000 where a present date is needed.
 
 ## Physical basis
 

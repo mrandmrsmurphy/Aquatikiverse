@@ -73,7 +73,7 @@ Image description: Flying amphibians and semi-aquatic lifeforms on a shallow sho
 | albedo | ~0.27 |
 | rotation | ~24 hours |
 | axial tilt | ~11° |
-| atmosphere | N₂74.9%, O₂24%, Ar1.029%, CO₂0.07%, Kr/other0.001%; CH₄below survey reporting threshold |
+| atmosphere | N₂74.9%, O₂24%, Ar1.029%, CO₂0.07%, Kr/other 0.001%; CH₄ below survey reporting threshold |
 | surface water | ~84% |
 | moons | 2 (0.7 and 0.4 lunar masses) |
 
@@ -126,7 +126,7 @@ Total pressure: 1.3 atm. Fractions are a normalized reference dry mixture; varia
 
 Axes and periods are nominal initial reference elements, not invariant osculating values. Masses and radii not otherwise specified are declared model inputs, described under Physical basis on [[Aethonix System]]. Short orbital screens omit tides, spin and oblateness and do not establish four-billion-year stability or resonant-angle libration.
 
-Gohan is assigned the larger0.7-lunar mass and inner orbit; Goten the 0.4-lunar mass and outer orbit. That name-to-mass mapping is an explicit new reference choice. The wider near 3:1 spacing replaces the unsolved source 3:2 arrangement; an actual librating resonance is not established by the period ratio. Local tidal phases, salinity, basin resonances and spawning clocks need not be identical across the planet. Shallow-light productivity also requires nutrient delivery, recycling and carbon/oxygen budgets.
+Gohan is assigned the larger 0.7-lunar mass and inner orbit; Goten the 0.4-lunar mass and outer orbit. That name-to-mass mapping is an explicit new reference choice. The wider near 3:1 spacing replaces the unsolved source 3:2 arrangement; an actual librating resonance is not established by the period ratio. Local tidal phases, salinity, basin resonances and spawning clocks need not be identical across the planet. Shallow-light productivity also requires nutrient delivery, recycling and carbon/oxygen budgets.
 
 ## Physical basis
 

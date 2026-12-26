@@ -119,7 +119,7 @@ Total pressure: 0.91 atm. Fractions are a normalized reference dry mixture; vari
 
 Axes and periods are nominal initial reference elements, not invariant osculating values. Masses and radii not otherwise specified are declared model inputs, described under Physical basis on [[Aethonix System]]. Short orbital screens omit tides, spin and oblateness and do not establish four-billion-year stability or resonant-angle libration.
 
-For an illustrative J₂=0.0013, moment-of-inertia factor0.33 and equator-aligned lunar torque approximation, the precession scale is tens of thousands of years (~64,000 years), not an adopted precise cycle. Different figure, inclination and spin evolution change it; no unconditional lunar stabilization is claimed.
+For an illustrative J₂=0.0013, moment-of-inertia factor 0.33 and equator-aligned lunar torque approximation, the precession scale is tens of thousands of years (~64,000 years), not an adopted precise cycle. Different figure, inclination and spin evolution change it; no unconditional lunar stabilization is claimed.
 
 ## Physical basis
 

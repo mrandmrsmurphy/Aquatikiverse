@@ -133,7 +133,7 @@ The supplied reference is **Aethonix Planetary Survey, 2294** (in-universe; no e
 
 ## Adopted thermal and moon reference
 
-The irradiation-only equilibrium comparison is ~143 K at Bond albedo0.35. If intrinsic flux equalled absorbed starlight, total effective emission would be about 170 K by fourth-power addition; that is an illustrative comparison rather than a measured internal luminosity. The source’s5–10%-mass H/He envelope and contracting/radiogenic interior remain model hypotheses. They do not by themselves supply a temperate moon’s global heat budget. Noctilux’s overview10-hour spin remains a nominal weather reference, not a derived oblateness/dynamo solution.
+The irradiation-only equilibrium comparison is ~143 K at Bond albedo 0.35. If intrinsic flux equalled absorbed starlight, total effective emission would be about 170 K by fourth-power addition; that is an illustrative comparison rather than a measured internal luminosity. The source’s5–10%-mass H/He envelope and contracting/radiogenic interior remain model hypotheses. They do not by themselves supply a temperate moon’s global heat budget. Noctilux’s overview 10-hour spin remains a nominal weather reference, not a derived oblateness/dynamo solution.
 
 | Moon | Axis from host centre (km) | Mass (M⊕) | Radius (km) | Period (Earth days) |
 | --- | --- | --- | --- | --- |
@@ -144,9 +144,9 @@ The irradiation-only equilibrium comparison is ~143 K at Bond albedo0.35. If int
 
 Axes and periods are nominal initial reference elements, not invariant osculating values. Masses and radii not otherwise specified are declared model inputs, described under Physical basis on [[Aethonix System]]. Short orbital screens omit tides, spin and oblateness and do not establish four-billion-year stability or resonant-angle libration.
 
-Narela is moved inward and Thyxis/Boril outward to give the massive Lunara more clearance. Thyxis0.003 M⊕ and Boril0.001 M⊕ are explicit nominal screening masses, absent from the source; their radii remain unspecified. The major-moon architecture is gravitationally screened under stated approximations, not a proven tidal/resonant history. Irregular A–E inclinations span polar to retrograde geometries;90°itself is polar. Ring arcs and the 1–2.5million-km satellite populations need individual orbits before overlap can be assessed.
+Narela is moved inward and Thyxis/Boril outward to give the massive Lunara more clearance. Thyxis 0.003 M⊕ and Boril 0.001 M⊕ are explicit nominal screening masses, absent from the source; their radii remain unspecified. The major-moon architecture is gravitationally screened under stated approximations, not a proven tidal/resonant history. Irregular A–E inclinations span polar to retrograde geometries; 90° itself is polar. Ring arcs and the 1–2.5 million-km satellite populations need individual orbits before overlap can be assessed.
 
-Lunara’s adopted20-bar reducing reference and radiolysis-fed biosphere govern its atmosphere. The parent’s phase changes as seen from a synchronously rotating moon despite its nearly fixed direction. The image’s outer-moon caption is illustrative; Lunara is not the outermost named major moon. Rings, aurorae and colored haze require a pressure–temperature/particle/emission model. Magnetic-energy harvesting draws on rotational/plasma energy, and atmospheric skimmers/habitats require buoyancy, corrosion and life-support engineering.
+Lunara’s adopted 20-bar reducing reference and radiolysis-fed biosphere govern its atmosphere. The parent’s phase changes as seen from a synchronously rotating moon despite its nearly fixed direction. The image’s outer-moon caption is illustrative; Lunara is not the outermost named major moon. Rings, aurorae and colored haze require a pressure–temperature/particle/emission model. Magnetic-energy harvesting draws on rotational/plasma energy, and atmospheric skimmers/habitats require buoyancy, corrosion and life-support engineering.
 
 ## Physical basis
 

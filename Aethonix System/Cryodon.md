@@ -85,9 +85,9 @@ The atmosphere is primarily H₂/He with 2–3% methane, responsible for strong 
 ## Ring System
 Cryodon hosts a complex, dark ring system composed of carbonaceous dust, silicates, and micron-sized debris:
 
-- **Inner Dust Ring** (strand centred near 1.6R<sub>C</sub>, within the broad1.5–1.7R<sub>C</sub>location zone): ~200 km strand width; sourced from erosion of inner moonlets.
+- **Inner Dust Ring** (strand centred near 1.6 R<sub>C</sub>, within the broad 1.5–1.7 R<sub>C</sub>location zone): ~200 km strand width; sourced from erosion of inner moonlets.
 - **Arc Ring Alpha** (~1.9 R<sub>C</sub>): ~50 km wide (discontinuous); silicate-rich clumps, maintained by shepherd moons.
-- **Mid Ring** (strand centred near 2.05R<sub>C</sub>, within the broad2.0–2.2R<sub>C</sub>location zone): ~300 km strand width; composed of dark ice and silicate grains.
+- **Mid Ring** (strand centred near 2.05 R<sub>C</sub>, within the broad 2.0–2.2 R<sub>C</sub>location zone): ~300 km strand width; composed of dark ice and silicate grains.
 - **Outer Debris Sheet** (2.1–2.3 R<sub>C</sub>): a diffuse boundary zone between rings and major moons.
 
 These rings are much fainter than Saturn’s and more akin to those of Jupiter or Neptune in structure and reflectivity.
@@ -139,7 +139,7 @@ Axes and periods are nominal initial reference elements, not invariant osculatin
 
 Quoted radii follow the new explicit size convention; masses are nominal inputs from declared mean-density assumptions (roughly 1.8–2.5 g/cm³), not source measurements. Roqan retains an eccentric retrograde capture-like orbit; Myrrh is the small outer prograde world in this arrangement. Short screens support the chosen spacing under their assumptions. The unusually large terrestrial/icy inventory needs a formation history that may include impacts and captures; no manufactured-system premise is imported.
 
-The minor-moon census remains50–200, with potentially overlapping categories:6–12shepherds,50–100captured bodies,20–30collision-chain fragments and 10–15quasi-hydrostatic candidates300–800 km insize. Their shape/volatile retention and individual long-term orbits are not established by size alone. No total of 10–15rounded bodies is applied to the entire Aethonix system.
+The minor-moon census remains 50–200, with potentially overlapping categories: 6–12 shepherds, 50–100 captured bodies, 20–30 collision-chain fragments and 10–15 quasi-hydrostatic candidates 300–800 km in size. Their shape/volatile retention and individual long-term orbits are not established by size alone. No total of 10–15 rounded bodies is applied to the entire Aethonix system.
 
 A location span of 0.2 Cryodon radii is ~5097 km, distinct from narrow strand widths. A diffuse sheet can occupy 2.1–2.3 Cryodon radii while the named mid strand sits near 2.05 radii; erosion/collisions replenish fine grains and shepherd dynamics shape arcs. Color, density, optical depth and the thermal/condensation profiles of methane/NH₃/H₂S-bearing atmosphere and satellites remain separate physical requirements. A cold effective temperature itself is not an automatic observational detection advantage.
 

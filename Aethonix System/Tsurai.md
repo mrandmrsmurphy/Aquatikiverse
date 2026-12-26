@@ -108,7 +108,7 @@ Tsurai’s six named major moons use explicit planet-centred axes in the adopted
 - **Halego** (~1800 km): Reddish-brown desert world with extensive tholin fields, dark polar deposits, and dry methane-rich basins. May contain evaporite salt crusts from dried hydrocarbon seas.
 - **Mizari** (~1600 km): Tectonically active with cryovolcanic rifts, ammonia plumes, and venting of nitrile-rich gases such as C₂N₂ and HCN. Ice fractures suggest ongoing tidal heating.
 - **Keltra** (~1000 km): Geologically quiescent; covered in ancient highlands with frost-coated regolith and a high albedo.
-- **Iphrix** (~1200 km): Uses a ~30°inclined reference orbit, screened under stated assumptions; features green-tinged ice veils, high-latitude caps, and a seasonally shifting terminator line.
+- **Iphrix** (~1200 km): Uses a ~30° inclined reference orbit, screened under stated assumptions; features green-tinged ice veils, high-latitude caps, and a seasonally shifting terminator line.
 - **Droven** (~700 km): Retrograde and highly eccentric. Surface mix of ice and iron-rich rock suggests origin beyond Tsurai’s primordial disk.
 
 ### Inclined and Eccentric Moons
@@ -146,13 +146,13 @@ The supplied reference is **Aethonix Planetary Survey, 2294** (in-universe; no e
 
 Axes and periods are nominal initial reference elements, not invariant osculating values. Masses and radii not otherwise specified are declared model inputs, described under Physical basis on [[Aethonix System]]. Short orbital screens omit tides, spin and oblateness and do not establish four-billion-year stability or resonant-angle libration.
 
-Radii use the explicit new convention, and masses follow nominal mean densities1.5–2.5 g/cm³. Source moon identities, colors, geology and capture interpretations remain. Aurenne’s methane/hydrocarbon cycle requires an actual atmospheric/phase calculation near its local surface temperature, not direct substitution of the planet’s~85–86 K effective temperature. Halego’s evaporites and Mizari’s ammonia/nitrile plumes remain hypotheses in their detailed geochemical histories. Iphrix’s~30°plane and Droven’s eccentric retrograde character are retained.
+Radii use the explicit new convention, and masses follow nominal mean densities 1.5–2.5 g/cm³. Source moon identities, colors, geology and capture interpretations remain. Aurenne’s methane/hydrocarbon cycle requires an actual atmospheric/phase calculation near its local surface temperature, not direct substitution of the planet’s ~85–86 K effective temperature. Halego’s evaporites and Mizari’s ammonia/nitrile plumes remain hypotheses in their detailed geochemical histories. Iphrix’s ~30° plane and Droven’s eccentric retrograde character are retained.
 
-The nominal Hill scale is~0.289 AU (~43millionkm). Literal0.5 AU satellites would lie outside it, so axes now range from 0.5to8millionkm, with the eccentric retrograde moon far outside the regular group but inside the simple Hill scale. Surviving a short multi-moon screen does not prove all irregulars or seasonal forcing stable for4 Gyr.
+The nominal Hill scale is ~0.289 AU (~43 million km). Literal 0.5 AU satellites would lie outside it, so axes now range from 0.5 to 8 million km, with the eccentric retrograde moon far outside the regular group but inside the simple Hill scale. Surviving a short multi-moon screen does not prove all irregulars or seasonal forcing stable for 4 Gyr.
 
-Dense dark inner ring components may lie near 1.5–2Rₚ, with more diffuse continually replenished dust/arcs out toward7.5Rₚ. The outer extent is not assumed a uniform dense ring immune to aggregation or clearing. Grain collisions, radiation/plasma forces, shepherds and supply must sustain it. Low albedo alone does not establish sharp optical depth boundaries.
+Dense dark inner ring components may lie near 1.5–2Rₚ, with more diffuse continually replenished dust/arcs out toward 7.5Rₚ. The outer extent is not assumed a uniform dense ring immune to aggregation or clearing. Grain collisions, radiation/plasma forces, shepherds and supply must sustain it. Low albedo alone does not establish sharp optical depth boundaries.
 
-From12 AU the 0.15-AUstellar separation subtends up to~0.72°, varying in projection; distinct shadows depend on source brightness/angular sizes and atmospheric scattering. Scattered/reflected/refracted orange limb light is distinct from auroral or chemical emission. Polar nitrile caps need obliquity, thermal structure and a precipitation/photochemical inventory; no rotation period or exact cap cycle is invented.
+From 12 AU the 0.15-AU stellar separation subtends up to ~0.72°, varying in projection; distinct shadows depend on source brightness/angular sizes and atmospheric scattering. Scattered/reflected/refracted orange limb light is distinct from auroral or chemical emission. Polar nitrile caps need obliquity, thermal structure and a precipitation/photochemical inventory; no rotation period or exact cap cycle is invented.
 
 ## Physical basis
 

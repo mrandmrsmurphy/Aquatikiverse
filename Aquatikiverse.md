@@ -62,7 +62,7 @@ This page is the atlas of every system. New visitors should start at [[Home]].
 
 ![[images/Earth_hub_map_(Aquatiki_verse).png]]
 
-Earth-sphere worlds. Galactic center is in the +x direction. Mirar's Veil's revised position uses its fictional J2000 reference at 15.3 pc; it is not the real GJ 1237. Aethonix’s, Altmania’s and Lytherin’s table positions use their reconciled J2000 coordinates and distances (12.9,48 and19.3pc); the schematic image predates these revisions.
+Earth-sphere worlds. Galactic center is in the +x direction. Mirar's Veil's revised position uses its fictional J2000 reference at 15.3 pc; it is not the real GJ 1237. Aethonix’s, Altmania’s and Lytherin’s table positions use their reconciled J2000 coordinates and distances (12.9, 48 and19.3pc); the schematic image predates these revisions.
 
 | System | Spectral Type | Distance (ly) | Constellation | X (pc) | Y (pc) | Z (pc) | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |

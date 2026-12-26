@@ -58,7 +58,7 @@ This fuller biosphere article governs detailed biology; the planetary and system
 | dominant redox couples | O₂/organic oxidation |
 | membrane chemistry | Phospholipids and carotenoid-stabilized bilayers |
 | photosynthesis wavelength | Dual: ~450–490 nm (blue), ~660–690 nm (red) |
-| atmosphere composition | Normalized Goku dry reference: N₂74.9%, O₂24%, Ar1.029%, CO₂0.07%, Kr/other0.001%; 1.3 atm |
+| atmosphere composition | Normalized Goku dry reference: N₂74.9%, O₂24%, Ar1.029%, CO₂0.07%, Kr/other 0.001%; 1.3 atm |
 | surface coverage | 60% open ocean, 24% shallow seas/reefs, 16% land |
 | biosphere age | ~2.8 billion years |
 | dominant lifeforms | Hexapodal amphibians, filter-fliers, mobile sponge-trees, coral-analog symbiotes |
