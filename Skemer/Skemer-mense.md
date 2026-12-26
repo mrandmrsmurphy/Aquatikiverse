@@ -9,14 +9,14 @@ tags:
   - "species"
   - "systems/skemer"
 system: "[[Skemer]]"
-cover: "Space_dwarf_couple.png"
+cover: "Skemer_mense.jpg"
 ---
 
 # Skemer-mense
 
-![[images/Space_dwarf_couple.png]]
+![[images/Skemer_mense.jpg]]
 
-*A Skemer-mense couple.*
+*Two Skemer-mense in a dark cavern, lit by bioluminescence and geothermal glow.*
 
 ## Species properties
 

@@ -15,4 +15,6 @@ The user said (2026-12-25): "Let's just go in order, one at a time. I'd definite
 
 **Formoquen renders (2026-12-25):** after approving the first Formoquen study, the user asked that future Formoquen renders have no head. See [[feedback-formoquen-renders]].
 
-**Skemer images (2026-12-25):** after the Solar System image pass, return to Skemer and replace the old images, keeping only the planet-and-moon picture. See [[feedback-skemer-images]].
+**Skemer images (2026-12-25):** the old Skemer images were replaced, keeping only the planet-and-moon picture. See [[feedback-skemer-images]].
+
+**Sagittarius A* (2026-12-25):** the reference page states that the EHT picture is a radio structure, not a visible-light photograph, and that emission-ring size, shadow, and event-horizon size are different quantities. The draft for that page is a labeled schematic, not an artistic black-hole scene and not a copy of the EHT image. Not embedded until approved.
