@@ -25,9 +25,14 @@ area_km2: 6398250
 volume_km3: 1521830000
 circumference_km: 4483.38
 status: "complete"
+cover: "Haumea_ellipsoid.jpg"
 ---
 
 # Haumea
+
+![[images/Haumea_ellipsoid.jpg]]
+
+*Haumea as a bright, egg-shaped icy dwarf with a narrow ring*
 
 Haumea is a fast-spinning, egg-shaped dwarf planet in the Kuiper belt with a ring and two moons. It rotates in less than four hours, faster than any other known large body.
 

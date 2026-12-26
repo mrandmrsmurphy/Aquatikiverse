@@ -34,14 +34,14 @@ intelligent_species:
   - "Skemer-mense (genetically modified humans)"
 civilization_level: "Industrial–postindustrial (geothermal and biotech-based)"
 surface_coverage: "Vent belts, battery forests, geothermal lakes, cryobrine crusts"
-cover: "Skemer_biosphere_map.png"
+cover: "Life_on_Skemer_biosphere.jpg"
 ---
 
 # Life on Skemer
 
-![[images/Skemer_biosphere_map.png]]
+![[images/Life_on_Skemer_biosphere.jpg]]
 
-*Distribution of major vent fields and battery wood ecologies.*
+*Battery forest, geothermal lake and bioluminescent mats on dark Skemer.*
 
 ## Biosphere properties
 

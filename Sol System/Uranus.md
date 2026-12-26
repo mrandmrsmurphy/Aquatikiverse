@@ -26,9 +26,14 @@ area_km2: 8083690000
 volume_km3: 68342000000000
 circumference_km: 159360
 status: "complete"
+cover: "Uranus_pale_disk.jpg"
 ---
 
 # Uranus
+
+![[images/Uranus_pale_disk.jpg]]
+
+*Uranus as a pale blue-green ice giant, nearly featureless from methane*
 
 Uranus is an ice giant rolled onto its side, orbiting the Sun with its axis tilted 97.8°. It is pale blue-green from methane, very cold, and has surprisingly little internal heat.
 

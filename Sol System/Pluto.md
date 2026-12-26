@@ -26,9 +26,14 @@ area_km2: 17836400
 volume_km3: 7083310000
 circumference_km: 7485.64
 status: "complete"
+cover: "Pluto_and_Charon.jpg"
 ---
 
 # Pluto
+
+![[images/Pluto_and_Charon.jpg]]
+
+*Pluto with its bright icy plain, and Charon nearby in the frame*
 
 Pluto is the best-known dwarf planet, a world of nitrogen, methane and water ices in the Kuiper belt, with a thin atmosphere, a large moon (Charon) and active geology revealed by New Horizons in 2015.
 

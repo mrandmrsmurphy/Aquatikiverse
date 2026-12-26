@@ -26,9 +26,14 @@ area_km2: 7619460000
 volume_km3: 62540300000000
 circumference_km: 154717
 status: "complete"
+cover: "Neptune_storm.jpg"
 ---
 
 # Neptune
+
+![[images/Neptune_storm.jpg]]
+
+*Neptune as a deep-blue ice giant, with a dark storm and bright wind-stretched clouds*
 
 Neptune is the outermost planet, a deep-blue ice giant with the fastest winds in the Solar System. It was found by calculation before it was seen.
 

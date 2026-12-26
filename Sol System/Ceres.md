@@ -25,9 +25,14 @@ area_km2: 2793110
 volume_km3: 438941000
 circumference_km: 2962.23
 status: "complete"
+cover: "Ceres_dwarf.jpg"
 ---
 
 # Ceres
+
+![[images/Ceres_dwarf.jpg]]
+
+*Ceres as a round dark dwarf planet, with bright salt patches in a large crater*
 
 Ceres is the largest object in the asteroid belt and the only dwarf planet in the inner Solar System. It is a rock–ice body with a brine-rich crust and bright salt deposits, visited by the Dawn spacecraft from 2015.
 

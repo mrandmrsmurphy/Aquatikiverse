@@ -219,3 +219,34 @@ Append-only. New entries go at the bottom. Never edit or delete a past entry —
 - The user asked to return to Skemer's images after the Solar System pass. Keep `images/Skemer_and_moon_in_space.png`; replace the surface picture, biosphere map, and Skemer-mense couple. Saved as `AIOS/memory/feedback_skemer_images.md`. No Skemer pages changed.
 - The user approved the Jupiter scene. Renamed it to `images/Jupiter_bands.jpg` and embedded it as the `cover` and top embed on `Sol System/Jupiter.md`. Next: Saturn.
 - Next: Saturn, as an artistic scene of the pale ringed giant. Image generation failed, so the user was given a prompt for muted bands and a broad ice-ring system. Existing ringed-world images were not used as references. No draft image yet.
+- The user supplied a generated Saturn scene (1024×576). Copied it to `images/Saturn_rings_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Saturn scene. Renamed it to `images/Saturn_rings.jpg` and embedded it as the `cover` and top embed on `Sol System/Saturn.md`. Next: Uranus.
+- Next: Uranus, as an artistic scene of the sideways pale blue-green ice giant. Image generation failed, so the user was given a prompt. The Mot ice-giant image was not used as a reference. No draft image yet.
+- The user supplied a generated Uranus scene. Copied it to `images/Uranus_tilted_draft.png` for review. Not embedded pending approval.
+- The supplied Uranus file is JPEG data, so the draft was renamed to `images/Uranus_tilted_draft.jpg`. Still not embedded.
+- The user approved the Uranus scene. Renamed it to `images/Uranus_pale_disk.jpg` and embedded it as the `cover` and top embed on `Sol System/Uranus.md`. The caption describes the pale disk; the sideways tilt is not visible in the image. Next: Neptune.
+- Next: Neptune, as an artistic scene of the deep-blue ice giant. Image generation failed, so the user was given a prompt for a dark storm and bright methane-ice clouds. Existing mini-Neptune images were not used as references. No draft image yet.
+- The user supplied a generated Neptune scene (1024×576 JPEG). Copied it to `images/Neptune_storm_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Neptune scene. Renamed it to `images/Neptune_storm.jpg` and embedded it as the `cover` and top embed on `Sol System/Neptune.md`. Next: Ceres.
+- Next: Ceres, as an artistic scene of the round rock-ice dwarf planet. Image generation failed, so the user was given a prompt for a dark cratered body with bright salt patches. No draft image yet.
+- The user supplied a generated Ceres scene (1024×576 JPEG). Copied it to `images/Ceres_dwarf_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Ceres scene. Renamed it to `images/Ceres_dwarf.jpg` and embedded it as the `cover` and top embed on `Sol System/Ceres.md`. Next: Pluto.
+- Next: Pluto, as an artistic scene of the icy dwarf planet with Charon. Image generation failed, so the user was given a prompt for nitrogen-ice terrain and Charon at about half Pluto’s diameter. No draft image yet.
+- The user supplied a generated Pluto and Charon scene (1024×576 JPEG). Copied it to `images/Pluto_and_Charon_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Pluto scene. Renamed it to `images/Pluto_and_Charon.jpg` and embedded it as the `cover` and top embed on `Sol System/Pluto.md`. The caption notes Charon is nearby in the frame. Next: Haumea.
+- Next: Haumea, as an artistic scene of the fast-spinning elongated icy dwarf. Image generation failed, so the user was given a prompt for an egg-shaped water-ice body and a narrow ring. No draft image yet.
+- The user supplied a generated Haumea scene (1024×576 JPEG). Copied it to `images/Haumea_ellipsoid_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Haumea scene. Renamed it to `images/Haumea_ellipsoid.jpg` and embedded it as the `cover` and top embed on `Sol System/Haumea.md`. Next: Makemake.
+- Next: Makemake, as an artistic scene of the bright reddish methane-ice dwarf. Image generation failed, so the user was given a prompt. No draft image yet.
+- The user supplied a generated Makemake scene (1024×576 JPEG). Copied it to `images/Makemake_dwarf_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Makemake scene. Renamed it to `images/Makemake_dwarf.jpg` and embedded it as the `cover` and top embed on `Sol System/Makemake.md`. Next: Eris.
+- Next: Eris, as an artistic scene of the very bright methane-ice dwarf. Image generation failed, so the user was given a prompt. No draft image yet.
+- The user supplied a generated Eris scene (1024×576 JPEG). Copied it to `images/Eris_dwarf_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Eris scene. Renamed it to `images/Eris_dwarf.jpg` and embedded it as the `cover` and top embed on `Sol System/Eris.md`. The Sol hub, Sun, and all 13 body pages now have images. Next: Skemer surface image, keeping `Skemer_and_moon_in_space.png`.
+- Next: replace `images/Skemer_surface_pic.png` on `Skemer.md`. Image generation failed, so the user was given a prompt for a dark vent-belt surface with battery forests. The old surface picture was not used as a reference. No draft image yet.
+- The user supplied a generated Skemer surface scene (1024×576 JPEG). Copied it to `images/Skemer_surface_draft.jpg` for review. Not embedded pending approval.
+- The user accepted the Skemer surface scene. Renamed it to `images/Skemer_surface.jpg` and replaced `images/Skemer_surface_pic.png` on `Skemer/Skemer.md`. The planet-and-moon cover is unchanged. The old surface file remains in `images/`. Next: Life on Skemer.
+- Next: replace `images/Skemer_biosphere_map.png` on `Life on Skemer.md`. Image generation failed, so the user was given a biosphere prompt. The old map and the new surface scene were not used as references. No draft image yet.
+- The user supplied a generated Life on Skemer scene (1024×576 JPEG). Copied it to `images/Life_on_Skemer_biosphere_draft.jpg` for review. Not embedded pending approval.
+- The user approved the Life on Skemer scene. Renamed it to `images/Life_on_Skemer_biosphere.jpg` and replaced `images/Skemer_biosphere_map.png` as the `cover` and top embed on `Skemer/Life on Skemer.md`. The old map file remains in `images/`. Next: Skemer-mense.
+- Next: replace `images/Space_dwarf_couple.png` on `Skemer-mense.md`. Image generation failed, so the user was given a species prompt. The old couple picture was not used as a reference. No draft image yet.

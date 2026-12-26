@@ -77,9 +77,9 @@ Skemer possesses a mass of approximately 1.87 M⊕ and a radius of ~1.2 R⊕, yi
 The planet’s bulk density is consistent with a rock-metal mixture slightly more metal-rich than Earth. Elevated iron and nickel fractions contribute to a large molten core capable of powering a strong magnetic dynamo. Mantle composition appears ultramafic, with high proportions of magnesium silicates typical of planets with vigorous internal heating.
 
 ## Internal structure and heat budget
-![[images/Skemer_surface_pic.png]]
+![[images/Skemer_surface.jpg]]
 
-*Skemer’s surface under IR false color.*
+*Skemer’s dark vent belt, with geothermal glow and a bioluminescent battery forest.*
 
 ### Core
 Skemer’s core is estimated to occupy 55–60% of planetary radius, only modestly larger in relative size than Earth’s roughly 55%. The core is predominantly liquid iron-nickel alloy with suspended light elements (S, Si, O). Strong convection, aided by tidal forcing, sustains a powerful magnetic field.

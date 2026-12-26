@@ -25,9 +25,14 @@ area_km2: 18027700
 volume_km3: 7197550000
 circumference_km: 7525.67
 status: "complete"
+cover: "Eris_dwarf.jpg"
 ---
 
 # Eris
+
+![[images/Eris_dwarf.jpg]]
+
+*Eris as a very bright, pale methane-ice dwarf planet*
 
 Eris is the most massive known dwarf planet. Its discovery in 2005 showed that Pluto was not unique, and led the IAU in 2006 to define "planet" and "dwarf planet".
 

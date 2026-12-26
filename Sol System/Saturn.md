@@ -26,9 +26,14 @@ area_km2: 42610600000
 volume_km3: 827085000000000
 circumference_km: 365876
 status: "complete"
+cover: "Saturn_rings.jpg"
 ---
 
 # Saturn
+
+![[images/Saturn_rings.jpg]]
+
+*Saturn as a pale giant with muted bands and a broad ring system*
 
 Saturn is the second-largest planet, a hydrogen–helium giant so light that it would float on water, surrounded by the Solar System's most spectacular ring system and a large family of moons.
 

@@ -25,9 +25,14 @@ area_km2: 6398250
 volume_km3: 1521830000
 circumference_km: 4483.38
 status: "complete"
+cover: "Makemake_dwarf.jpg"
 ---
 
 # Makemake
+
+![[images/Makemake_dwarf.jpg]]
+
+*Makemake as a bright reddish methane-ice dwarf planet*
 
 Makemake is a bright, reddish dwarf planet in the Kuiper belt, covered in methane ice, with one small moon.
 
